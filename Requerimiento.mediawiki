@@ -1,4 +1,4 @@
-ID del Requerimiento: TOT_{{{1}}}_{{{2}}}
+ID del Requerimiento: TOT_{{{name}}}_{{{2}}}
 
 Requerimiento: {{{3}}}
 
