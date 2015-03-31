@@ -1,14 +1,14 @@
-=Titulo=
-==Subtitulo==
-===Sub-Subtitulo===
+=Módulo 7=
+==Gestión de Roles y Usuarios==
+===Este Módulo hace la gestión de Roles y Usuarios===
 
 =Requerimientos=
 {|
 !ID Requerimiento
-|TOT_RF_1_1
+|TOT_RF_7_1
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá registrar a los usuarios. La información que se registrará es Nombre y Apellido, Número de Teléfono, Correo Electrónico, Nombre de Usuario, Clave.....
 |-
 !Prioridad del Requerimiento
 |Alta
