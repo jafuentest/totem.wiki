@@ -1,5 +1,1 @@
-ID del Requerimiento: TOT_{{{name}}}_{{{2}}}
-
-Requerimiento: {{{3}}}
-
-Prioridad: {{{4}}}
+{{{1}}}
