@@ -1,6 +1,6 @@
-=Módulo 7=
-==Gestión de Usuarios y Roles==
-===Este módulo es el manejo y gestión de los usuarioso===
+=Titulo=
+==Subtitulo==
+===Sub-Subtitulo===
 
 =Requerimientos=
 {|
@@ -52,3 +52,4 @@
 #Paso 3
 |-
 |}
+
