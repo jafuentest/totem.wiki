@@ -1,4 +1,0 @@
-{{requerimiento}}
-{{Requerimiento}}
-{{template:requerimiento}}
-{{Template:Requerimiento}}
