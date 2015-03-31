@@ -1,0 +1,51 @@
+=Titulos=
+<nowiki>=Titulo=</nowiki>
+
+<nowiki>==Subtitulo==</nowiki>
+
+<nowiki>===Subtitulo===</nowiki>
+=Titulo=
+==Subtitulo==
+===Subtitulo===
+
+=Requerimientos=
+{|
+!ID Requerimiento
+|TOT_RF_1_1
+|-
+!Requerimiento
+|El sistema deberá ...
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+=Casos de Uso=
+{|
+!Caso de Uso
+|TOT_RF_1_1
+|-
+!Precondición
+|El sistema deberá ...
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|lista
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|-
+|}
+
