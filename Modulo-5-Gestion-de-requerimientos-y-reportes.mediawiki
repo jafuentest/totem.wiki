@@ -19,9 +19,9 @@
 |-
 !Requerimiento
 |El sistema deberá permitir agregar los requerimientos funcionales y no funcionales a un proyecto previamente existente. Los datos a introducir son:
-|•	ID del requerimiento: <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia>
-|•	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <función del requerimiento>
-|•	Prioridad: <Alta, media o baja>.
+•	ID del requerimiento: <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia>
+•	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <función del requerimiento>
+•	Prioridad: <Alta, media o baja>.
 |-
 !Prioridad del Requerimiento
 |Alta
