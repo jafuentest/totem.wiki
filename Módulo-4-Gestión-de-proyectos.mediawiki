@@ -5,10 +5,109 @@
 =Requerimientos=
 {|
 !ID Requerimiento
-|TOT_RF_1_1
+|TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá crear proyectos
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_2
+|-
+!Requerimiento
+|El sistema deberá consultar los  proyectos creados según su estatus (activo e inactivo)
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_3
+|-
+!Requerimiento
+|El sistema deberá modificar proyectos que ya hayan sido creados
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_4
+|-
+!Requerimiento
+|El sistema permitirá la eliminación de uno o varios proyectos
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_5
+|-
+!Requerimiento
+|El sistema deberá activar un proyecto
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_6
+|-
+!Requerimiento
+|El sistema deberá desactivar un proyecto
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_7
+|-
+!Requerimiento
+|El sistema deberá generar la factura asociada a un proyecto
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_8
+|-
+!Requerimiento
+|El sistema deberá generar el documento ERS como producto final entregable
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_9
+|-
+!Requerimiento
+|El sistema deberá presentara la información dependiendo del rol que cumpla el usuario
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_4_10
+|-
+!Requerimiento
+|El sistema deberá mostrar una lista con toda la información relacionada con los proyectos a los que está asociado un usuario o una empresa.
 |-
 !Prioridad del Requerimiento
 |Alta
