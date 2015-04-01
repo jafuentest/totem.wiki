@@ -23,7 +23,7 @@
 *	ID del requerimiento: <nowiki> <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia></nowiki>
 *	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <nowiki><función del requerimiento></nowiki>
 *	Prioridad: <nowiki><Alta, media o baja></nowiki>
-*       Status: <nowiki><Finalizado o No Finalizado> (Por defecto se registra como No finalizado cada requerimiento)</nowiki>
+*       Status: <nowiki> <”Finalizado” o “No Finalizado”> (Por defecto se registra como “No Finalizado” cada requerimiento)</nowiki>
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -34,7 +34,7 @@
 |TOT_RF_5_003
 |-
 !Requerimiento
-|El sistema deberá permitir la modificación de los campos de los requerimientos funcionales y no funcionales previamente asociados a un proyecto dado.
+|El sistema deberá permitir la modificación de los campos de descripción y prioridad de los requerimientos funcionales y no funcionales previamente asociados a un proyecto dado.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -90,6 +90,17 @@
 |-
 !Requerimiento
 |El sistema deberá permitir al usuario buscar un requerimiento por ID o nombre.
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_009
+|-
+!Requerimiento
+|El sistema deberá permitir la actualización del status de “No Finalizado” a “Finalizado” de un requerimiento funcional o no funcional.
 |-
 !Prioridad del Requerimiento
 |Media.
