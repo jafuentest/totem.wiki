@@ -5,10 +5,10 @@
 =Requerimientos=
 {|
 !ID Requerimiento
-|TOT_RF_1_1
+|TOT_RF_5_001
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá validar el status del proyecto, sólo en caso de encontrarse “Activo”, es posible agregar, modificar y eliminar requerimientos.
 |-
 !Prioridad del Requerimiento
 |Alta
