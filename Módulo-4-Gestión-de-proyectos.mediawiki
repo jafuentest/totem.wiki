@@ -1,6 +1,7 @@
-=Titulo=
-==Subtitulo==
-===Sub-Subtitulo===
+=Módulo 4=
+==Gestión de proyectos==
+===Este módulo se encarga de la gestión de todo lo relacionado con los proyectos===
+
 
 =Requerimientos=
 {|
@@ -8,7 +9,7 @@
 |TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá crear proyectos
+|El sistema deberá crear proyectos.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -19,7 +20,8 @@
 |TOT_RF_4_2
 |-
 !Requerimiento
-|El sistema deberá consultar los  proyectos creados según su estatus (activo e inactivo)
+|El sistema deberá consultar los 
+proyectos creados según su estatus (activo e inactivo).
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -30,7 +32,7 @@
 |TOT_RF_4_3
 |-
 !Requerimiento
-|El sistema deberá modificar proyectos que ya hayan sido creados
+|El sistema deberá modificar proyectos que ya hayan sido creados.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -41,7 +43,7 @@
 |TOT_RF_4_4
 |-
 !Requerimiento
-|El sistema permitirá la eliminación de uno o varios proyectos
+|El sistema permitirá la eliminación de uno o varios proyectos.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -52,7 +54,7 @@
 |TOT_RF_4_5
 |-
 !Requerimiento
-|El sistema deberá activar un proyecto
+|El sistema deberá activar un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -63,7 +65,7 @@
 |TOT_RF_4_6
 |-
 !Requerimiento
-|El sistema deberá desactivar un proyecto
+|El sistema deberá desactivar un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -74,7 +76,7 @@
 |TOT_RF_4_7
 |-
 !Requerimiento
-|El sistema deberá generar la factura asociada a un proyecto
+|El sistema deberá generar la factura asociada a un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -85,7 +87,7 @@
 |TOT_RF_4_8
 |-
 !Requerimiento
-|El sistema deberá generar el documento ERS como producto final entregable
+|El sistema deberá generar el documento ERS como producto final entregable.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -96,7 +98,7 @@
 |TOT_RF_4_9
 |-
 !Requerimiento
-|El sistema deberá presentara la información dependiendo del rol que cumpla el usuario
+|El sistema deberá presentara la información dependiendo del rol que cumpla el usuario.
 |-
 !Prioridad del Requerimiento
 |Alta
