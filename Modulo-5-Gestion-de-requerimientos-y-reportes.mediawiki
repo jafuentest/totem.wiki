@@ -13,20 +13,86 @@
 !Prioridad del Requerimiento
 |Alta
 |}
+
 {|
 !ID Requerimiento
 |TOT_RF_5_002
 |-
 !Requerimiento
 |El sistema deberá permitir agregar los requerimientos funcionales y no funcionales a un proyecto previamente existente. Los datos a introducir son:
-•	ID del requerimiento: <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia>
-•	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <función del requerimiento>
-•	Prioridad: <Alta, media o baja>.
+*	ID del requerimiento: <nowiki> <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia></nowiki>
+*	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <nowiki><función del requerimiento></nowiki>
+*	Prioridad: <nowiki><Alta, media o baja></nowiki>
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
 
+{|
+!ID Requerimiento
+|TOT_RF_5_003
+|-
+!Requerimiento
+|El sistema deberá permitir la modificación de los campos de los requerimientos funcionales y no funcionales previamente asociados a un proyecto dado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_004
+|-
+!Requerimiento
+|El sistema deberá permitir eliminar los requerimientos funcionales y no funcionales de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_005
+|-
+!Requerimiento
+|El sistema deberá permitir consultar los requerimientos funcionales y no funcionales que se encuentran asociados a cada proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_006
+|-
+!Requerimiento
+|El sistema deberá imprimir la lista de requerimientos funcionales organizada por ID o según su prioridad asociados a un proyecto en específico.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_007
+|-
+!Requerimiento
+|El sistema deberá imprimir la lista de requerimientos no funcionales organizada por ID o según su prioridad asociados a un proyecto en específico. 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_008
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario buscar un requerimiento por ID o nombre.
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
 =Casos de Uso=
 {|
 !Caso de Uso
