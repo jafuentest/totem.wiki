@@ -1,0 +1,15 @@
+=Titulo=
+==Subtitulo==
+===Sub-Subtitulo===
+
+=Requerimientos=
+{|
+!ID Requerimiento
+|TOT_RF_1_1
+|-
+!Requerimiento
+|El sistema deberá ...
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
