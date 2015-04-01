@@ -1,8 +1,31 @@
 =Módulo 6=
 ==Gestión de casos de uso y reportes==
-===Este módulo se encarga de la gestión de todos los casos de uso.===
+===Este módulo se encarga de la gestión de todo lo relacionado con los casos de uso.===
 
 =Requerimientos=
+{|
+!ID Requerimiento
+|TOT_RF_6_1
+|-
+!Requerimiento
+|El sistema deberá permitir la creación de todos 
+los casos de uso de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_2
+|-
+!Requerimiento
+|El sistema deberá permitir la consulta de la información (campos)de todos los casos de uso de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 {|
 !ID Requerimiento
 |TOT_RF_6_3
