@@ -123,7 +123,7 @@
 #Paso 2
 #Paso 3
 |-
-!colspan="2"|Escenario Principal de Éxito
+!colspan="2"|Extensiones
 |-
 |colspan="2"|
 #Paso 1
