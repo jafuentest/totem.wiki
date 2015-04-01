@@ -23,6 +23,7 @@
 *	ID del requerimiento: <nowiki> <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia></nowiki>
 *	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <nowiki><función del requerimiento></nowiki>
 *	Prioridad: <nowiki><Alta, media o baja></nowiki>
+*       Status: <nowiki><Finalizado o No Finalizado> (Por defecto se registra como No finalizado cada requerimiento)</nowiki>
 |-
 !Prioridad del Requerimiento
 |Alta
