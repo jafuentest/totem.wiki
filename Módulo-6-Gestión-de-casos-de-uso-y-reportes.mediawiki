@@ -59,6 +59,28 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |Alta
 |}
 
+{|
+!ID Requerimiento
+|TOT_RF_6_6
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario listar los casos de uso clasificados por actor.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_7
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario listar los casos de uso ordenados por ID o prioridad.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 =Casos de Uso=
 {|
 !Caso de Uso
