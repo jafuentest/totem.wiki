@@ -9,7 +9,15 @@
 |-
 !Requerimiento
 |El sistema deberá permitir la creación de los 
-los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento.
+los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a pedir son:
+* Nombre de caso de uso.
+* Precondición.
+* Condición final de éxito.
+* Condición final de fallo.
+* Actor Primario.
+* Disparador.
+* Escenario principal de xito.
+* Extensiones.
 |-
 !Prioridad del Requerimiento
 |Alta
