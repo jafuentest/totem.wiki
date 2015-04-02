@@ -106,15 +106,15 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |El caso de uso no se puede crear
 |-
 !Actor Primario
-|Usuario
+|Usuario o admin
 |-
 !Disparador
-|Seleccionar opción de Crear caso de uso
+|Seleccionar opción de crear caso de uso del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario selecciona la opción de crear caso de uso en el menú.
+#Paso 1 El usuario selecciona la opción de crear caso de uso del menú.
 ##Paso 1.1
 ##Paso 1.2
 ###Paso 1.2.1
@@ -133,6 +133,97 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |-
 |}
 
+
+{|
+!Caso de Uso
+|TOT_CU_6_1_1 Consultar caso de uso listado por actor
+|-
+!Precondición
+|1. Usuario registrado
+2. Usuario logeado
+3. Proyecto creado
+4. Caso de uso creado 
+|-
+!Condición Final de Éxito
+|Información consultada y mostrada del caso de uso
+|-
+!Condición Final de Fallo
+|No se logra consultar la información del caso de uso
+|-
+!Actor Primario
+|Usuario o admin
+|-
+!Disparador
+|Seleccionar opción consultar información casos de uso del menú
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El usuario o admin selecciona la opción de consultar información del caso de uso del menú.
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2 El sistema despliega la pantalla de listar casos de uso.
+#Paso 3 El usuario o admin selecciona la opción listar por actor del menú.
+#Paso 4 El sistema despliega la pantalla lista de casos de uso.
+#Paso 5 El usuario selecciona el caso de uso que desea.
+#Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 3-A El usuario selecciona la opción listar por ID
+#Paso 3-A.1 Caso de uso #
+#Paso 3-A.2 El caso de uso termina.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|TOT_CU_6_1_1 Consultar caso de uso listado por ID
+|-
+!Precondición
+|1. Usuario registrado
+2. Usuario logeado
+3. Proyecto creado
+4. Caso de uso creado 
+|-
+!Condición Final de Éxito
+|Información consultada y mostrada del caso de uso
+|-
+!Condición Final de Fallo
+|No se logra consultar la información del caso de uso
+|-
+!Actor Primario
+|Usuario o admin
+|-
+!Disparador
+|Seleccionar opción consultar información casos de uso del menú
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El usuario o admin selecciona la opción de consultar información del caso de uso del menú.
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2 El sistema despliega la pantalla de listar casos de uso.
+#Paso 3 El usuario o admin selecciona la opción listar por ID del menú.
+#Paso 4 El sistema despliega la pantalla lista de casos de uso.
+#Paso 5 El usuario selecciona el caso de uso que desea.
+#Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 3-A El usuario selecciona la opción listar por actor
+#Paso 3-A.1 Caso de uso #
+#Paso 3-A.2 El caso de uso termina.
+|-
+|}
+
+
 {|
 !Caso de Uso
 |TOT_CU_6_1_1 Actualizar datos Caso de Uso
@@ -150,10 +241,10 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |El caso de uso no se logra modificar.
 |-
 !Actor Primario
-|Usuario
+|Usuario o admin
 |-
 !Disparador
-|Seleccionar opción modificar caso de uso en el menú.
+|Seleccionar opción modificar caso de uso del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -197,10 +288,10 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |El caso de uso no se logra eliminar.
 |-
 !Actor Primario
-|Usuario
+|Usuario o admin
 |-
 !Disparador
-|Seleccionar opción de eliminar caso de uso
+|Seleccionar opción de eliminar caso de uso del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
