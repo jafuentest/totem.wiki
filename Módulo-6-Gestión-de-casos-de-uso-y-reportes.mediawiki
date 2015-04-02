@@ -92,7 +92,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_1_1_1 Nombre Caso de Uso
+|TOT_CU_6_1_1 Nombre Caso de Uso
 |-
 !Precondición
 |Descripción 
