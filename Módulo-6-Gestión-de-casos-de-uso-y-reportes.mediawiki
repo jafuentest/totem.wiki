@@ -180,7 +180,44 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |}
 
 
-
+{|
+!Caso de Uso
+|TOT_CU_6_1_1 Eliminar Caso de uso
+|-
+!Precondición
+|1. Usuario registrado
+2. Usuario logeado
+3. Proyecto creado
+4. Caso de uso creado
+|-
+!Condición Final de Éxito
+|Caso de uso eliminado.
+|-
+!Condición Final de Fallo
+|El caso de uso no se logra eliminar.
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador
+|Seleccionar opción de eliminar caso de uso
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El usuario selecciona la opción eliminar caso de uso del menú.
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2 El sistema despliega la pantalla de casos de uso del proyecto.
+#Paso 3 El usuario selecciona el caso de uso a eliminar.
+#Paso 4 El sistema elimina el caso de uso. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
 
 
 
