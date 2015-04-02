@@ -28,7 +28,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_2
 |-
 !Requerimiento
-|El sistema deberá permitir la modificación de los campos de los casos de uso que así requieran de un proyecto.
+|El sistema deberá permitir la actualización de los campos de los casos de uso que así requieran de un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -72,7 +72,18 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_6
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o admin consultar los casos de uso ordenados por ID o prioridad.
+|El sistema deberá permitir al usuario o admin consultar los casos de uso ordenados por ID.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_7
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario o admin consultar los casos de uso ordenados por prioridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -123,7 +134,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 
 {|
 !Caso de Uso
-|TOT_CU_6_6_2 Consultar caso de uso listado por actor
+|TOT_CU_6_5_2 Consultar caso de uso clasificado por actor
 |-
 !Precondición
 |1. Usuario registrado
@@ -158,15 +169,18 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |-
 |colspan="2"|
 #Paso 3-A El usuario selecciona la opción "Listar por ID".
-#Paso 3-A.1 Caso de uso TOT_CU_6_7_3.
-#Paso 3-A.2 El caso de uso termina.
+##Paso 3-A.1 Caso de uso TOT_CU_6_6_3.
+##Paso 3-A.2 El caso de uso termina.
+#Paso 3-B El usuario selecciona la opción "Listar por prioridad".
+##Paso 3-B.1 Caso de uso TOT_CU_6_7_4.
+##Paso 3-B.2 El caso de uso termina.
 |-
 |}
 
 
 {|
 !Caso de Uso
-|TOT_CU_6_7_3 Consultar caso de uso listado por ID
+|TOT_CU_6_6_3 Consultar caso de uso listado por ID
 |-
 !Precondición
 |1. Usuario registrado
@@ -201,15 +215,63 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |-
 |colspan="2"|
 #Paso 3-A El usuario selecciona la opción "Listar por actor".
-#Paso 3-A.1 Caso de uso TOT_CU_6_6_2.
-#Paso 3-A.2 El caso de uso termina.
+##Paso 3-A.1 Caso de uso TOT_CU_6_5_2.
+##Paso 3-A.2 El caso de uso termina.
+#Paso 3-B El usuario selecciona la opción "Listar por prioridad".
+##Paso 3-A.1 Caso de uso TOT_CU_6_7_4.
+##Paso 3-A.2 El caso de uso termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_6_7_4 Consultar caso de uso listado por prioridad
+|-
+!Precondición
+|1. Usuario registrado
+2. Usuario logeado
+3. Proyecto creado
+4. Caso de uso creado 
+|-
+!Condición Final de Éxito
+|Información consultada y mostrada del caso de uso
+|-
+!Condición Final de Fallo
+|No se logra consultar la información del caso de uso
+|-
+!Actor Primario
+|1.Usuario
+2.admin
+|-
+!Disparador
+|Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
+#Paso 2 El sistema despliega la pantalla de listar casos de uso.
+#Paso 3 El usuario o admin selecciona la opción "Listar por prioridad" del menú.
+#Paso 4 El sistema despliega la pantalla lista de casos de uso.
+#Paso 5 El usuario o admin selecciona el caso de uso que desea.
+#Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 3-A El usuario selecciona la opción "Listar por actor".
+##Paso 3-A.1 Caso de uso TOT_CU_6_5_2.
+##Paso 3-A.2 El caso de uso termina.
+#Paso 3-B El usuario selecciona la opción "Listar por ID".
+##Paso 3-A.1 Caso de uso TOT_CU_6_6_3.
+##Paso 3-A.2 El caso de uso termina.
 |-
 |}
 
 
 {|
 !Caso de Uso
-|TOT_CU_6_2_4 Actualizar datos Caso de Uso
+|TOT_CU_6_2_5 Actualizar datos Caso de Uso
 |-
 !Precondición
 |1. Usuario registrado
@@ -257,7 +319,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 
 {|
 !Caso de Uso
-|TOT_CU_6_3_5 Eliminar Caso de uso
+|TOT_CU_6_3_6 Eliminar Caso de uso
 |-
 !Precondición
 |1. Usuario registrado
@@ -289,47 +351,5 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-|-
-|}
-
-
-
-
-
-{|
-!Caso de Uso
-|TOT_CU_6_1_1 Nombre Caso de uso
-|-
-!Precondición
-|Descripción 
-|-
-!Condición Final de Éxito
-|Descripción
-|-
-!Condición Final de Fallo
-|Descripción
-|-
-!Actor Primario
-|Nombre
-|-
-!Disparador
-|Descripción
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
 |-
 |}
