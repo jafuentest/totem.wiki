@@ -113,42 +113,42 @@
 !Prioridad del Requerimiento
 |Media.
 |}
-
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_1_1_1 Nombre Caso de Uso
+|TOT_CU_5_2_1 Agregar requerimiento funcional o no funcional
 |-
 !Precondición
-|Descripción 
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
 |-
 !Condición Final de Éxito
-|Descripción
+|Requerimiento agregado exitosamente, registrado en BD.
 |-
 !Condición Final de Fallo
-|Descripción
+|Requerimiento no registrado en BD.
 |-
 !Actor Primario
-|Nombre
+|*Usuario.
+*Administrador.
 |-
 !Disparador
-|Descripción
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos, en caso de que aplique.
+#El actor presiona el botón “Agregar Requerimiento” de la barra lateral de opciones.
+#El sistema muestra el formulario agregar requerimiento.
+#El actor introduce los datos del requerimiento.
+#El sistema genera el ID del requerimiento y lo agrega en BD con status “No Finalizado”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
 |-
 |}
