@@ -92,38 +92,43 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_6_1_1 Nombre Caso de Uso
+|TOT_CU_6_1_1 Crear caso de uso
 |-
 !Precondición
-|Descripción 
+|1. Usuario registrado
+2. Usuario logeado
+3. Proyecto creado 
 |-
 !Condición Final de Éxito
-|Descripción
+|Caso de uso creado
 |-
 !Condición Final de Fallo
-|Descripción
+|El caso de uso no se puede crear
 |-
 !Actor Primario
-|Nombre
+|Usuario
 |-
 !Disparador
-|Descripción
+|Seleccionar opción de Crear caso de uso
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
+#Paso 1 El usuario selecciona la opción de crear caso de uso en el menú.
 ##Paso 1.1
 ##Paso 1.2
 ###Paso 1.2.1
-#Paso 2
-#Paso 3
+#Paso 2 El sistema despliega la pantalla para obtener los datos del caso de uso.
+#Paso 3 El usuario ingresa los numeros de los requerimientos asociados.
+#Paso 4 El sistema verifica la existencia de esos requerimientos.
+#Paso 5 El usuario introduce los datos del caso de uso.
+#paso 6 El sistema registra el caso de uso. El CU termina.
 |-
-!colspan="2"|Escenario Alternativo
+!colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+#Paso 4-A El o los requerimientos no existen.
+##Paso 4-A.1 Desplegar mensaje de error.
+##Paso 4-A.2 Volver al paso 2.
 |-
 |}
