@@ -150,5 +150,358 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_5_3_2 Modificar requerimiento funcional o no funcional
+
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Requerimiento modificado exitosamente, registrado en BD.
+|-
+!Condición Final de Fallo
+|Requerimiento no modificado en BD.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona el requerimiento de la lista que desea modificar y presiona el botón “Modificar Requerimiento”.
+#El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
+#El actor modifica los datos del requerimiento.
+#El sistema modifica el requerimiento en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_5_4_3 Eliminar requerimiento funcional o no funcional
+
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Requerimiento eliminado exitosamente de BD.
+|-
+!Condición Final de Fallo
+|Requerimiento no eliminado de BD.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona el requerimiento de la lista que desea eliminar y presiona el botón “Eliminar Requerimiento”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_5_5_4 Buscar requerimiento funcional o no funcional
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Búsqueda de requerimientos exitosa.
+|-
+!Condición Final de Fallo
+|No se encontraron requerimientos según la búsqueda.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona el dato a buscar (ID del requerimiento o descripción del requerimiento), introduce la información y presiona el botón de búsqueda.
+#El sistema filtra la lista de requerimientos según la búsqueda y muestra los resultados. El CU Termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+5-A. No se encontró ningún requerimiento que se asocie a la búsqueda realizada.
+:A1. Volver al paso 4.
+:A2. Mostrar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_5_6_5 Generar reporte de requerimientos funcionales por ID
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Reporte generado exitosamente.
+|-
+!Condición Final de Fallo
+|No se generó el reporte.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona la opción “Reporte de requerimientos funcionales organizado por ID”.
+#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
+#El actor selecciona el botón de generar documento.
+#El sistema genera el documento. EL CU Termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_5_7_6 Generar reporte de requerimientos funcionales por prioridad.
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Reporte generado exitosamente.
+|-
+!Condición Final de Fallo
+|No se generó el reporte.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona la opción “Reporte de requerimientos funcionales organizado por prioridad”
+#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
+#El actor selecciona el botón de generar documento.
+#El sistema genera el documento. EL CU Termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+| TOT_CU_5_8_7 Generar reporte de requerimientos no funcionales por ID.
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Reporte generado exitosamente.
+|-
+!Condición Final de Fallo
+|No se generó el reporte.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona la opción “Reporte de requerimientos no funcionales organizado por ID”
+#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
+#El actor selecciona el botón de generar documento.
+#El sistema genera el documento. EL CU Termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+| TOT_CU_5_9_8 Generar reporte de requerimientos no funcionales por prioridad.
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Reporte generado exitosamente.
+|-
+!Condición Final de Fallo
+|No se generó el reporte.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona la opción “Reporte de requerimientos no funcionales organizado por prioridad”
+#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
+#El actor selecciona el botón de generar documento.
+#El sistema genera el documento. EL CU Termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+| TOT_CU_5_10_9 Actualizar status de un requerimiento.
+|-
+!Precondición
+|*Proyecto previamente existente.
+*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+*Proyecto con al menos un requerimiento.
+|-
+!Condición Final de Éxito
+|Status actualizado exitosamente, registrado en BD.
+|-
+!Condición Final de Fallo
+|Status no modificado en BD.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
+#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
+#El actor selecciona el proyecto deseado.
+#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
+#El actor selecciona el requerimiento de la lista que desea modificar y presiona el botón “Modificar Requerimiento”.
+#El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
+#El actor modifica el status del requerimiento.
+#El sistema actualiza el status en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
 |-
 |}
