@@ -19,11 +19,7 @@
 |TOT_RF_5_002
 |-
 !Requerimiento
-|El sistema deberá permitir agregar los requerimientos funcionales y no funcionales a un proyecto previamente existente. Los datos a introducir son:
-*	ID del requerimiento: <nowiki> <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia></nowiki>
-*	Descripción del requerimiento, siguiendo el formato: “El sistema deberá…” +  <nowiki><función del requerimiento></nowiki>
-*	Prioridad: <nowiki><Alta, media o baja></nowiki>
-*       Status: <nowiki> <”Finalizado” o “No Finalizado”> (Por defecto se registra como “No Finalizado” cada requerimiento)</nowiki>
+|El sistema deberá permitir agregar los requerimientos funcionales y no funcionales a un proyecto previamente existente. Los datos a introducir son: '''ID del requerimiento''': ''<nowiki> <Cod. del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia></nowiki>'', '''Descripción del requerimiento''', siguiendo el formato: ''<nowiki>“El sistema deberá…” + <función del requerimiento></nowiki>'' , '''Prioridad''': ''<nowiki><Alta, media o baja></nowiki>'', '''Status''': ''<nowiki><”Finalizado” o “No Finalizado”></nowiki>'' (Por defecto se registra como “No Finalizado” cada requerimiento).
 |-
 !Prioridad del Requerimiento
 |Alta
