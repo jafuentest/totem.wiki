@@ -289,7 +289,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-|
+|-
 |}
 
 
