@@ -28,7 +28,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_2
 |-
 !Requerimiento
-|El sistema deberá permitir la consulta de la información (campos) de todos los casos de uso de un proyecto.
+|El sistema deberá permitir la modificación de los campos de los casos de uso que así requieran de un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -39,7 +39,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_3
 |-
 !Requerimiento
-|El sistema deberá permitir la modificación de los campos de los casos de uso que así requieran de un proyecto.
+|El sistema deberá permitir la eliminación de los casos de uso de un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -50,7 +50,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_4
 |-
 !Requerimiento
-|El sistema deberá permitir la eliminación de los casos de uso de un proyecto.
+|El sistema deberá mostrar la información de los casos de uso en una plantilla única.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -61,7 +61,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_5
 |-
 !Requerimiento
-|El sistema deberá mostrar la información de los casos de uso en una plantilla única.
+|El sistema deberá permitir al usuario o admin consultar los casos de uso clasificados por actor.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -72,18 +72,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_6
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o admin listar los casos de uso clasificados por actor.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_6_7
-|-
-!Requerimiento
-|El sistema deberá permitir al usuario o admin listar los casos de uso ordenados por ID o prioridad.
+|El sistema deberá permitir al usuario o admin consultar los casos de uso ordenados por ID o prioridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -106,23 +95,21 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |El caso de uso no se puede crear
 |-
 !Actor Primario
-|Usuario o admin
+|1.Usuario
+2.admin
 |-
 !Disparador
-|Seleccionar opción de crear caso de uso del menú
+|Seleccionar opción "Gestión de Casos de uso" → "Crear caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario selecciona la opción de crear caso de uso del menú.
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2 El sistema despliega la pantalla para obtener los datos del caso de uso.
-#Paso 3 El usuario ingresa los numeros de los requerimientos asociados.
+#Paso 1 El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Crear caso de uso" del menú.
+#Paso 2 El sistema despliega la pantalla de obtener los datos del caso de uso.
+#Paso 3 El usuario o admin ingresa los números de los requerimientos asociados.
 #Paso 4 El sistema verifica la existencia de esos requerimientos.
-#Paso 5 El usuario introduce los datos del caso de uso.
-#paso 6 El sistema registra el caso de uso. El CU termina.
+#Paso 5 El usuario o admin introduce los datos del caso de uso.
+#paso 6 El sistema registra el caso de uso. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -136,7 +123,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 
 {|
 !Caso de Uso
-|TOT_CU_6_1_1 Consultar caso de uso listado por actor
+|TOT_CU_6_6_2 Consultar caso de uso listado por actor
 |-
 !Precondición
 |1. Usuario registrado
@@ -151,29 +138,27 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |No se logra consultar la información del caso de uso
 |-
 !Actor Primario
-|Usuario o admin
+|1. Usuario
+2. admin
 |-
 !Disparador
-|Seleccionar opción consultar información casos de uso del menú
+|Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción de consultar información del caso de uso del menú.
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
+#Paso 1 El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
 #Paso 2 El sistema despliega la pantalla de listar casos de uso.
-#Paso 3 El usuario o admin selecciona la opción listar por actor del menú.
+#Paso 3 El usuario o admin selecciona la opción "Listar por actor" del menú.
 #Paso 4 El sistema despliega la pantalla lista de casos de uso.
-#Paso 5 El usuario selecciona el caso de uso que desea.
+#Paso 5 El usuario o admin selecciona el caso de uso que desea.
 #Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 3-A El usuario selecciona la opción listar por ID
-#Paso 3-A.1 Caso de uso #
+#Paso 3-A El usuario selecciona la opción "Listar por ID".
+#Paso 3-A.1 Caso de uso TOT_CU_6_7_3.
 #Paso 3-A.2 El caso de uso termina.
 |-
 |}
@@ -181,7 +166,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 
 {|
 !Caso de Uso
-|TOT_CU_6_1_1 Consultar caso de uso listado por ID
+|TOT_CU_6_7_3 Consultar caso de uso listado por ID
 |-
 !Precondición
 |1. Usuario registrado
@@ -196,29 +181,27 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |No se logra consultar la información del caso de uso
 |-
 !Actor Primario
-|Usuario o admin
+|1.Usuario
+2.admin
 |-
 !Disparador
-|Seleccionar opción consultar información casos de uso del menú
+|Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción de consultar información del caso de uso del menú.
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
+#Paso 1 El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
 #Paso 2 El sistema despliega la pantalla de listar casos de uso.
-#Paso 3 El usuario o admin selecciona la opción listar por ID del menú.
+#Paso 3 El usuario o admin selecciona la opción "Listar por ID" del menú.
 #Paso 4 El sistema despliega la pantalla lista de casos de uso.
-#Paso 5 El usuario selecciona el caso de uso que desea.
+#Paso 5 El usuario o admin selecciona el caso de uso que desea.
 #Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 3-A El usuario selecciona la opción listar por actor
-#Paso 3-A.1 Caso de uso #
+#Paso 3-A El usuario selecciona la opción "Listar por actor".
+#Paso 3-A.1 Caso de uso TOT_CU_6_6_2.
 #Paso 3-A.2 El caso de uso termina.
 |-
 |}
@@ -226,7 +209,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 
 {|
 !Caso de Uso
-|TOT_CU_6_1_1 Actualizar datos Caso de Uso
+|TOT_CU_6_2_4 Actualizar datos Caso de Uso
 |-
 !Precondición
 |1. Usuario registrado
@@ -241,39 +224,40 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |El caso de uso no se logra modificar.
 |-
 !Actor Primario
-|Usuario o admin
+|1.Usuario 
+2.admin
 |-
 !Disparador
-|Seleccionar opción modificar caso de uso del menú
+|Seleccionar opción "Gestión de Casos de uso" → "Modificar caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El sistema despliega la pantalla con los datos del caso de uso.
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2 El usuario modifica los datos del caso de uso.
-#Paso 3 El sistema guarda los cambios realizados en los campos del caso de uso.
-#Paso 4 El usuario modifica los requerimientos a los que el caso de uso está asociado.
-#Paso 5 El sistema guarda los cambios realizados en los requerimientos asociados. El CU termina.
+#Paso 1 El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Modificar caso de uso" del menú.
+#Paso 2 El sistema despliega una pantalla lista de casos de uso del proyecto.
+#Paso 3 El usuario o admin selecciona de la lista el caso de uso que desea modificar.
+#Paso 4 El sistema despliega la pantalla con los datos del caso de uso.
+#Paso 5 El usuario o admin modifica los datos del caso de uso.
+#Paso 6 El sistema guarda los cambios realizados en los requerimientos asociados. Vuelve al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 5-A El usuario introduce un requerimiento que no existe.
-##Paso 5-A.1 Se despliega mensaje de error.
-##Paso 5-A.2 El CU termina.
-#Paso 5-B El usuario deja al caso de uso sin requerimientos asociados
-##Paso 5-B.1 Se despliega mensaje de error.
-##Paso 5-B.2 El CU termina.
+#Paso 6-A El usuario introduce un requerimiento que no existe.
+##Paso 6-A.1 Se despliega mensaje de error.
+##Paso 6-A.2 Vuelve al paso 2.
+##Paso 5-A.3 El CU termina.
+#Paso 6-B El usuario deja al caso de uso sin requerimientos asociados
+##Paso 6-B.1 Se despliega mensaje de error.
+##Paso 6-B.2 Vuelve al paso 2.
+##Paso 6-B.3 El CU termina.
 |-
 |}
 
 
 {|
 !Caso de Uso
-|TOT_CU_6_1_1 Eliminar Caso de uso
+|TOT_CU_6_3_5 Eliminar Caso de uso
 |-
 !Precondición
 |1. Usuario registrado
@@ -288,26 +272,24 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |El caso de uso no se logra eliminar.
 |-
 !Actor Primario
-|Usuario o admin
+|1. Usuario
+2.admin
 |-
 !Disparador
-|Seleccionar opción de eliminar caso de uso del menú
+|Seleccionar opción de "Gestión de Casos de uso" → "Eliminar caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario selecciona la opción eliminar caso de uso del menú.
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2 El sistema despliega la pantalla de casos de uso del proyecto.
+#Paso 1 El usuario selecciona la opción "Gestión de Casos de uso" → "Eliminar caso de uso" del menú.
+#Paso 2 El sistema despliega la pantalla de lista casos de uso del proyecto.
 #Paso 3 El usuario selecciona el caso de uso a eliminar.
-#Paso 4 El sistema elimina el caso de uso. El CU termina.
+#Paso 4 El sistema elimina el caso de uso. Volver al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-|-
+|
 |}
 
 
