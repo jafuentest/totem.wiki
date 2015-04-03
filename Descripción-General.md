@@ -1,5 +1,5 @@
 #Descripción General 
-=====
+
 ###Perspectiva del Producto
 ====
 Blah blah
