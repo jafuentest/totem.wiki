@@ -1,10 +1,18 @@
 #Introducción 
 ###Próposito
 ====
-Blah blah
+This subsection should
+a) Delineate the purpose of the SRS;
+b) Specify the intended audience for the SRS.
 ###Alcance
 ====
-Blah blah
+
+This subsection should
+a) Identify the software product(s) to be produced by name (e.g., Host DBMS, Report Generator, etc.);
+b) Explain what the software product(s) will, and, if necessary, will not do;
+c) Describe the application of the software being specified, including relevant benefits, objectives, and goals;
+d) Be consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
+
 ###Personal Involucrado
 ====
 
@@ -36,6 +44,8 @@ Blah blah
 
 ###Definiciones, Acrónimos y Abreviaciones
 =====
+This subsection should provide the definitions of all terms, acronyms, and abbreviations required to properly interpret the SRS. This information may be provided by reference to one or more appendixes in the SRS or by reference to other documents.
+
 **Usuario:** El usuario es empleado de Totem y tiene cierto rol en la empresa de desarrollo
 
 **Administrador:** El administrador es un empleado de Totem y tiene un rol de administrador del sistema
@@ -59,4 +69,7 @@ Blah blah
 
 ###Resumen 
 ====
-Blah blah
+This subsection should
+a) Describe what the rest of the SRS contains;
+b) Explain how the SRS is organized.
+
