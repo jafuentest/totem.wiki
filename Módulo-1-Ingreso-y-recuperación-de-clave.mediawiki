@@ -94,38 +94,80 @@
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_1_1_1 Nombre Caso de Uso
+|TOT_CU_1_1_1 Iniciar Sesión 
 |-
 !Precondición
-|Descripción 
+|El usuario esta registrado en el sistema TOTEM
 |-
 !Condición Final de Éxito
-|Descripción
+|Entrar al sistema y registrar a la base de datos la sesión del usuario.
 |-
 !Condición Final de Fallo
-|Descripción
+|No se pudo entrar al sistema. El registro de inicio de sesión no se registra en la base de datos.
 |-
 !Actor Primario
-|Nombre
+|Empleado
 |-
-!Disparador
-|Descripción
+!Disparador 
+|Seleccionar el botón de Aceptar en la pagina del login
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+#Paso 1 El empleado introduce los datos de Usuario y contraseña
+##Paso 1.1 El empleado selecciona el botón de Aceptar
+#Paso 2  El sistema despliega la pantalla de inicio 
 |-
 !colspan="2"|Escenario Alternativo
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+#Paso 1 El usuario no esta registrado
+#Paso 1.2 Caso de uso Registrar Usuario 
+#Paso 1.3 El caso de Uso Termina
+ 
 |-
 |}
+
+
+{|
+!Caso de Uso Crear nueva Contraseña
+|TOT_CU_2_2_2  
+|-
+!Precondición
+|El usuario escribió la contraseña incorrecta
+|-
+!Condición Final de Éxito
+|Solicitud de nueva contraseña enviada al correo del usuario
+|-
+!Condición Final de Fallo
+|No se pudo enviar la solicitud de cambio de contraseña al correo.
+|-
+!Actor Primario
+|Empleado
+|-
+!Disparador 
+|Seleccionar el link Olvidó su Contraseña
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El empleado introduce el Usuario
+##Paso 1.1 El empleado selecciona el link de ¿Necesita Ayuda?
+#Paso 2 El sistema despliega la pantalla en donde se muestran las opciones de olvido usuario o olvido contraseña
+#Paso 3 El usuario selecciona el botón de continuar
+#Paso 4 El sistema despliega la pantalla para pedir al usuario que introduzca el correo con el cual se registró
+#Paso 5 El usuario ingresa el correo 
+#Paso 5 El usuario selecciona el botón de Continuar   
+#Paso 6 El sistema muestra el mensaje de que envió la solicitud a el correo introducido 
+#Paso 7 El usuario selecciona el link enviado a su correo
+#Paso 8 El sistema despliega la pantalla de ingresar la contraseña. El caso de uso termina
+|-
+!colspan="2"|Escenario Alternativo
+|-
+|colspan="2"|
+#Paso 4 El empleado no ingreso correctamente el correo
+#Paso 4.1 Mostrar mensaje de ERROR
+#Paso 4.2 El caso de uso termina
+|-
+|}
+
