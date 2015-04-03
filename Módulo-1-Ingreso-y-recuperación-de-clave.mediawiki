@@ -8,7 +8,84 @@
 |TOT_RF_1_1
 |-
 !Requerimiento
-|El sistema deberá permitir el ingreso única y exclusivamente de aquellos que estén registrados en el sistema.
+|El sistema deberá enviarle un correo con un enlace a una página que le permita al usuario la recuperación o  ingreso de una nueva contraseña.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_1_2
+|-
+!Requerimiento
+|El sistema deberá tomar como datos para el ingreso al sistema: el nombre del usuario o correo con el que se registró y la contraseña. 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_1_3
+|-
+!Requerimiento
+|El sistema deberá permitirle al usuario en caso de olvidar su nombre de usuario, enviarle un mail al correo con el que se registró con el nombre de su usuario registrado. 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_1_4
+|-
+!Requerimiento
+|El sistema deberá permitirle al usuario cerrar su sesión.  
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_1_1
+|-
+!Requerimiento
+|El sistema deberá permitir el acceso al sistema solamente a aquellos usuarios que estén registrados en el sistema.  
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_1_2
+|-
+!Requerimiento
+|El sistema deberá permitirle al usuario recuperar o ingresar una nueva contraseña, no sin antes contestar correctamente la pregunta de seguridad con la que se registró. 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_1_3
+|-
+!Requerimiento
+|El campo de la contraseña debe mostrarse encriptado 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_1_4
+|-
+!Requerimiento
+|El campo de la respuesta de seguridad debe mostrarse encriptado 
 |-
 !Prioridad del Requerimiento
 |Alta
