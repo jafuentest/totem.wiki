@@ -216,7 +216,7 @@
 
 {|
 !Caso de Uso Responder pregunta de seguridad
-|TOT_CU_5_5_5  
+|TOT_CU_4_4_4  
 |-
 !Precondición
 |El usuario respondió exítosamente la pregunta de seguridad.
@@ -296,7 +296,7 @@
 
 {|
 !Caso de Uso Enviar SMS con nombre de usuario
-|TOT_CU_5_5_5  
+|TOT_CU_6_6_6  
 |-
 !Precondición
 |Los pasos de verificación de datos de seguridad fueron suministrados exitosamente.
@@ -332,7 +332,7 @@
 
 {|
 !Caso de Uso Enviar código de verificación 
-|TOT_CU_5_5_5  
+|TOT_CU_7_7_7  
 |-
 !Precondición
 |Los pasos de verificación de datos de seguridad fueron suministrados exitosamente.
