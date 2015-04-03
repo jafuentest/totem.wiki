@@ -41,7 +41,7 @@
 |TOT_RF_7_4
 |-
 !Requerimiento
-|El sistema deberá validar que la estructura del correo electrónico que el usuario desee utilizar sea la siguiente: <Correo>@<Dominio del correo>
+|El sistema deberá validar que la estructura del correo electrónico que el usuario desee utilizar sea la siguiente: "Correo"@"Dominio del correo"
 |-
 !Prioridad del Requerimiento
 |Alta
