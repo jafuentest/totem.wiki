@@ -20,6 +20,7 @@
 |-
 !Requerimiento
 |El sistema deberá permitir editar minutas de proyectos que se encuentren activos.
+
 |-
 !Prioridad del Requerimiento
 |Media
@@ -31,6 +32,7 @@
 |-
 !Requerimiento
 |El sistema tendrá la opción de consultar las minutas por fecha, proyecto y tema.
+
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -42,6 +44,7 @@
 |-
 !Requerimiento
 |El sistema deberá tener la opción de imprimir la minuta.
+
 |-
 !Prioridad del Requerimiento
 |Media
