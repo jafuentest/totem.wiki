@@ -19,7 +19,7 @@
 |TOT_RF_7_2
 |-
 !Requerimiento
-|El sistema deberá encriptar la clave que el usuario quiera registrar mediante el uso del algoritmo de encriptación sha 256.
+|El sistema debe permitir la modificación de la información de los usuarios , Solo se podrá modificar la siguiente información : clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -30,7 +30,7 @@
 |TOT_RF_7_3
 |-
 !Requerimiento
-|El sistema deberá validar que las cuentas de usuarios sean únicas por medio de la verificación del ID o username que el usuario desee utilizar.
+|El sistema deberá encriptar la clave que el usuario quiera registrar mediante el uso del algoritmo de encriptación sha 256.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -41,7 +41,7 @@
 |TOT_RF_7_4
 |-
 !Requerimiento
-|El sistema deberá validar que la estructura del correo electrónico que el usuario desee utilizar sea la siguiente: "Correo"@"Dominio del correo"
+|El sistema deberá validar que las cuentas de usuarios sean únicas por medio de la verificación del ID o username que el usuario desee utilizar.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -52,7 +52,7 @@
 |TOT_RF_7_5
 |-
 !Requerimiento
-|El sistema deberá disponer únicamente de los roles de Usuario y Administrador.
+|El sistema deberá validar que la estructura del correo electrónico que el usuario desee utilizar sea la siguiente: "Correo"@"Dominio del correo"
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -63,7 +63,7 @@
 |TOT_RF_7_6
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios con el rol de usuario editar y manejar minutas, casos de uso y manejar requerimientos.
+|El sistema deberá disponer únicamente de los roles de Usuario y Administrador.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -74,7 +74,7 @@
 |TOT_RF_7_7
 |-
 !Requerimiento
-|El sistema deberá permitir a las cuentas con rol de usuario consultar todos los demás módulos pero no editarlos.
+|El sistema deberá permitir a los usuarios con el rol de usuario editar y manejar minutas, casos de uso y manejar requerimientos.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -85,7 +85,7 @@
 |TOT_RF_7_8
 |-
 !Requerimiento
-|El sistema deberá permitir a las cuentas con rol de usuario imprimir cualquier reporte pero restringirá dicha acción sobre las facturas.
+|El sistema deberá permitir a las cuentas con rol de usuario consultar todos los demás módulos pero no editarlos.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -94,6 +94,17 @@
 {|
 !ID Requerimiento
 |TOT_RF_7_9
+|-
+!Requerimiento
+|El sistema deberá permitir a las cuentas con rol de usuario imprimir cualquier reporte pero restringirá dicha acción sobre las facturas.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_7_10
 |-
 !Requerimiento
 |El sistema deberá permitir a las cuentas con el rol de administrador editar y manejar minutas ,requerimientos, clientes, proyectos,usuarios e involucrados.
