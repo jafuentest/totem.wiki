@@ -5,7 +5,7 @@
 =Requerimientos=
 {|
 !ID Requerimiento
-|TOT_RF_3_1
+|TOT_RF_8_1
 |-
 !Requerimiento
 |El sistema deberá ...
@@ -16,7 +16,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_3_2
+|TOT_RF_8_2
 |-
 !Requerimiento
 |El sistema deberá ...
@@ -27,7 +27,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_3_3
+|TOT_RF_8_3
 |-
 !Requerimiento
 |El sistema deberá ...
@@ -38,7 +38,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_3_4
+|TOT_RF_8_4
 |-
 !Requerimiento
 |El sistema deberá ...
@@ -49,7 +49,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_3_5
+|TOT_RF_8_5
 |-
 !Requerimiento
 |El sistema deberá ...
@@ -58,54 +58,11 @@
 |Alta
 |}
 
-{|
-!ID Requerimiento
-|TOT_RF_3_6
-|-
-!Requerimiento
-|El sistema deberá ...
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_7
-|-
-!Requerimiento
-|El sistema deberá ...
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_8
-|-
-!Requerimiento
-|El sistema deberá ...
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_9
-|-
-!Requerimiento
-|El sistema deberá ...
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
 
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_3_1_1 Nombre Caso de Uso
+|TOT_CU_8_1_1 Nombre Caso de Uso
 |-
 !Precondición
 |Descripción 
