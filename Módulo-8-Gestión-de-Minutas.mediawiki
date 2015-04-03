@@ -8,7 +8,7 @@
 |TOT_RF_8_1
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la siguiente información: Proyecto al cual está asociada la minuta, motivo de la reunión, participantes, puntos tratados, desarrollo de puntos tratados, observaciones, acuerdos y compromisos, responsables de los acuerdos y compromisos.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -19,10 +19,10 @@
 |TOT_RF_8_2
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá permitir editar minutas de proyectos que se encuentren activos.
 |-
 !Prioridad del Requerimiento
-|Alta
+|Media
 |}
 
 {|
@@ -30,7 +30,7 @@
 |TOT_RF_8_3
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema tendrá la opción de consultar las minutas por fecha, proyecto y tema.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -41,22 +41,12 @@
 |TOT_RF_8_4
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá tener la opción de imprimir la minuta.
 |-
 !Prioridad del Requerimiento
-|Alta
+|Media
 |}
 
-{|
-!ID Requerimiento
-|TOT_RF_8_5
-|-
-!Requerimiento
-|El sistema deberá ...
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
 
 
 =Casos de Uso=
