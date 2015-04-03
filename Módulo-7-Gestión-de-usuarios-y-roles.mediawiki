@@ -19,7 +19,7 @@
 |TOT_RF_7_2
 |-
 !Requerimiento
-|El sistema debe permitir la modificación de la información de los usuarios , Solo se podrá modificar la siguiente información : clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|El sistema debe permitir la modificación de la información de los usuarios. Solo se podrá modificar la siguiente información : clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
 |-
 !Prioridad del Requerimiento
 |Alta
