@@ -171,3 +171,195 @@
 |-
 |}
 
+
+{|
+!Caso de Uso Ingresar datos de verificación
+|TOT_CU_3_3_3  
+|-
+!Precondición
+|El usuario solicitó Ayuda para renovar la contraseña o el nombre de usuario.
+|-
+!Condición Final de Éxito
+|Los datos de verificación solicitados fueron ingresados correctamente.
+|-
+!Condición Final de Fallo
+|No se pudo mandar el correo para renovar la contraseña o nombre de usuario.
+|-
+!Actor Primario
+|Empleado
+|-
+!Disparador 
+|Seleccionar el botón de Continuar 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El empleado introduce la respuesta para la verificación de datos
+##Paso 1.1 El empleado selecciona el botón Continuar
+#Paso 2 El sistema despliega la pantalla en donde informa al usuario que se envio el correo de solicitud de cambio   de usuario o contraseña.
+|-
+!colspan="2"|Escenario Alternativo
+|-
+|colspan="2"|
+#Paso 1 El empleado no ingreso correctamente los datos de verificación.
+#Paso 1.1 Mostrar mensaje de ERROR
+#Paso 1.2 El caso de uso termina
+|-
+|}
+
+
+
+
+
+
+
+
+{|
+!Caso de Uso Responder pregunta de seguridad
+|TOT_CU_5_5_5  
+|-
+!Precondición
+|El usuario respondió exítosamente la pregunta de seguridad.
+|-
+!Condición Final de Éxito
+|El usuario respondió la pregunta de seguridad.
+|-
+!Condición Final de Fallo
+|El usuario no respondió correctamente la pregunta de seguridad.
+|-
+!Actor Primario
+|Empleado
+|-
+!Disparador 
+|Seleccionar el botón Continuar
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El empleado introduce la respuesta de seguridad 
+##Paso 1.1 El empleado selecciona el botón Continuar
+#Paso 2 El sistema despliega la pantalla en donde informa al usuario que creo la contraseña nueva exítosamente.
+|-
+!colspan="2"|Escenario Alternativo
+|-
+|colspan="2"|
+#Paso 1 El empleado no ingresó correctamente la respuesta de seguridad.
+#Paso 1.1 Mostrar mensaje de ERROR
+#Paso 1.2 El caso de uso termina
+|-
+|}
+
+
+
+
+
+
+{|
+!Caso de Uso Cerrar Sesión
+|TOT_CU_5_5_5  
+|-
+!Precondición
+|El usuario inició sesión.
+|-
+!Condición Final de Éxito
+|El usuario cerró la sesión.
+|-
+!Condición Final de Fallo
+|El usuario no cerró la sesión del sistema.
+|-
+!Actor Primario
+|Empleado
+|-
+!Disparador 
+|Seleccionar el botón Cerrar sesión
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1 El empleado selecciona el botón de cerrar sesión. 
+##Paso 1.1 El sistema se devuelbe a la pagina del login. El caso de uso termina.
+|-
+!colspan="2"|Escenario Alternativo
+|-
+|colspan="2"|
+#Paso 1 La conexión a internet se cortó.
+#Paso 1.1 Mostrar mensaje de fuera de conexión 
+#Paso 1.2 El caso de uso termina
+|-
+|}
+
+
+
+
+
+
+
+{|
+!Caso de Uso Enviar SMS con nombre de usuario
+|TOT_CU_5_5_5  
+|-
+!Precondición
+|Los pasos de verificación de datos de seguridad fueron suministrados exitosamente.
+|-
+!Condición Final de Éxito
+|El usuario recibe el correo de cambio de contraseña.
+|-
+!Condición Final de Fallo
+|El usuario no suministro los datos de verificación de los datos de seguridad correctamente.
+|-
+!Actor Primario
+|Empleado
+|-
+!Disparador 
+|Suministrar datos de seguridad sasticfactoriamente
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+#Paso 1 El usuario genera los pasos de verificación de seguridad exitosamente.
+#Paso 1 El sistema envía un correo al usuario correspondiente con un link para el cambio de contraseña. |-
+!colspan="2"|Escenario Alternativo
+|-
+|colspan="2"|
+#Paso 1 El usuario no genero los pasos de verificación correctamente.
+#Paso 1.1 Mostrar mensaje de ERROR. 
+#Paso 1.2 El caso de uso termina.
+|-
+|}
+
+
+
+{|
+!Caso de Uso Enviar código de verificación 
+|TOT_CU_5_5_5  
+|-
+!Precondición
+|Los pasos de verificación de datos de seguridad fueron suministrados exitosamente.
+|-
+!Condición Final de Éxito
+|El usuario ingresó los datos de verificación de seguridad y el correo.
+|-
+!Condición Final de Fallo
+|El usuario no suministro correctamente los datos de verificación de seguridad.
+|-
+!Actor Primario
+|Empleado
+|-
+!Disparador 
+|Suministrar datos de seguridad correctamente
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+#Paso 1 El usuario genera los pasos de verificación de seguridad exitosamente.
+#Paso 1 El sistema envía un código de verificación para validar que los datos son correctos. |-
+!colspan="2"|Escenario Alternativo
+|-
+|colspan="2"|
+#Paso 1 El usuario no genero los pasos de verificación correctamente.
+#Paso 1.1 Mostrar mensaje de ERROR. 
+#Paso 1.2 El caso de uso termina.
+|-
+|}
