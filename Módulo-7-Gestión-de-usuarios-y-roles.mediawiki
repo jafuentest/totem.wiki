@@ -19,7 +19,7 @@
 |TOT_RF_7_2
 |-
 !Requerimiento
-|El sistema debe permitir la modificación de la información de los usuarios. Solo se podrá modificar la siguiente información : clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|El sistema deberá permitir modificar la información de los usuarios. Solo se podrá modificar la siguiente información: clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -30,7 +30,7 @@
 |TOT_RF_7_3
 |-
 !Requerimiento
-|El sistema deberá encriptar la clave que el usuario quiera registrar mediante el uso del algoritmo de encriptación sha 256.
+|El sistema deberá encriptar la clave que el usuario quiera registrar mediante el uso del algoritmo sha 256.
 |-
 !Prioridad del Requerimiento
 |Alta
