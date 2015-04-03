@@ -16,8 +16,3 @@ Blah blah
 ###Asunciones y Dependencias
 ===
 
-
-
-###Resumen 
-====
-Blah blah
