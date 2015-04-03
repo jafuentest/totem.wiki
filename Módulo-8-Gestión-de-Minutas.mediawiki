@@ -23,7 +23,7 @@
 
 |-
 !Prioridad del Requerimiento
-|Media
+|Alta
 |}
 
 {|
@@ -35,7 +35,7 @@
 
 |-
 !Prioridad del Requerimiento
-|Alta
+|Media
 |}
 
 {|
@@ -47,7 +47,7 @@
 
 |-
 !Prioridad del Requerimiento
-|Media
+|Alta
 |}
 
 
