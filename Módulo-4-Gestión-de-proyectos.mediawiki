@@ -98,18 +98,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_9
 |-
 !Requerimiento
-|El sistema deberá presentara la información dependiendo del rol que cumpla el usuario.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_4_10
-|-
-!Requerimiento
-|El sistema deberá mostrar una lista con toda la información relacionada con los proyectos a los que está asociado un usuario o una empresa.
+|El sistema deberá mostrar una lista con los requerimientos funcionales y no funcionales, los casos de uso asociados a ese proyecto y las personas involucradas a ese proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
