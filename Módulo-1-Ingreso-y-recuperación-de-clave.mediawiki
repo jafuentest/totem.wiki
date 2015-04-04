@@ -12,7 +12,11 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Requisito
+|-}
+
 
 {|
 !ID Requerimiento
@@ -23,7 +27,10 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Requisito
+|-}
 
 {|
 !ID Requerimiento
@@ -34,7 +41,10 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Requisito
+|-}
 
 {|
 !ID Requerimiento
@@ -45,7 +55,10 @@
 |-
 !Prioridad del Requerimiento
 |Media
-|}
+|-
+!Tipo de Requerimiento
+|Requisito
+|-}
 
 {|
 !ID Requerimiento
@@ -56,7 +69,10 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Restricción
+|-}
 
 {|
 !ID Requerimiento
@@ -67,7 +83,10 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Restricción
+|-}
 
 {|
 !ID Requerimiento
@@ -78,7 +97,10 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Restricción
+|-}
 
 {|
 !ID Requerimiento
@@ -89,7 +111,10 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|}
+|-
+!Tipo de Requerimiento
+|Restricción
+|-}
 
 =Casos de Uso=
 {|
