@@ -52,7 +52,7 @@
 |TOT_RF_5_5
 |-
 !Requerimiento
-| El sistema deberá permitir buscar requerimientos funcionales y no funcionales que se encuentran asociados a un proyecto en específico. ESPECIFICA COMO LOS VAS A BUSCAR, NOMBRE, ID, NUMERO?
+| El sistema deberá permitir buscar requerimientos funcionales y no funcionales, por ID y por descripción, que se encuentran asociados a un proyecto en específico.
 |-
 !Prioridad del Requerimiento
 |Media.
@@ -63,7 +63,7 @@
 |TOT_RF_5_6
 |-
 !Requerimiento
-| El sistema deberá imprimir la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por ID. PERMITIR CONSULTAR LISTA DE REQUERIMIENTOS ORDENADOS POR ID
+| El sistema deberá permitir consultar la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por ID.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -74,7 +74,7 @@
 |TOT_RF_5_7
 |-
 !Requerimiento
-| El sistema deberá imprimir la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por su prioridad. PERMITIR CONSULTAR LISTA DE REQUERIMIENTOS ORDENADOS POR Priodidad
+| El sistema deberá permitir consultar la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por su prioridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -85,7 +85,7 @@
 |TOT_RF_5_8
 |-
 !Requerimiento
-| El sistema deberá imprimir la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por ID. IGUAL QUE ANTES
+| El sistema deberá permitir consultar la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por ID.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -96,7 +96,7 @@
 |TOT_RF_5_9
 |-
 !Requerimiento
-| El sistema deberá imprimir la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por su prioridad.IGUAL QUE ANTES
+| El sistema deberá permitir consultar la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por su prioridad.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -108,7 +108,7 @@
 |TOT_RF_5_10
 |-
 !Requerimiento
-| El sistema deberá permitir la actualización del status de “No Finalizado” a “Finalizado” de un requerimiento funcional o no funcional. ASOCIADO A UN PROYECTO?
+| El sistema deberá permitir la actualización del status de “No Finalizado” a “Finalizado” de un requerimiento funcional o no funcional, asociado a un proyecto en específico. 
 |-
 !Prioridad del Requerimiento
 |Media.
