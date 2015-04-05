@@ -12,9 +12,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Requisito
 |-}
 
 
@@ -27,9 +24,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Requisito
 |-}
 
 {|
@@ -41,9 +35,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Requisito
 |-}
 
 {|
@@ -55,9 +46,6 @@
 |-
 !Prioridad del Requerimiento
 |Media
-|-
-!Tipo de Requerimiento
-|Requisito
 |-}
 
 {|
@@ -69,9 +57,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Restricción
 |-}
 
 {|
@@ -83,9 +68,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Restricción
 |-}
 
 {|
@@ -97,9 +79,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Restricción
 |-}
 
 {|
@@ -111,9 +90,6 @@
 |-
 !Prioridad del Requerimiento
 |Alta
-|-
-!Tipo de Requerimiento
-|Restricción
 |-}
 
 =Casos de Uso=
