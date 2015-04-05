@@ -8,7 +8,7 @@
 |TOT_RF_7_1
 |-
 !Requerimiento
-|El sistema deberá permitir el registro de nuevos usuarios, almacenando la siguiente información :ID o username, clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|El sistema deberá permitir el registro de nuevos usuarios, almacenando la siguiente información por usuario : username, clave, nombre y apellido del usuario, cargo del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -19,7 +19,7 @@
 |TOT_RF_7_2
 |-
 !Requerimiento
-|El sistema deberá permitir modificar la información de los usuarios. Solo se podrá modificar la siguiente información: clave, nombre y apellido del usuario, rol del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|El sistema deberá permitir modificar la información de los usuarios. Solo se podrá modificar la siguiente información: clave, nombre y apellido del usuario, cargo del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -30,7 +30,7 @@
 |TOT_RF_7_3
 |-
 !Requerimiento
-|El sistema deberá encriptar la clave que el usuario quiera registrar o modificar mediante el uso del algoritmo sha 256.
+|El sistema deberá almacenar la clave del usuario encriptada utilizando el algoritmo SHA-256.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -41,7 +41,7 @@
 |TOT_RF_7_4
 |-
 !Requerimiento
-|El sistema deberá validar que las cuentas de usuarios sean únicas por medio de la verificación del ID o username que el usuario desee utilizar.
+|El sistema deberá validar que las cuentas de usuarios sean únicas por medio del username.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -55,9 +55,9 @@
 |El sistema deberá validar que la estructura del correo electrónico que el usuario desee utilizar sea la siguiente: "Correo"@"Dominio del correo"
 |-
 !Prioridad del Requerimiento
-|Alta
+|Media
 |}
-
+REVISAR ACA
 {|
 !ID Requerimiento
 |TOT_RF_7_6
@@ -68,7 +68,7 @@
 !Prioridad del Requerimiento
 |Alta
 |}
-
+REVISAR ACA TAMBIEN
 {|
 !ID Requerimiento
 |TOT_RF_7_7
@@ -79,7 +79,7 @@
 !Prioridad del Requerimiento
 |Alta
 |}
-
+REVISAR ACA TAMBIEN
 {|
 !ID Requerimiento
 |TOT_RF_7_8
@@ -90,7 +90,7 @@
 !Prioridad del Requerimiento
 |Alta
 |}
-
+REVISAR ACA TAMBIEN
 {|
 !ID Requerimiento
 |TOT_RF_7_9
@@ -101,7 +101,7 @@
 !Prioridad del Requerimiento
 |Alta
 |}
-
+REVISAR ACA TAMBIEN
 {|
 !ID Requerimiento
 |TOT_RF_7_10
