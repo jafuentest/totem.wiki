@@ -9,7 +9,7 @@
 |TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá crear proyectos.
+|El sistema deberá crear proyectos. SER MAS ESPEFICICO
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -32,7 +32,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_3
 |-
 !Requerimiento
-|El sistema deberá modificar proyectos que ya hayan sido creados.
+|El sistema deberá modificar proyectos que ya hayan sido creados.SER MAS ESPEFICICO
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -54,7 +54,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_5
 |-
 !Requerimiento
-|El sistema deberá activar un proyecto.
+|El sistema deberá activar un proyecto. Este y el 6 pueden ir en uno solo
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -87,7 +87,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_8
 |-
 !Requerimiento
-|El sistema deberá generar el documento ERS como producto final entregable.
+|El sistema deberá generar el documento ERS como producto final entregable. ESPECIFICAR QUE ES POR PROYECTO
 |-
 !Prioridad del Requerimiento
 |Alta
