@@ -47,7 +47,7 @@ Versión|Fecha|Descripción|Autor
 
 [resumen]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n#referencias
 
-[descripcion]: https://github.com/jafuentest/totem/wiki/2.--Descripci%C3%B3n-General/#caracteristicas
+[descripcion]: https://github.com/jafuentest/totem/wiki/2.--Descripci%C3%B3n-General/
 [perspectiva]: https://github.com/jafuentest/totem/wiki/2.--Descripci%C3%B3n-General#perspectiva-del-producto
 [funciones]: https://github.com/jafuentest/totem/wiki/2.--Descripci%C3%B3n-General#funciones-del-producto
 [caracteristicas]: https://github.com/jafuentest/totem/wiki/2.--Descripci%C3%B3n-General#-caracter%C3%ADsticas-del-usuario
