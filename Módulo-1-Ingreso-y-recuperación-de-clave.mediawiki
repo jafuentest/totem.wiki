@@ -20,7 +20,7 @@
 |TOT_RF_1_2
 |-
 !Requerimiento
-|El sistema deberá tomar como datos para el ingreso al sistema: el nombre del usuario y la contraseña. 
+|El sistema deberá tomar como datos para el ingreso al sistema: el nombre del usuario (Quite lo del correo -SV) y la contraseña. 
 |-
 !Prioridad del Requerimiento
 |Alta
