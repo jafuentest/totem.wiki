@@ -75,7 +75,7 @@
 |TOT_RNF_1_3
 |-
 !Requerimiento
-|El campo de la contraseña debe mostrarse encriptado 
+|El campo de la contraseña debe mostrarse oculto 
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -86,7 +86,7 @@
 |TOT_RNF_1_4
 |-
 !Requerimiento
-|El campo de la respuesta de seguridad debe mostrarse encriptado 
+|El campo de la respuesta de seguridad debe mostrarse oculto 
 |-
 !Prioridad del Requerimiento
 |Alta
