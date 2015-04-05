@@ -63,7 +63,7 @@ REVISAR ACA
 |TOT_RF_7_6
 |-
 !Requerimiento
-|El sistema deberá disponer únicamente de los roles de Usuario y Administrador.
+|El sistema deberá tener únicamente dos roles Usuario y Administrador.
 |-
 !Prioridad del Requerimiento
 |Alta
