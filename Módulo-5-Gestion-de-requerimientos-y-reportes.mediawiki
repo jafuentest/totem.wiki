@@ -8,7 +8,7 @@
 |TOT_RF_5_1
 |-
 !Requerimiento
-|El sistema deberá validar el status del proyecto, sólo en caso de encontrarse “Activo”, es posible agregar, modificar y eliminar requerimientos. ESTO ESTA BIEN PERO DEBE ESTAR EN OTRO ORDEN ES DECIR DICES QUE EL SISTEMA TE PERMITE MODIFICAR SOLO CUANDO VALIDE QUE ESTA ACTIVO
+|El sistema deberá permitir agregar, modificar y eliminar requerimientos, solo cuando valide que el proyecto se encuentra activo.
 |-
 !Prioridad del Requerimiento
 |Alta
