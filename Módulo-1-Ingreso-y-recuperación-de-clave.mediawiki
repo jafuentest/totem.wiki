@@ -129,6 +129,7 @@
 |-
 !Condición Final de Fallo
 |El usuario no puede iniciar sesión. El usuario no está registrado en la Base de Datos.
+|-
 !Actor Primario
 |Usuario
 |-
