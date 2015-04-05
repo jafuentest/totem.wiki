@@ -19,7 +19,7 @@
 |TOT_RF_8_2
 |-
 !Requerimiento
-|El sistema deberá permitir editar minutas de proyectos que se encuentren activos.
+|El sistema deberá permitir editar minutas de proyectos que se encuentren activos. ESPECIFICAR QUE CAMPOS SE PUEDEN EDITAR SI TODOS O ALGUNOS
 
 |-
 !Prioridad del Requerimiento
@@ -43,7 +43,7 @@
 |TOT_RF_8_4
 |-
 !Requerimiento
-|El sistema deberá tener la opción de imprimir la minuta.
+|El sistema deberá tener la opción de imprimir la minuta. ESPECIFICAR COMO SE VA A IMPRIMIR LA MINUTA, PDF, DOC, a la impresora ETC?
 
 |-
 !Prioridad del Requerimiento
