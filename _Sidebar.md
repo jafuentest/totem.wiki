@@ -1,4 +1,4 @@
-# My menu
+# Índice
 * [Introducción][home]
    + [Próposito][proposito]
 * [Descripción][descripcion]
