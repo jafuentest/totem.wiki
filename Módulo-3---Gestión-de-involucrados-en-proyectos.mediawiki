@@ -136,16 +136,14 @@ software.
 #  El actor presiona el botón de “Si”.
 #  El sistema muestra un mensaje “El empleado se ha agregado correctamente”. 
 #  El actor presiona el botón “Aceptar”.
-#  El sistema agrega el empleado y se regresa al paso numero 2: El caso de uso 
-:termina.
+#  El sistema agrega el empleado y se regresa al paso numero 2:El caso de uso termina.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 6.1. El actor presiona el botón “Cancelar” :
-:6.1.1 El sistema regresa a la página principal del actor. El caso de 
-:uso termina.
+:6.1.1 El sistema regresa a la página principal del actor.El caso de uso termina.
 6.2. El actor no selecciona un empleado y presiona el botón “Agregar” :
 :6.2.1 Se muestra mensaje de error. 
 :6.2.2 Se regresa al paso número 2.
