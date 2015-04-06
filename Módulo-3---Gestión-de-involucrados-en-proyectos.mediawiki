@@ -1,7 +1,6 @@
 =Módulo 3 - Gestión de involucrados en proyectos =
 ==Gestión de involucrados en proyectos==
-===Este módulo se encarga de la gestión de los involucrados en los proyectos, 
-:tanto el personal de los clientes como de la compañia del software===
+===Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañia del software===
 
 =Requerimientos=
 {|
