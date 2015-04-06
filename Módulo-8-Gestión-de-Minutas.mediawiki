@@ -67,8 +67,8 @@
 |Minuta no guardada en la BD.
 |-
 !Actor Primario
-|Usuario
-Administrador
+|=Usuario=
+ =Administrador=
 |-
 !Disparador
 |Seleccionar la opción "Gestión de Documentos" → "Gestión de minutas" → "Crear Minuta".
@@ -76,13 +76,15 @@ Administrador
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
- 1. El actor selecciona la opción “Gestión de Documentos” → “Gestión de minutas” → "Crear Minuta".
+ 1. El actor selecciona la opción “Gestión de Documentos” → “Gestión de minutas” → 
+"Crear Minuta".
  2. El sistema carga y muestra todos los proyectos activos.
  3. El actor selecciona el proyecto deseado.
  4. El sistema muestra el formulario para crear la minuta.
  5. El usuario introduce los datos necesarios para crear la minuta.
  6. El usuario selecciona la opción registrar minuta.
- 7. El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado y la guarda en la BD.
+ 7. El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado 
+y la guarda en la BD.
 |-
 !colspan="2"|Extensiones
 |-
@@ -98,11 +100,11 @@ Administrador
 
 {|
 !Caso de Uso
-|TOT_CU_8_2_2 Modificar minuta
+|TOT_CU_8_2_2 Modificar minuta.
 |-
 !Precondición
-|Proyecto previamente existente y activo.
-              Minuta a editar existente.
+|=Proyecto previamente existente y activo.=
+=Minuta a editar existente.=
 |-
 !Condición Final de Éxito
 |Minuta editada y registrada en la BD.
@@ -111,8 +113,8 @@ Administrador
 |Minuta no guardada en la BD.
 |-
 !Actor Primario
-|Usuario
-                Administrador
+|=Usuario=
+ =Administrador=
 |-
 !Disparador
 |Seleccionar la opción "Gestión de Documentos" → "Gestión de minutas" → "Consultar Minutas".
@@ -120,13 +122,17 @@ Administrador
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
- 1. El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas" → "Consultar Minutas".
+ 1. El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas" → 
+"Consultar Minutas".
  2. El sistema carga y muestra todos los proyectos.
  3. El actor selecciona el proyecto deseado.
- 4. El sistema despliega una pantalla con información general del proyecto y con una lista de minutas asociadas.
- 5. El actor selecciona la minuta de la lista que desea modifcar y presiona el botón “Modificar minuta” (Esta opción no se mostrará 
+ 4. El sistema despliega una pantalla con información general del proyecto y con una 
+lista de minutas asociadas.
+ 5. El actor selecciona la minuta de la lista que desea modificar y presiona el botón 
+“Modificar minuta” (Esta opción no se mostrará 
 si el proyecto seleccionado no se encuentra activo).
- 6. El sistema muestra el formulario de modificar minutas con los datos cargados de la minuta a editar.
+ 6. El sistema muestra el formulario de modificar minutas con los datos cargados de la minuta 
+a editar.
  7. El actor modifica los datos que desea modificar de la minuta.
  8. El actor selecciona la opción "Salvar minuta".
  9. El sistema preguntará "¿Está seguro que desea editar minuta?".
@@ -144,5 +150,47 @@ si el proyecto seleccionado no se encuentra activo).
 9.1.1-A. Error al modificar la minuta y guardarla en la BD.
   A1. Mensaje de Error. El CU termina.
   A2. Volver al paso 8.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_8_3_3 Consultar minuta.
+|-
+!Precondición
+|Proyecto previamente existente.
+|-
+!Condición Final de Éxito
+|Minutas cargadas y mostradas al usuario.
+|-
+!Condición Final de Fallo
+|Minutas no cargadas ni mostradas al usuario.
+|-
+!Actor Primario
+|=Usuario=
+ =Administrador=
+|-
+!Disparador
+|Seleccionar la opción "Gestión de Documentos" → "Gestión de minutas" → "Consultar Minutas".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+1. El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas" → "Consultar Minutas".
+2. El sistema carga y muestra todos los proyectos.
+3. El actor selecciona el proyecto deseado.
+4. El sistema despliega una pantalla con información general del proyecto y con una lista de minutas asociadas.
+5. El usuario selecciona la minuta que desea consultar y selecciona la opción "Ver minuta".
+6. El sistema carga y muestra toda la información asociada a la minuta. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. Error al cargar y mostrar los proyectos.
+  A1. Mensaje de error. El CU termina.
+  A2. Volver al paso 1.
+6-A. Error al cargar y mostrar la información asociada a la minuta.
+  A1. Mensaje de error. El CU termina.
+  A2. Volver al paso 4.
 |-
 |}
