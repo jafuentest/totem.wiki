@@ -208,76 +208,244 @@ software.
 
 {|
 !Caso de Uso
-|TOT_CU_3_1_1 Nombre Caso de Uso
+|TOT_CU_3_2_3 Eliminar personal involucrado de la empresa cliente.
 |-
 !Precondición
-|Descripción 
+|Se debe haber agregado al cliente involucrado [TOT_CU_3_1_1].
 |-
 !Condición Final de Éxito
-|Descripción
+|El empleado involucrado se ha elimina correctamente.
 |-
 !Condición Final de Fallo
-|Descripción
+|No se pudo eliminar el empleado involucrado.
 |-
 !Actor Primario
-|Nombre
+|Administrador.
 |-
 !Disparador
-|Descripción
+|El actor selecciona la opción de “Eliminar Empleado Involucrado”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+#El actor selecciona la opción de “Eliminar personal involucrado de la empresa cliente”.
+#El sistema muestra una lista con todos los empleados cargados en el sistema.
+#El actor selecciona el empleado que desea eliminar y presiona el botón “Eliminar”. 
+#El sistema pregunta si está seguro que desea eliminar el empleado.
+#El actor presiona el botón de “Si”.
+#El sistema muestra un mensaje “el empleado se eliminó correctamente”. 
+#El actor presiona el botón “Aceptar”.
+#El sistema elimina el empleado y se regresa al paso número 2: El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+3.1. El actor presiona el botón “Cancelar” :
+:3.1.1 El sistema regresa a la página principal del actor. El caso de uso termina.
+3.2. El actor no selecciona un empleado y presiona el botón “Eliminar” :
+:3.2.1 Se muestra mensaje de error. 
+:3.2.2 Se regresa al paso 2.
+5.1 El actor presiona el botón “No” :
+:5.1.1 Se regresa al paso 2.
 |-
 |}
 
 {|
 !Caso de Uso
-|TOT_CU_3_1_1 Nombre Caso de Uso
+|TOT_CU_3_4_4 Eliminar personal involucrado de la compañía de software.
 |-
 !Precondición
-|Descripción 
+|Se debe haber agregado al personal involucrado de la compañía del software [TOT_CU_3_3_2].
 |-
 !Condición Final de Éxito
-|Descripción
+|El empleado involucrado se elimina correctamente.
 |-
 !Condición Final de Fallo
-|Descripción
+|No se pudo eliminar el empleado involucrado.
 |-
 !Actor Primario
-|Nombre
+|Administrador.
 |-
 !Disparador
-|Descripción
+|El actor selecciona la opción de “Eliminar Empleado Involucrado”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+#El actor selecciona la opción de “Eliminar personal involucrado de la compañía de software”.
+#El sistema muestra una lista con todos los empleados cargados en el sistema.
+#El actor selecciona el empleado que desea eliminar y presiona el botón “Eliminar”. 
+#El sistema pregunta si está seguro que desea eliminar el empleado.
+#El actor presiona el botón de “Si”.
+#El sistema muestra un mensaje “el empleado se eliminó correctamente”. 
+#El actor presiona el botón “Aceptar”.
+#El sistema eliminara el empleado y se regresa al paso número 2: El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+3.1. El actor presiona el botón “Cancelar” :
+:3.1.1 El sistema regresa a la página principal del actor. El CU termina.
+3.2. El actor no selecciona un empleado y presiona el botón “Eliminar” :
+:3.2.1 Se muestra mensaje de error. 
+:3.2.2 Se regresa al paso número 2.
+5.1 El actor presiona el botón “No” :
+:5.1.1 Se regresa al paso número 2.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_6_5 Modificar rol al personal involucrado.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado [TOT_CU_3_1_1 o TOT_CU_3_3_2].
+|-
+!Condición Final de Éxito
+|Modificación del rol exitosamente.
+|-
+!Condición Final de Fallo
+|No aplica.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la sección de " Modificar rol al personal involucrado".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de " Modificar rol al personal involucrado".
+#El sistema muestra un listado del personal involucrado.
+#El actor selecciona el empleado que desea asignarle el rol.
+#El sistema muestra un listado de roles: líder, técnico, desarrollador, cliente, programador.
+#El actor selecciona el rol.
+#El sistema verifica si el rol asignado es una opción verdadera.
+#El actor presiona el botón “Asignar”
+#El sistema pregunta si está seguro de asignar el rol.
+#El Actor presiona la opción “Si”.
+#El sistema asignara el rol y se regresa al paso número 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+9.1. El actor presiona la opción "No".
+:9.1.2. El sistema se regresa ah el paso número 4.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_8_6 Consultar Personal involucrado de la Compañía de Software.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado de la compañía de software [TOT_CU_3_3_2].
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del empleado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del empleado.
+|-
+!Actor Primario
+|Administrador o Usuario.
+|-
+!Disparador
+|El actor selecciona la opción de “Consultar Personal de la Compañía de Software”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Personal  Involucrado de la Compañía de Software”.
+#El actor selecciona el proyecto a consultar.
+#El sistema muestra una lista con todos los empleados cargados en el sistema.
+#El actor selecciona el empleado que desea consultar y presiona el botón “Aceptar”. 
+#El sistema muestra los datos básicos del empleado.
+#El administrador o el empleado presiona el botón de “Regresar”
+#Se regresa a la página principal del actor: El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1. El actor presiona el botón “Cancelar” :
+:4.1.1. El sistema regresa a la página principal del actor. El Caso de Uso termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|CU_3_7_7 Consultar Personal Involucrado de la Empresa Cliente.
+|-
+!Precondición
+|Se debe haber agregado al cliente involucrado [TOT_CU_3_1_1].
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del empleado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del empleado.
+|-
+!Actor Primario
+|Administrador o Usuario.
+|-
+!Disparador
+|El actor selecciona la opción de “Consultar Personal de la Empresa Cliente”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Personal involucrado de la Empresa Cliente”.
+#El actor selecciona el proyecto a consultar.
+#El sistema muestra una lista con todos los empleados cargados en el sistema.
+#El actor selecciona el empleado que desea consultar y presiona el botón “Aceptar”. 
+#El sistema muestra los datos básicos del empleado.
+#El administrador o el empleado presiona el botón de “Regresar”
+#Se regresa a la página principal del actor: El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1. El actor presiona el botón “Cancelar” :
+:4.1.1. El sistema regresa a la página principal del actor. El Caso de Uso termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_9_8 Consultar Personal Involucrados del Proyecto.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado [TOT_CU_3_1_1 y TOT_CU_3_3_2].
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del personal involucrado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Consultar Personal Involucrados del Proyecto”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Personal Involucrados del Proyecto”.
+#El actor selecciona el proyecto a consultar.
+#El sistema muestra una lista con todos los empleados involucrados cargados en el sistema.
+#El actor selecciona el empleado involucrado que desea consultar y presiona el botón “Aceptar”. 
+#El sistema muestra los datos básicos del empleado involucrado.
+#El administrador o el empleado presiona el botón de “Regresar”
+#Se regresa a la página principal del actor: El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.1. El actor presiona el botón “Cancelar” :
+:4.1.1. El sistema regresa a la página principal del actor. El Caso de Uso termina.
 |-
 |}
