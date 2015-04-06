@@ -144,16 +144,16 @@ software.
 |-
 |colspan="2"|
 6.1. El actor presiona el botón “Cancelar” :
-:1 El sistema regresa a la página principal del actor. 
-        El caso de uso termina.
+:6.1.1 El sistema regresa a la página principal del actor. El caso de 
+       uso termina.
 6.2. El actor no selecciona un empleado y presiona el botón “Agregar” :
-  6.2.1 Se muestra mensaje de error. 
-  6.2.2 Se regresa al paso número 2.
+:6.2.1 Se muestra mensaje de error. 
+:6.2.2 Se regresa al paso número 2.
 6.3. El actor no selecciona un rol y presiona el botón “Agregar” :
-  6.3.1 Se muestra mensaje de error. 
-  6.3.2 Se regresa al paso número 3.
+:6.3.1 Se muestra mensaje de error. 
+:6.3.2 Se regresa al paso número 3.
 8.1 El actor presiona el botón “No” :
-  8.1.1 Se regresa al paso número 2.
+:8.1.1 Se regresa al paso número 2.
 
 |-
 |}
