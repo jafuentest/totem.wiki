@@ -68,7 +68,8 @@
 |-
 !Actor Primario
 |Usuario
- Administrador
+|-
+|Administrador
 |-
 !Disparador
 |Seleccionar la opción "Gestión de Documentos" → "Gestión de minutas" → "Crear Minuta".
