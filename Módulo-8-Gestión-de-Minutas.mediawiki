@@ -141,7 +141,7 @@ y la guarda en la BD.
 2-A. Error al cargar y mostrar los proyectos.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 1.
-9.a.i-A. Error al modificar la minuta y guardarla en la BD.
+9.i.a-A. Error al modificar la minuta y guardarla en la BD.
 :A1. Mensaje de Error. El CU termina.
 :A2. Volver al paso 8.
 |-
