@@ -30,7 +30,8 @@
 |TOT_RF_3_3
 |-
 !Requerimiento
-|El sistema deberá asignar al proyecto el personal involucrado de la compañía de software.
+|El sistema deberá asignar al proyecto el personal involucrado de la compañía de 
+software.
 |-
 !Prioridad del Requerimiento
 |Alta
