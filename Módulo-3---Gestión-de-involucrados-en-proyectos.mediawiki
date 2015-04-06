@@ -106,6 +106,50 @@ software.
 =Casos de Uso=
 {|
 !Caso de Uso
+|TOT_CU_3_1_1 Agregar personal involucrado de la empresa cliente y su rol.
+|-
+!Precondición
+|Se debe haber creado el cliente (caso de uso) y el proyecto (caso de uso)
+|-
+!Condición Final de Éxito
+|El personal involucrado se ha agregado correctamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar al personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Agregar personal de la empresa cliente”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.  El actor selecciona la opción de “Agregar personal de la empresa cliente”.
+#2.  El sistema muestra una lista con todos los empleados cargados en el sistema.
+#3.  El sistema muestra un listado de roles: líder, técnico, desarrollador, cliente, programador.
+#4.  El actor selecciona el empleado que desea agregar.
+#5.  El actor selecciona el rol a otorgar al empleado.
+#6.  El actor presiona el botón “Agregar”
+#7.  El sistema pregunta si está seguro que desea Agregar el empleado.
+#8.  El actor presiona el botón de “Si”.
+#9.  El sistema muestra un mensaje “El empleado se ha agregado correctamente”. 
+#10. El actor presiona el botón “Aceptar”.
+#11. El sistema agrega el empleado y se regresa al paso numero 2: El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
 |TOT_CU_3_1_1 Nombre Caso de Uso
 |-
 !Precondición
@@ -141,3 +185,270 @@ software.
 #Paso 3
 |-
 |}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Nombre Caso de Uso
+|-
+!Precondición
+|Descripción 
+|-
+!Condición Final de Éxito
+|Descripción
+|-
+!Condición Final de Fallo
+|Descripción
+|-
+!Actor Primario
+|Nombre
+|-
+!Disparador
+|Descripción
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Paso 1
+##Paso 1.1
+##Paso 1.2
+###Paso 1.2.1
+#Paso 2
+#Paso 3
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#Paso 1
+#Paso 2
+#Paso 3
+|-
+|}
+
