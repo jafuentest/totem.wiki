@@ -19,7 +19,7 @@
 |TOT_RF_8_2
 |-
 !Requerimiento
-|El sistema deberá permitir editar minutas de proyectos que se encuentren activos. ESPECIFICAR QUE CAMPOS SE PUEDEN EDITAR SI TODOS O ALGUNOS
+|El sistema deberá permitir editar minutas (todos los campos) de proyectos que se encuentren activos.
 
 |-
 !Prioridad del Requerimiento
@@ -55,38 +55,43 @@
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_8_1_1 Nombre Caso de Uso
+|TOT_CU_8_1_1 Crear minuta
 |-
 !Precondición
-|Descripción 
+|Proyecto previamente existente y activo.
 |-
 !Condición Final de Éxito
-|Descripción
+|Minuta creada y registrada en la BD.
 |-
 !Condición Final de Fallo
-|Descripción
+|Minuta no guardada en la BD
 |-
 !Actor Primario
-|Nombre
+|Usuario
+ Administrador
 |-
 !Disparador
-|Descripción
+|Seleccionar la opción "Gestión de Documentos" → "Gestión de minutas" → "Crear Minuta".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+ 1. El actor selecciona la opción “Gestión de Documentos” → “Gestión de minutas” → "Crear Minuta".
+ 2. El sistema carga y muestra todos los proyectos activos.
+ 3. El actor selecciona el proyecto deseado.
+ 4. El sistema muestra el formulario para crear la minuta.
+ 5. El usuario introduce los datos necesarios para crear la minuta.
+ 6. El usuario selecciona la opción registrar minuta.
+ 7. El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado y la guarda en la BD.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+ 2-A. Error al cargar y mostrar los proyectos activos.
+  A1. Mensaje de error. El CU termina.
+  A2. Volver al paso 1.
+ 7-A. Error al guardar la minuta en la BD.
+  A1. Mensaje de error, CU termina.
+  A2. volver al paso 6.
 |-
 |}
