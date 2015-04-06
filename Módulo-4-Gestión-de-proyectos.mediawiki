@@ -9,7 +9,7 @@
 |TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá crear proyectos. SER MAS ESPEFICICO
+|El sistema deberá permitir al usuario crear proyectos con un código de proyecto, nombre del proyecto, status del proyecto (activado, desactivado) y una breve descripción de lo que consiste el proyecto. 
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -20,8 +20,7 @@
 |TOT_RF_4_2
 |-
 !Requerimiento
-|El sistema deberá consultar los 
-proyectos creados según su estatus (activo e inactivo).
+|El sistema deberá permitir a los usuarios consultar los  proyectos existentes asociados a su cuenta según el status de los mismos (activo e inactivo), además de poder consultar quienes participan (empresas desarrolladoras, clientes y trabajadores pertenecientes a las mismas) y toda la información general del proyecto (requerimientos funcionales y no funcionales, casos de uso, minutas)
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -32,7 +31,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_3
 |-
 !Requerimiento
-|El sistema deberá modificar proyectos que ya hayan sido creados.SER MAS ESPEFICICO
+|El sistema deberá permitir a los usuarios modificar la información referente a los proyectos existentes asociados a su cuenta, siempre y cuando tenga los permisos para realizar esta acción.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -43,7 +42,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_4
 |-
 !Requerimiento
-|El sistema permitirá la eliminación de uno o varios proyectos.
+|El sistema permitirá a los usuarios eliminar proyectos existentes siempre y cuando estos estén asociados a su cuenta y el usuario posea los permisos pertinentes para realizar la operación.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -54,7 +53,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_5
 |-
 !Requerimiento
-|El sistema deberá activar un proyecto. Este y el 6 pueden ir en uno solo
+|El sistema deberá permitir a los usuarios activar un proyecto, siempre y cuando el usuario posea los permisos pertinentes para realizar la operación
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -65,7 +64,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_6
 |-
 !Requerimiento
-|El sistema deberá desactivar un proyecto.
+|El sistema deberá permitir a los usuarios desactivar  un proyecto, siempre y cuando el usuario posea los permisos pertinentes para realizar la operación.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -76,7 +75,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_7
 |-
 !Requerimiento
-|El sistema deberá generar la factura asociada a un proyecto.
+|El sistema deberá permitir a los usuarios generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -87,7 +86,7 @@ proyectos creados según su estatus (activo e inactivo).
 |TOT_RF_4_8
 |-
 !Requerimiento
-|El sistema deberá generar el documento ERS como producto final entregable. ESPECIFICAR QUE ES POR PROYECTO
+|El sistema deberá permitir al usuario, que posea los permisos necesarios, generar el documento de especificación de requerimientos del software (ERS) del proyecto como producto final entregable, el cual contendrá los requerimientos funcionales y no funcionales, involucrados con sus respectivas responsabilidades y casos de uso asociados a un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
