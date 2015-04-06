@@ -8,7 +8,7 @@
 |TOT_RF_3_1
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá asignar al  proyecto él o los empleados involucrados del cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -19,7 +19,7 @@
 |TOT_RF_3_2
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema podrá eliminar del  proyecto él o los empleados involucrados del cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -30,7 +30,7 @@
 |TOT_RF_3_3
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá asignar al proyecto el personal involucrado de la compañía de software.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -41,7 +41,7 @@
 |TOT_RF_3_4
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá eliminar del proyecto el personal involucrado de la compañía de software.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -52,7 +52,7 @@
 |TOT_RF_3_5
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá asignar  roles a los involucrados en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -63,7 +63,7 @@
 |TOT_RF_3_6
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá  modificar los  roles de los involucrados en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -74,7 +74,7 @@
 |TOT_RF_3_7
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema debe consultar los datos del personal de la empresa cliente involucrado en el proyecto seleccionado.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -85,7 +85,7 @@
 |TOT_RF_3_8
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema debe consultar los datos del personal de la compañía de software involucrado en el proyecto seleccionado.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -96,7 +96,7 @@
 |TOT_RF_3_9
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá mostrar una lista con el nombre, apellido y rol de cada uno de los involucrados en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
