@@ -299,7 +299,6 @@
 |-
 !Precondición
 |*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
 *Proyecto con al menos un requerimiento.
 |-
 !Condición Final de Éxito
@@ -343,7 +342,6 @@
 |-
 !Precondición
 |*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
 *Proyecto con al menos un requerimiento.
 |-
 !Condición Final de Éxito
@@ -387,7 +385,6 @@
 |-
 !Precondición
 |*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
 *Proyecto con al menos un requerimiento.
 |-
 !Condición Final de Éxito
@@ -431,7 +428,6 @@
 |-
 !Precondición
 |*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
 *Proyecto con al menos un requerimiento.
 |-
 !Condición Final de Éxito
