@@ -434,3 +434,42 @@ Administrador, Usuario
 |-
 |}
 <br>
+
+{|
+!Caso de Uso
+|TOT_CU_4_9_9  Mostrar lista con información relacionada con los proyectos
+|-
+!Precondición
+|*El usuario tiene que estar registrado en el sistema como administrador y tener que haber iniciado sesión en el sistema.
+*Tener proyectos existentes asociados a su cuenta.
+|-
+!Condición Final de Éxito
+|La lista se muestra.
+|-
+!Condición Final de Fallo
+|No se pudo mostrar la lista.
+|-
+!Actor Primario
+|
+Administrador, Usuario
+|-
+!Disparador
+|Seleccionar la opción Mostrar proyectos. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción de “Proyectos”
+#El sistema muestra una lista con todos los proyectos asociado al usuario. El caso de uso termina. 
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona la opción de “Proyectos”
+#El sistema despliega una interfaz con una advertencia de que ningún proyecto ha sido creado por este usuario o no se le ha asignado ningún proyecto aun. Termina el caso de uso
+
+
+|-
+|}
+<br>
