@@ -104,10 +104,9 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_1_1 Crear caso de uso
 |-
 !Precondición
-|
- 1. Usuario registrado
- 2. Usuario logeado
- 3. Proyecto creado 
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado 
 |-
 !Condición Final de Éxito
 |Caso de uso creado
@@ -116,8 +115,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |El caso de uso no pudo ser creado
 |-
 !Actor Primario
-|1.Usuario
- 2.Administrador
+|*Usuario
+*Administrador
 |-
 !Disparador
 |Seleccionar opción "Gestión de Casos de uso" → "Crear caso de uso" del menú
