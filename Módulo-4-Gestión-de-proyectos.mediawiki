@@ -138,7 +138,42 @@ Administrador.
 1. El Usuario no tiene permisos para crear un proyecto
 :a. Se despliega un mensaje de error
 :b. El caso de uso termina
+|-
+|}
+<br>
 
+{|
+!Caso de Uso
+|TOT_CU_4_2_2 Consultar Proyecto
+|-
+!Precondición
+|*El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
+*Tener proyectos existentes asociados a su cuenta.
+|-
+!Condición Final de Éxito
+|Despliegue de la interfaz en donde se muestra toda la información general con respecto al proyecto consultado
+|-
+!Condición Final de Fallo
+|No existe el proyecto.
+|-
+!Actor Primario
+|
+Administrador, Usuario
+|-
+!Disparador
+|Seleccionar la opción Proyectos → Consultar proyecto
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción Proyectos → Consultar Proyecto
+#El usuario selecciona un proyecto existente en su listado de proyectos
+#El sistema despliega una interfaz en donde se muestra toda la información pertinente al proyecto seleccionado. El caso de uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. Se despliega un mensaje de error al no existir el proyecto.
 |-
 |}
 <br>
