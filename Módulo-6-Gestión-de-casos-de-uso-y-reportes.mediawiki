@@ -3,7 +3,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 
 ==Requerimientos==
 {|
-!ID Requerimiento
+!width="170pt|ID Requerimiento
 |TOT_RF_6_1
 |-
 !Requerimiento
