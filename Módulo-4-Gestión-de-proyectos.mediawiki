@@ -109,7 +109,7 @@
 |TOT_CU_4_1_1 Crear Proyecto
 |-
 !Precondición
-|*El usuario tiene que estar registrado en el sistema como súper usuario y tener que haber ingresado al mismo.
+|El usuario tiene que estar registrado en el sistema como súper usuario y tener que haber ingresado al mismo.
 |-
 !Condición Final de Éxito
 |Proyecto creado. Se guarda en la base de datos y en el listado de proyectos del usuario que lo creo
@@ -119,7 +119,7 @@
 |-
 !Actor Primario
 |
-*Administrador.
+Administrador.
 |-
 !Disparador
 |Seleccionar la opción Proyectos → Crear Proyecto
