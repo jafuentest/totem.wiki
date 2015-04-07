@@ -104,7 +104,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_1_1 Crear caso de uso
 |-
 !Precondición
-|1. Usuario registrado
+|
+ 1. Usuario registrado
  2. Usuario logeado
  3. Proyecto creado 
 |-
