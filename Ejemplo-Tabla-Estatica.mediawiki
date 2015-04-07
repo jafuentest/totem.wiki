@@ -1,0 +1,41 @@
+{|
+!ID Requerimiento
+|TOT_RF_6_1
+|-
+!Requerimiento
+|El sistema deberá permitir la creación de los 
+los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a pedir son:
+* Nombre de caso de uso.
+* Precondición.
+* Condición final de éxito.
+* Condición final de fallo.
+* Actor Primario.
+* Disparador.
+* Escenario principal de éxito.
+* Extensiones.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_2
+|-
+!Requerimiento
+|El sistema deberá permitir la actualización de los campos de los casos de uso que así requieran de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_3
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de los casos de uso de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
