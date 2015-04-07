@@ -1,5 +1,5 @@
 {|
-!width="170pt|ID Requerimiento
+!width="170"|ID Requerimiento
 |TOT_RF_6_1
 |-
 !Requerimiento
