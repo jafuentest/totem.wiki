@@ -1,6 +1,6 @@
-=Titulo=
-==Subtitulo==
-===Sub-Subtitulo===
+=Módulo 5=
+==Gestión de requerimientos y reportes==
+===Éste módulo se encargade gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.===
 
 =Requerimientos=
 {|
