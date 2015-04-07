@@ -1,8 +1,8 @@
 {|
-!width="200"|ID Requerimiento
+!width="50%"|ID Requerimiento
 |TOT_RF_6_1
 |-
-!Requerimiento
+!width="50%"|Requerimiento
 |El sistema deberá permitir la creación de los 
 los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a pedir son:
 * Nombre de caso de uso.
