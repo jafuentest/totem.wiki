@@ -193,7 +193,7 @@
 #El actor selecciona el requerimiento de la lista que desea modificar y presiona el botón “Modificar Requerimiento”.
 #El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
 #El actor modifica los datos del requerimiento.
-#El sistema modifica el requerimiento en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El sistema valida que el formulario no se envíe con algún campo vacío, modifica el requerimiento en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -201,6 +201,9 @@
 2-A. El proyecto no está registrado.
 :A1. Volver al paso 2.
 :A2. Mostar mensaje de error. El CU termina.
+8-A. El formulario se envía con algún campo vacío
+:A1. El sistema muestra mensaje de error.
+:A2. Vuelve al paso 6. El CU termina.
 |-
 |}
 <br>
