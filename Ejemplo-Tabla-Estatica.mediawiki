@@ -1,5 +1,5 @@
 {|
-!width="170"|ID Requerimiento
+!width="170px"|ID Requerimiento
 |TOT_RF_6_1
 |-
 !Requerimiento
@@ -19,7 +19,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |}
 
 {|
-!width="170"|ID Requerimiento
+!width="170px"|ID Requerimiento
 |TOT_RF_6_2
 |-
 !Requerimiento
@@ -30,7 +30,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |}
 
 {|
-!width="170"|ID Requerimiento
+!width="170px"|ID Requerimiento
 |TOT_RF_6_3
 |-
 !Requerimiento
