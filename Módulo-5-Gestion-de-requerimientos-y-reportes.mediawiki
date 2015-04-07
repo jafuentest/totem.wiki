@@ -1,6 +1,6 @@
 =Módulo 5=
 ==Gestión de requerimientos y reportes==
-===Éste módulo se encargade gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.===
+===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.===
 
 =Requerimientos=
 {|
@@ -113,6 +113,7 @@
 !Prioridad del Requerimiento
 |Media.
 |}
+<br>
 =Casos de Uso=
 {|
 !Caso de Uso
@@ -145,7 +146,7 @@
 #El actor presiona el botón “Agregar Requerimiento” de la barra lateral de opciones.
 #El sistema muestra el formulario agregar requerimiento.
 #El actor introduce los datos del requerimiento.
-#El sistema genera el ID del requerimiento y lo agrega en BD con status “No Finalizado”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El sistema valida que todos los campos estén llenos, genera el ID del requerimiento y lo agrega en BD con status “No Finalizado”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -153,6 +154,9 @@
 2-A. El proyecto no está registrado.
 :A1. Volver al paso 2.
 :A2. Mostar mensaje de error. El CU termina.
+8-A. El formulario se envía con algún campo vacío
+:A1. El sistema muestra mensaje de error.
+:A2. Vuelve al paso 6. El CU termina.
 |-
 |}
 <br>
