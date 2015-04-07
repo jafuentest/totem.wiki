@@ -7,8 +7,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_RF_6_1
 |-
 !Requerimiento
-|El sistema deberá permitir la creación de los 
-los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a pedir son:
+|El sistema deberá permitir la creación de los los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a manejar serán:
 * Nombre de caso de uso.
 * Precondición.
 * Condición final de éxito.
@@ -27,7 +26,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_2
 |-
 !Requerimiento
-|El sistema deberá permitir la actualización de los campos de los casos de uso que así requieran de un proyecto.
+|El sistema deberá permitir la actualización de los campos de los casos de uso de un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -60,7 +59,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_5
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o admin consultar los casos de uso clasificados por actor.
+|El sistema deberá permitir al usuario o administrador consultar los casos de uso clasificados por actor.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -71,7 +70,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_6
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o admin consultar los casos de uso ordenados por ID.
+|El sistema deberá permitir al usuario o administrador consultar los casos de uso ordenados por ID.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -82,7 +81,7 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |TOT_RF_6_7
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o admin consultar los casos de uso ordenados por prioridad.
+|El sistema deberá permitir al usuario o administrador consultar los casos de uso ordenados por prioridad.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -106,18 +105,18 @@ los casos de uso de un proyecto siempre que estén relacionados en al menos a un
 |-
 !Precondición
 |1. Usuario registrado
-2. Usuario logeado
-3. Proyecto creado 
+ 2. Usuario logeado
+ 3. Proyecto creado 
 |-
 !Condición Final de Éxito
 |Caso de uso creado
 |-
 !Condición Final de Fallo
-|El caso de uso no se puede crear
+|El caso de uso no pudo ser creado
 |-
 !Actor Primario
 |1.Usuario
-2.administrador
+ 2.Administrador
 |-
 !Disparador
 |Seleccionar opción "Gestión de Casos de uso" → "Crear caso de uso" del menú
