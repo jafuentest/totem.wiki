@@ -157,9 +157,6 @@ REVISAR ACA TAMBIEN
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
 
 2-A. El username que el usuario desea usar ya se encuentra registrado.
 :A1. El sistema notifica al administrador que debe colocar otro username.
