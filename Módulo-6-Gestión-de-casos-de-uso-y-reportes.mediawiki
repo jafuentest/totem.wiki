@@ -26,7 +26,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_RF_6_2
 |-
 !Requerimiento
-|El sistema deberá permitir la actualización de los campos de los casos de uso de un proyecto.
+|El sistema deberá permitir la actualización de los campos de los casos de uso así como los requerimientos asociados este siempre que el caso de uso esté relacionado en al menos a un requerimiento. 
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -309,7 +309,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 #Paso 3 El usuario o admin selecciona de la lista el caso de uso que desea modificar.
 #Paso 4 El sistema despliega la pantalla con los datos del caso de uso.
 #Paso 5 El usuario o admin modifica los datos del caso de uso.
-#Paso 6 El sistema guarda los cambios realizados en los requerimientos asociados. Vuelve al paso 2. El CU termina.
+#Paso 6 El sistema guarda los cambios realizados. Vuelve al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
