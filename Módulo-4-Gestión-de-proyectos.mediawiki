@@ -136,8 +136,8 @@ Administrador.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1. El Usuario no tiene permisos para crear un proyecto
-:a. Se despliega un mensaje de error
+1-A El Usuario no tiene permisos para crear un proyecto
+:A1 Se despliega un mensaje de error
 :b. El caso de uso termina
 |-
 |}
