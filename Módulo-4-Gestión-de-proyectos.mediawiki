@@ -9,7 +9,8 @@
 |TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario crear proyectos con un código de proyecto, nombre del proyecto, status del proyecto (activado, desactivado) y una breve descripción de lo que consiste el proyecto. 
+|El sistema deberá permitir al usuario crear proyectos los cules tedran los siguientes datos:
+codigo del proyecto: <iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia> (El codigo de proyecto podra ser editador por el administrador del proyecto).nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -109,7 +110,7 @@
 |TOT_CU_4_1_1 Crear Proyecto
 |-
 !Precondición
-|El usuario tiene que estar registrado en el sistema como súper usuario y tener que haber ingresado al mismo.
+|El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
 |-
 !Condición Final de Éxito
 |Proyecto creado. Se guarda en la base de datos y en el listado de proyectos del usuario que lo creo
@@ -129,7 +130,7 @@ Administrador.
 |colspan="2"|
 #El Administrador selecciona la opción Proyectos → Crear Proyecto
 #El sistema despliega la interfaz de creación de proyectos
-#El Administrador ingresa la información general del proyecto (código del proyecto, Nombre del proyecto, status del proyecto y una breve Descripción del mismo)
+#El Administrador ingresa la información general del proyecto (código del proyecto, Nombre del proyecto, status del proyecto, costo del proyecto y una breve Descripción del mismo)
 #El sistema registra el proyecto en la base de datos y lo guarda en el listado de proyectos del usuario. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
