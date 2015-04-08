@@ -146,10 +146,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_5_2 Consultar caso de uso clasificado por actor
 |-
 !Precondición
-|1. Usuario registrado
-2. Usuario logeado
-3. Proyecto creado
-4. Caso de uso creado 
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado
+*Caso de uso creado 
 |-
 !Condición Final de Éxito
 |Información consultada y mostrada del caso de uso
@@ -158,8 +158,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |No se logra consultar la información del caso de uso
 |-
 !Actor Primario
-|1. Usuario
-2. administrador
+|*Usuario
+*administrador
 |-
 !Disparador
 |Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
@@ -192,10 +192,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_6_3 Consultar caso de uso listado por ID
 |-
 !Precondición
-|1. Usuario registrado
-2. Usuario logeado
-3. Proyecto creado
-4. Caso de uso creado 
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado
+*Caso de uso creado 
 |-
 !Condición Final de Éxito
 |Información consultada y mostrada del caso de uso
@@ -204,8 +204,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |No se logra consultar la información del caso de uso
 |-
 !Actor Primario
-|1.Usuario
-2.administrador
+|*Usuario
+*administrador
 |-
 !Disparador
 |Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
@@ -237,10 +237,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_7_4 Consultar caso de uso listado por prioridad
 |-
 !Precondición
-|1. Usuario registrado
-2. Usuario logeado
-3. Proyecto creado
-4. Caso de uso creado 
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado
+*Caso de uso creado 
 |-
 !Condición Final de Éxito
 |Información consultada y mostrada del caso de uso
@@ -249,8 +249,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |No se logra consultar la información del caso de uso
 |-
 !Actor Primario
-|1.Usuario
-2.administrador
+|*Usuario
+*administrador
 |-
 !Disparador
 |Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
@@ -283,10 +283,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_2_5 Actualizar datos Caso de Uso
 |-
 !Precondición
-|1. Usuario registrado
-2. Usuario logeado
-3. Proyecto creado
-4. Caso de uso creado 
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado
+*Caso de uso creado 
 |-
 !Condición Final de Éxito
 |caso de uso se modificado.
@@ -295,8 +295,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |El caso de uso no se logra modificar.
 |-
 !Actor Primario
-|1.Usuario 
-2.administrador
+|*Usuario 
+*administrador
 |-
 !Disparador
 |Seleccionar opción "Gestión de Casos de uso" → "Modificar caso de uso" del menú
@@ -331,10 +331,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_CU_6_3_6 Eliminar Caso de uso
 |-
 !Precondición
-|1. Usuario registrado
-2. Usuario logeado
-3. Proyecto creado
-4. Caso de uso creado
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado
+*Caso de uso creado
 |-
 !Condición Final de Éxito
 |Caso de uso eliminado.
@@ -343,8 +343,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |El caso de uso no se logra eliminar.
 |-
 !Actor Primario
-|1. Usuario
-2.administrador
+|*Usuario
+*administrador
 |-
 !Disparador
 |Seleccionar opción de "Gestión de Casos de uso" → "Eliminar caso de uso" del menú
