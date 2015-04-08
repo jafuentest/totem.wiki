@@ -10,7 +10,7 @@
 |-
 !Requerimiento
 |El sistema deberá permitir al usuario crear proyectos los cules tedran los siguientes datos:
-codigo del proyecto:<iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia> (El codigo de proyecto podra ser editador por el administrador del proyecto).nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
+codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia></nowiki>'' (El codigo de proyecto podra ser editador por el administrador del proyecto).nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
