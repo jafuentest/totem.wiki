@@ -26,7 +26,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_RF_6_2
 |-
 !Requerimiento
-|El sistema deberá permitir la actualización de los campos de los casos de uso así como los requerimientos asociados este siempre que el caso de uso esté relacionado en al menos a un requerimiento. 
+|El sistema deberá permitir la actualización de los campos de los casos de uso así como los requerimientos asociados a este siempre que el caso de uso esté relacionado en al menos a un requerimiento. 
 |-
 !Prioridad del Requerimiento
 |Alta
