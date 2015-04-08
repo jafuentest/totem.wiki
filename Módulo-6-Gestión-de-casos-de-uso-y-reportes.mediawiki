@@ -124,19 +124,19 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Crear caso de uso" del menú.
-#Paso 2 El sistema despliega la pantalla de obtener los datos del caso de uso.
-#Paso 3 El usuario o admin ingresa los números de los requerimientos asociados.
-#Paso 4 El sistema verifica la existencia de esos requerimientos.
-#Paso 5 El usuario o admin introduce los datos del caso de uso.
-#paso 6 El sistema registra el caso de uso. Volver paso 2. El CU termina.
+#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Crear caso de uso" del menú.
+#El sistema despliega la pantalla de obtener los datos del caso de uso.
+#El usuario o admin ingresa los números de los requerimientos asociados.
+#El sistema verifica la existencia de esos requerimientos.
+#El usuario o admin introduce los datos del caso de uso.
+#El sistema registra el caso de uso. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 4-A El o los requerimientos no existen.
-##Paso 4-A.1 Desplegar mensaje de error.
-##Paso 4-A.2 Volver al paso 2.
+4-A. El o los requerimientos no existen.
+:A1 Desplegar mensaje de error.
+:A2 Volver al paso 2.
 |-
 |}
 
