@@ -250,19 +250,19 @@ REVISAR ACA TAMBIEN
 
 3-B. Los campos de clave y confirmación no concuerdan
 :B1. El sistema notificara al usuario que la clave y su confirmación no concuerdan.
-:B3. Volver al paso 2.
+:B3. Volver al paso 3.
 
 3-C. El usuario elimina su clave actual y no ingresa una nueva en el formulario.
 :C1. El sistema notificara al usuario que debe colocar obligatoriamente una clave.
-:C3. Volver al paso 2.
+:C3. Volver al paso 3.
 
 3-D. El usuario elimina su nombre actual y no ingresa uno nueva en el formulario.
 :D1. El sistema notificara al usuario que debe colocar obligatoriamente su nombre.
-:D3. Volver al paso 2.
+:D3. Volver al paso 3.
 
 3-E. El usuario elimina su apellido actual y no ingresa uno nueva en el formulario.
 :E1. El sistema notificara al usuario que debe colocar obligatoriamente su apellido.
-:E3. Volver al paso 2.
+:E3. Volver al paso 3.
 
 3-F.  El correo electrónico que el usuario desea usar no cumple con la estructura
 :F1. El sistema notificara al usuario que el correo electrónico es invalido.
@@ -270,19 +270,19 @@ REVISAR ACA TAMBIEN
 
 3-G. El usuario elimina su correo electrónico actual y no ingresa uno nueva en el formulario.
 :G1. El sistema notificara al usuario que debe colocar obligatoriamente el correo electrónico .
-:G3. Volver al paso 2.
+:G3. Volver al paso 3.
 
 3-H. El correo electrónico ingresado ya esta en uso por otro usuario
 :H1. El sistema notificara al usuario que debe colocar otro correo electrónico.
-:H3. Volver al paso 2.
+:H3. Volver al paso 3.
 
 3-I. El usuario elimina su pregunta de seguridad actual y no ingresa una nueva en el formulario.
 :I1. El sistema notificara al usuario que debe colocar obligatoriamente su pregunta de seguridad .
-:I3. Volver al paso 2.
+:I3. Volver al paso 3.
 
 3-J. El usuario elimina su correo respuesta de seguridad actual y no ingresa una nueva en el formulario.
 :J1. El sistema notificara al usuario que debe colocar obligatoriamente su respuesta de seguridad .
-:K3. Volver al paso 2.
+:K3. Volver al paso 3.
 
 4-A. El usuario decide cancelar registro
 :A1. Fin de CU.
