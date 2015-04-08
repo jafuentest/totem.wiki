@@ -135,8 +135,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |-
 |colspan="2"|
 4-A. El o los requerimientos no existen.
-:A1 Desplegar mensaje de error.
-:A2 Volver al paso 2.
+:A1. Desplegar mensaje de error.
+:A2. Volver al paso 2.
 |-
 |}
 
