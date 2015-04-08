@@ -128,38 +128,88 @@ REVISAR ACA TAMBIEN
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_1_1_1 Nombre Caso de Uso
+| TOT_CU_7_1_1_1 Registro de usuario
 |-
 !Precondición
-|Descripción 
+|La cuenta con la cual se ingreso al sistema debe poseer privilegios de administrador.
 |-
 !Condición Final de Éxito
-|Descripción
+|Usuario registrado exitosamente en el sistema.
 |-
 !Condición Final de Fallo
-|Descripción
+|Registro de usuario fallido.
 |-
 !Actor Primario
-|Nombre
+|Administrador.
 |-
 !Disparador
-|Descripción
+|El administrador selecciona la opción “Registrar usuario”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+#El sistema despliega un formulario con los siguientes campos: username, clave, confirmación de clave, nombre del usuario,  apellido del usuario, correo electrónico, rol dentro de la empresa, cargo dentro de la empresa, pregunta y respuesta de seguridad.
+#El administrador ingresa la información correspondiente a cada campo desplegado en el formulario.
+#El administrador selecciona “Siguiente”
+#El sistema notifica al administrador que el registro a finalizado con éxito.
+#El sistema despliega la ventana de inicio, CU termina.
 |-
-!colspan="2"|Escenario Principal de Éxito
+!colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+2-A. El proyecto no está registrado.
+:A1. Volver al paso 2.
+:A2. Mostar mensaje de error. El CU termina.
+
+2-A. El username que el usuario desea usar ya se encuentra registrado.
+:A1. El sistema notifica al administrador que debe colocar otro username.
+:A2. Volver al paso 2.
+
+2-B. El administrador no ingresa ningún username en el formulario
+:B1. El sistema notificara al administrador que debe colocar obligatoriamente un username.
+:B2. Volver al paso 2.
+
+2-C. La clave que el administrador ha ingresado no cumple con los requisitos
+:C1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
+:C2. Volver al paso 2.
+
+2-D. Los campos de clave y confirmación no concuerdan
+:D1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
+:D2. Volver al paso 2.
+
+2-E. El administrador no ingresa clave alguna en el formulario
+:E1. El sistema notificara al administrador que debe colocar obligatoriamente una clave.
+:E2. Volver al paso 2.
+
+2-F. El administrador no ingresa ningún nombre en el formulario
+:F1. El sistema notificara al administrador que debe colocar obligatoriamente el nombre del usuario.
+:F2. Volver al paso 2.
+
+2-G. El administrador no ingresa ningún apellido en el formulario
+:G1. El sistema notificara al administrador que debe colocar obligatoriamente el apellido del usuario.
+:G2. Volver al paso 2.
+
+2-H.  El correo electrónico que el usuario desea usar no cumple con la estructura
+:H1. El sistema notificara al administrador que el correo electrónico es invalido.
+:H2. Volver al paso 2.
+
+2-I. El administrador no ingresa ningún correo electrónico en el formulario
+:I1. El sistema notificara al administrador que debe colocar obligatoriamente el correo electrónico del usuario.
+:I2. Volver al paso 2.
+
+2-J. El correo electrónico ingresado ya esta en uso por otro usuario
+:J1. El sistema notificara al administrador que debe colocar otro correo electrónico.
+:J2. Volver al paso 2.
+
+2-K. El administrador no ingresa pregunta de seguridad alguna en el formulario
+:K1. El sistema notificara al administrador que debe colocar obligatoriamente la pregunta de seguridad del usuario.
+:K2. Volver al paso 2.
+
+2-L. El administrador no ingresa pregunta de seguridad alguna en el formulario
+:L1. El sistema notificara al administrador que debe colocar obligatoriamente la respuesta de seguridad del usuario.
+:L2. Volver al paso 2.
+
+2-M. El administrador decide cancelar registro
+:M1. Fin de CU.
 |-
 |}
