@@ -257,11 +257,11 @@ REVISAR ACA TAMBIEN
 :C3. Volver al paso 2.
 
 3-D. El usuario elimina su nombre actual y no ingresa uno nueva en el formulario.
-:D1. El sistema notificara al usuario que debe colocar obligatoriamente su nombre .
+:D1. El sistema notificara al usuario que debe colocar obligatoriamente su nombre.
 :D3. Volver al paso 2.
 
 3-E. El usuario elimina su apellido actual y no ingresa uno nueva en el formulario.
-:E1. El sistema notificara al usuario que debe colocar obligatoriamente su apellido .
+:E1. El sistema notificara al usuario que debe colocar obligatoriamente su apellido.
 :E3. Volver al paso 2.
 
 3-F.  El correo electrónico que el usuario desea usar no cumple con la estructura
