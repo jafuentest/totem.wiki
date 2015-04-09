@@ -280,19 +280,16 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona el dato a buscar (ID del requerimiento o descripción del requerimiento), introduce la información y presiona el botón de búsqueda.
+#El actor escribe en la barra de búsqueda la información que desea buscar de los requerimientos y presiona el botón de búsqueda.
 #El sistema filtra la lista de requerimientos según la búsqueda y muestra los resultados. El CU Termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
-5-A. No se encontró ningún requerimiento que se asocie a la búsqueda realizada.
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+4-A. No se encontró ningún requerimiento que se asocie a la búsqueda realizada.
 :A1. Volver al paso 4.
 :A2. Mostrar mensaje de error. El CU termina.
 |-
@@ -303,8 +300,10 @@
 |TOT_CU_5_6_5 Generar reporte de requerimientos funcionales por ID
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -323,31 +322,29 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reporte de requerimientos funcionales organizado por ID”.
-#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
-#El actor selecciona el botón de generar documento.
+#El actor selecciona la opción “Reportes de Requerimientos Funcionales”.
+#El sistema genera la lista de los requerimientos.
+#El actor ordena la lista de los proyectos por ID y selecciona el botón de generar documento.
 #El sistema genera el documento. EL CU Termina.
-
 |-
 !colspan="2"|Extensiones
 |-
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
 |-
 |}
 <br>
 {|
 !Caso de Uso
-|TOT_CU_5_7_6 Generar reporte de requerimientos funcionales por prioridad.
+|TOT_CU_5_7_6 Generar reporte de requerimientos funcionales por prioridad
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -366,31 +363,29 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reporte de requerimientos funcionales organizado por prioridad”
-#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
-#El actor selecciona el botón de generar documento.
+#El actor selecciona la opción “Reportes de Requerimientos Funcionales”.
+#El sistema genera la lista de los requerimientos.
+#El actor ordena la lista de los proyectos por prioridad y selecciona el botón de generar documento.
 #El sistema genera el documento. EL CU Termina.
-
 |-
 !colspan="2"|Extensiones
 |-
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
 |-
 |}
 <br>
 {|
 !Caso de Uso
-| TOT_CU_5_8_7 Generar reporte de requerimientos no funcionales por ID.
+|TOT_CU_5_8_7 Generar reporte de requerimientos no funcionales por ID
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -409,31 +404,29 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reporte de requerimientos no funcionales organizado por ID”
-#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
-#El actor selecciona el botón de generar documento.
+#El actor selecciona la opción “Reportes de Requerimientos No Funcionales”.
+#El sistema genera la lista de los requerimientos.
+#El actor ordena la lista de los proyectos por ID y selecciona el botón de generar documento.
 #El sistema genera el documento. EL CU Termina.
-
 |-
 !colspan="2"|Extensiones
 |-
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
 |-
 |}
 <br>
 {|
 !Caso de Uso
-| TOT_CU_5_9_8 Generar reporte de requerimientos no funcionales por prioridad.
+|TOT_CU_5_9_8 Generar reporte de requerimientos no funcionales por prioridad
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -452,21 +445,17 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reporte de requerimientos no funcionales organizado por prioridad”
-#El sistema genera la lista filtrada de requerimientos y la muestra en pantalla.
-#El actor selecciona el botón de generar documento.
+#El actor selecciona la opción “Reportes de Requerimientos No Funcionales”.
+#El sistema genera la lista de los requerimientos.
+#El actor ordena la lista de los proyectos por prioridad y selecciona el botón de generar documento.
 #El sistema genera el documento. EL CU Termina.
-
 |-
 !colspan="2"|Extensiones
 |-
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
 |-
 |}
 <br>
@@ -475,9 +464,10 @@
 | TOT_CU_5_10_9 Actualizar status de un requerimiento.
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Status actualizado exitosamente, registrado en BD.
@@ -496,10 +486,8 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona el requerimiento de la lista que desea modificar y presiona el botón “Modificar Requerimiento”.
+#El actor selecciona el requerimiento de la lista que desea modificar y presiona el botón de modificar requerimiento.
 #El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
 #El actor modifica el status del requerimiento.
 #El sistema actualiza el status en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
