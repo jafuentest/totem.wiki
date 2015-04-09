@@ -257,8 +257,8 @@
 !Caso de Uso
 |TOT_CU_5_5_4 Buscar requerimiento funcional o no funcional
 |-
-|Precondición
-*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+!Precondición
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
 *Proyecto existente (Caso de Uso TOT_CU_4_1_1).
 *Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
 *Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
