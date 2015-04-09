@@ -466,8 +466,9 @@ Administrador, Usuario
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#El usuario selecciona la opción de “Proyectos”
-#El sistema despliega una interfaz con una advertencia de que ningún proyecto ha sido creado por este usuario o no se le ha asignado ningún proyecto aun. Termina el caso de uso
+2-A El sistema no muestra la lista de Proyectos.
+:A-1 Se despliega un mensaje error.
+:A-2 Vuelta al paso 1. El caso de uso Termina.
 
 
 |-
