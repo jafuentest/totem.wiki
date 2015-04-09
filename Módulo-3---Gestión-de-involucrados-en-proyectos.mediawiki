@@ -53,50 +53,6 @@ software.
 |TOT_RF_3_5
 |-
 !Requerimiento
-|El sistema deberá asignar  roles a los involucrados en el proyecto.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_6
-|-
-!Requerimiento
-|El sistema deberá  modificar los  roles de los involucrados en el proyecto.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_7
-|-
-!Requerimiento
-|El sistema debe consultar los datos del personal de la empresa cliente involucrado en el proyecto seleccionado.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_8
-|-
-!Requerimiento
-|El sistema debe consultar los datos del personal de la compañía de software involucrado en el proyecto seleccionado.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_3_9
-|-
-!Requerimiento
 |El sistema deberá mostrar una lista con el nombre, apellido y rol de cada uno de los involucrados en el proyecto.
 |-
 !Prioridad del Requerimiento
@@ -106,7 +62,7 @@ software.
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_3_1_1 Agregar personal involucrado de la empresa cliente y su rol.
+|TOT_CU_3_1_1 Agregar personal involucrado de la empresa cliente.
 |-
 !Precondición
 |Se debe haber creado el cliente (caso de uso) y el proyecto (caso de uso)
@@ -121,20 +77,23 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Agregar personal de la empresa cliente”.
+|El actor selecciona la opción de “Agregar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#  El actor selecciona la opción de “Agregar personal de la empresa cliente”.
-#  El sistema muestra una lista con todos los empleados cargados en el sistema.
-#  El sistema muestra un listado de roles: líder, técnico, desarrollador, cliente, programador.
+#  El actor selecciona la opción de “Agregar Involucrados”.
+#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
+#  El actor selecciona el tipo de empresa, "Cliente".
+#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
+#  El actor selecciona el cargo.
+#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
 #  El actor selecciona el empleado que desea agregar.
-#  El actor selecciona el rol a otorgar al empleado.
+#  El sistema muestra una lista de los empleados agregados.
 #  El actor presiona el botón “Agregar”
-#  El sistema pregunta si está seguro que desea Agregar el empleado.
+#  El sistema pregunta si está seguro que desea Agregar al personal.
 #  El actor presiona el botón de “Si”.
-#  El sistema muestra un mensaje “El empleado se ha agregado correctamente”. 
+#  El sistema muestra un mensaje “El personal se ha agregado correctamente”. 
 #  El actor presiona el botón “Aceptar”.
 #  El sistema agrega el empleado y se regresa al paso numero 2:El caso de uso termina.
 
@@ -142,23 +101,19 @@ software.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-6.1. El actor presiona el botón “Cancelar” :
-:6.1.1 El sistema regresa a la página principal del actor.El caso de uso termina.
-6.2. El actor no selecciona un empleado y presiona el botón “Agregar” :
-:6.2.1 Se muestra mensaje de error. 
-:6.2.2 Se regresa al paso número 2.
-6.3. El actor no selecciona un rol y presiona el botón “Agregar” :
-:6.3.1 Se muestra mensaje de error. 
-:6.3.2 Se regresa al paso número 3.
-8.1 El actor presiona el botón “No” :
-:8.1.1 Se regresa al paso número 2.
-
+9-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a la página principal del actor.El caso de uso termina.
+9-B. El actor no selecciona un empleado y presiona el botón “Agregar” :
+:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
+:B2. Se regresa al paso número 2.
+11-A El actor presiona el botón “No” :
+:A1. Se regresa al paso número 2.
 |-
 |}
 
 {|
 !Caso de Uso
-|TOT_CU_3_3_2 Agregar personal involucrado de la compañía de software y su rol.
+|TOT_CU_3_3_2 Agregar personal involucrado de la compañía de software.
 |-
 !Precondición
 |Se debe haber creado el usuario (caso de uso) y el proyecto (caso de uso)
@@ -173,36 +128,36 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Agregar personal de la compañía de software”.
+|El actor selecciona la opción de “Agregar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Agregar personal de la compañía de software”.
-#El sistema muestra una lista con todos los empleados cargados en el sistema.
-#El sistema muestra un listado de roles: líder, técnico, desarrollador, cliente, programador.
-#El actor selecciona el empleado que desea agregar.
-#El actor selecciona el rol a otorgar al empleado.
-#El actor presiona el botón “Agregar”
-#El sistema pregunta si está seguro que desea Agregar al empleado.
-#El actor presiona el botón de “Si”.
-#El sistema muestra un mensaje “El empleado se ha agregado correctamente”.
-#El actor presiona el botón “Aceptar”.
-#El sistema agrega el empleado y se regresa al paso numero 2: El caso de uso termina. 
+#  El actor selecciona la opción de “Agregar Involucrados”.
+#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
+#  El actor selecciona el tipo de empresa, "Compañía de software".
+#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
+#  El actor selecciona el cargo.
+#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
+#  El actor selecciona el empleado que desea agregar.
+#  El sistema muestra una lista de los empleados agregados.
+#  El actor presiona el botón “Agregar”
+#  El sistema pregunta si está seguro que desea Agregar al personal.
+#  El actor presiona el botón de “Si”.
+#  El sistema muestra un mensaje “El personal se ha agregado correctamente”. 
+#  El actor presiona el botón “Aceptar”.
+#  El sistema agrega el empleado y se regresa al paso numero 2:El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-6.1. El actor presiona el botón “Cancelar” :
-:6.1.1 El sistema regresa a la página principal del actor. El caso de uso termina.
-6.2. El actor no selecciona un empleado y presiona el botón “Agregar” :
-:6.2.1 Se muestra mensaje de error. 
-:6.2.2 Se regresa al paso número 2.
-6.3. El actor no selecciona un rol y presiona el botón “Agregar” :
-:6.3.1 Se muestra mensaje de error. 
-:6.3.2 Se regresa al paso número 3.
-8.1 El actor presiona el botón “No” :
-:8.1.1 Se regresa al paso número 2.
+9-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a la página principal del actor.El caso de uso termina.
+9-B. El actor no selecciona un empleado y presiona el botón “Agregar” :
+:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
+:B2. Se regresa al paso número 2.
+11-A El actor presiona el botón “No” :
+:A1. Se regresa al paso número 2.
 |-
 |}
 
@@ -223,30 +178,36 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Eliminar Empleado Involucrado”.
+|El actor selecciona la opción de “Eliminar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Eliminar personal involucrado de la empresa cliente”.
-#El sistema muestra una lista con todos los empleados cargados en el sistema.
-#El actor selecciona el empleado que desea eliminar y presiona el botón “Eliminar”. 
-#El sistema pregunta si está seguro que desea eliminar el empleado.
-#El actor presiona el botón de “Si”.
-#El sistema muestra un mensaje “el empleado se eliminó correctamente”. 
-#El actor presiona el botón “Aceptar”.
-#El sistema elimina el empleado y se regresa al paso número 2: El caso de uso termina.
+#  El actor selecciona la opción de “Eliminar Involucrados”.
+#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
+#  El actor selecciona el tipo de empresa, "Cliente".
+#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
+#  El actor selecciona el cargo.
+#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
+#  El actor selecciona el empleado que desea eliminar.
+#  El sistema muestra una lista de los empleados a eliminar.
+#  El actor presiona el botón “Eliminar”
+#  El sistema pregunta si está seguro que desea Eliminar al personal.
+#  El actor presiona el botón de “Si”.
+#  El sistema muestra un mensaje “El personal se ha eliminado correctamente”. 
+#  El actor presiona el botón “Aceptar”.
+#  El sistema elimina al personal y se regresa al paso numero 2:El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor presiona el botón “Cancelar” :
-:3.1.1 El sistema regresa a la página principal del actor. El caso de uso termina.
-3.2. El actor no selecciona un empleado y presiona el botón “Eliminar” :
-:3.2.1 Se muestra mensaje de error. 
-:3.2.2 Se regresa al paso 2.
-5.1 El actor presiona el botón “No” :
-:5.1.1 Se regresa al paso 2.
+9-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a la página principal del actor.El caso de uso termina.
+9-B. El actor no selecciona un empleado y presiona el botón “Eliminar” :
+:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
+:B2. Se regresa al paso número 2.
+11-A El actor presiona el botón “No” :
+:A1. Se regresa al paso número 2.
 |-
 |}
 
@@ -272,149 +233,37 @@ software.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Eliminar personal involucrado de la compañía de software”.
-#El sistema muestra una lista con todos los empleados cargados en el sistema.
-#El actor selecciona el empleado que desea eliminar y presiona el botón “Eliminar”. 
-#El sistema pregunta si está seguro que desea eliminar el empleado.
-#El actor presiona el botón de “Si”.
-#El sistema muestra un mensaje “el empleado se eliminó correctamente”. 
-#El actor presiona el botón “Aceptar”.
-#El sistema eliminara el empleado y se regresa al paso número 2: El caso de uso termina.
+#  El actor selecciona la opción de “Eliminar Involucrados”.
+#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
+#  El actor selecciona el tipo de empresa, "Compañía de software".
+#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
+#  El actor selecciona el cargo.
+#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
+#  El actor selecciona el empleado que desea eliminar.
+#  El sistema muestra una lista de los empleados a eliminar.
+#  El actor presiona el botón “Eliminar”
+#  El sistema pregunta si está seguro que desea Eliminar al personal.
+#  El actor presiona el botón de “Si”.
+#  El sistema muestra un mensaje “El personal se ha eliminado correctamente”. 
+#  El actor presiona el botón “Aceptar”.
+#  El sistema elimina al personal y se regresa al paso numero 2:El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor presiona el botón “Cancelar” :
-:3.1.1 El sistema regresa a la página principal del actor. El CU termina.
-3.2. El actor no selecciona un empleado y presiona el botón “Eliminar” :
-:3.2.1 Se muestra mensaje de error. 
-:3.2.2 Se regresa al paso número 2.
-5.1 El actor presiona el botón “No” :
-:5.1.1 Se regresa al paso número 2.
-
+9-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a la página principal del actor.El caso de uso termina.
+9-B. El actor no selecciona un empleado y presiona el botón “Eliminar” :
+:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
+:B2. Se regresa al paso número 2.
+11-A El actor presiona el botón “No” :
+:A1. Se regresa al paso número 2.
 |-
 |}
 
 {|
 !Caso de Uso
-|TOT_CU_3_6_5 Modificar rol al personal involucrado.
-|-
-!Precondición
-|Se debe haber agregado al personal involucrado [TOT_CU_3_1_1 o TOT_CU_3_3_2].
-|-
-!Condición Final de Éxito
-|Modificación del rol exitosamente.
-|-
-!Condición Final de Fallo
-|No aplica.
-|-
-!Actor Primario
-|Administrador.
-|-
-!Disparador
-|El actor selecciona la sección de " Modificar rol al personal involucrado".
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor selecciona la opción de " Modificar rol al personal involucrado".
-#El sistema muestra un listado del personal involucrado.
-#El actor selecciona el empleado que desea asignarle el rol.
-#El sistema muestra un listado de roles: líder, técnico, desarrollador, cliente, programador.
-#El actor selecciona el rol.
-#El sistema verifica si el rol asignado es una opción verdadera.
-#El actor presiona el botón “Asignar”
-#El sistema pregunta si está seguro de asignar el rol.
-#El Actor presiona la opción “Si”.
-#El sistema asignara el rol y se regresa al paso número 2: El caso de uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-9.1. El actor presiona la opción "No".
-:9.1.2. El sistema se regresa ah el paso número 4.
-|-
-|}
-
-{|
-!Caso de Uso
-|TOT_CU_3_8_6 Consultar Personal involucrado de la Compañía de Software.
-|-
-!Precondición
-|Se debe haber agregado al personal involucrado de la compañía de software [TOT_CU_3_3_2].
-|-
-!Condición Final de Éxito
-|Se realiza la consulta del empleado exitosamente.
-|-
-!Condición Final de Fallo
-|No se pudo realizar la consulta del empleado.
-|-
-!Actor Primario
-|Administrador o Usuario.
-|-
-!Disparador
-|El actor selecciona la opción de “Consultar Personal de la Compañía de Software”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor selecciona la opción de “Consultar Personal  Involucrado de la Compañía de Software”.
-#El actor selecciona el proyecto a consultar.
-#El sistema muestra una lista con todos los empleados cargados en el sistema.
-#El actor selecciona el empleado que desea consultar y presiona el botón “Aceptar”. 
-#El sistema muestra los datos básicos del empleado.
-#El administrador o el empleado presiona el botón de “Regresar”
-#Se regresa a la página principal del actor: El Caso de Uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-4.1. El actor presiona el botón “Cancelar” :
-:4.1.1. El sistema regresa a la página principal del actor. El Caso de Uso termina.
-|-
-|}
-
-{|
-!Caso de Uso
-|CU_3_7_7 Consultar Personal Involucrado de la Empresa Cliente.
-|-
-!Precondición
-|Se debe haber agregado al cliente involucrado [TOT_CU_3_1_1].
-|-
-!Condición Final de Éxito
-|Se realiza la consulta del empleado exitosamente.
-|-
-!Condición Final de Fallo
-|No se pudo realizar la consulta del empleado.
-|-
-!Actor Primario
-|Administrador o Usuario.
-|-
-!Disparador
-|El actor selecciona la opción de “Consultar Personal de la Empresa Cliente”.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor selecciona la opción de “Consultar Personal involucrado de la Empresa Cliente”.
-#El actor selecciona el proyecto a consultar.
-#El sistema muestra una lista con todos los empleados cargados en el sistema.
-#El actor selecciona el empleado que desea consultar y presiona el botón “Aceptar”. 
-#El sistema muestra los datos básicos del empleado.
-#El administrador o el empleado presiona el botón de “Regresar”
-#Se regresa a la página principal del actor: El Caso de Uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-4.1. El actor presiona el botón “Cancelar” :
-:4.1.1. El sistema regresa a la página principal del actor. El Caso de Uso termina.
-|-
-|}
-
-{|
-!Caso de Uso
-|TOT_CU_3_9_8 Consultar Personal Involucrados del Proyecto.
+|TOT_CU_3_5_5 Consultar el Personal Involucrado del Proyecto.
 |-
 !Precondición
 |Se debe haber agregado al personal involucrado [TOT_CU_3_1_1 y TOT_CU_3_3_2].
@@ -429,23 +278,18 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Consultar Personal Involucrados del Proyecto”.
+|El actor selecciona la opción de “Consultar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Consultar Personal Involucrados del Proyecto”.
-#El actor selecciona el proyecto a consultar.
-#El sistema muestra una lista con todos los empleados involucrados cargados en el sistema.
-#El actor selecciona el empleado involucrado que desea consultar y presiona el botón “Aceptar”. 
-#El sistema muestra los datos básicos del empleado involucrado.
-#El administrador o el empleado presiona el botón de “Regresar”
+#El actor selecciona la opción de “Consultar Involucrados”.
+#El sistema muestra una lista con todos los empleados involucrados en el proyecto.
+#El administrador o el Usuario presiona el botón de “Aceptar”
 #Se regresa a la página principal del actor: El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1. El actor presiona el botón “Cancelar” :
-:4.1.1. El sistema regresa a la página principal del actor. El Caso de Uso termina.
 |-
 |}
