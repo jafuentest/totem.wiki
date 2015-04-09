@@ -282,7 +282,7 @@ Administrador
 Administrador
 |-
 !Disparador
-|Seleccionar un proyecto existente → Activar
+|Seleccionar la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -323,7 +323,7 @@ Administrador
 Administrador
 |-
 !Disparador
-|Seleccionar un proyecto existente → Desactivar
+|SSeleccionar la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -369,7 +369,7 @@ Administrador
 Administrador
 |-
 !Disparador
-|Seleccionar un proyecto existente → Generar Factura
+|Seleccionar la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -414,7 +414,7 @@ Administrador
 Administrador, Usuario
 |-
 !Disparador
-|Seleccionar un proyecto existente → Generar ERS
+|Seleccionar la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
