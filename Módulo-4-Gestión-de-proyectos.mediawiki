@@ -199,25 +199,25 @@ Administrador, Usuario
 Administrador
 |-
 !Disparador
-|Seleccionar un proyecto existente → Modificar 
+|Seleccionar la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona un proyecto existente en su listado de proyectos
+#El administrador selecciona la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado.
-#El usuario selecciona la opción de Modificar.
-#El usuario modifica toda la información que se necesite cambiar sobre el proyecto.
-#El usuario selecciona la opción Guardar.
-#El sistema guarda las modificaciones del proyecto y actualiza la información en la base de datos. El caso de uso termina
+#El administrador selecciona la opción de Modificar.
+#El administrador  modifica toda la información que se necesite cambiar sobre el proyecto.
+#El administrador selecciona la opción Guardar.
+#El administrador guarda las modificaciones del proyecto y actualiza la información en la base de datos. El caso de uso termina
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.El Usuario no tiene permisos para modificar un proyecto
-:a. Se despliega un mensaje de error
-:b. El caso de uso termina
+5-A El administrador guarda los cambios del proyecto con un campo vacio
+:A1 Se despliega un mensaje de error.
+:A2 Vuelve al paso 2. El caso de uso termina
 
 |-
 |}
@@ -242,7 +242,7 @@ Administrador
 Administrador
 |-
 !Disparador
-|Seleccionar un proyecto existente → Eliminar
+|Seleccionar la opción Gestión de Proyectos → Proyectos → Lista de Proyectos → Seleccionar Proyecto
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -250,16 +250,15 @@ Administrador
 #El administrador selecciona un proyecto existente en su listado de proyectos
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El usuario selecciona la opción de Eliminar.
+#Se muestra un mensaje de confirmación de eliminación. El usuario selecciona la opción aceptar
 #El sistema elimina el proyecto de la lista de proyectos de todos los usuarios que participen en él y elimina en la base de datos.
 #El sistema muestra mensaje de éxito al eliminar el proyecto. El caso de uso termina
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.El Usuario no tiene permisos para eliminar un proyecto
-:a. Se despliega un mensaje de error
-:b. El caso de uso termina
-
+4-A El administrador presiona el botón cancelar
+:A-1 Vuelta al paso 2. El caso de uso termina
 |-
 |}
 <br>
@@ -269,7 +268,7 @@ Administrador
 |TOT_CU_4_5_5 Activar Proyecto
 |-
 !Precondición
-|*El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
+|*El usuario tiene que estar registrado en el sistema como administrador y tener que haber iniciado sesión en el sistema.
 *Tener proyectos existentes asociados a su cuenta.
 |-
 !Condición Final de Éxito
@@ -292,14 +291,14 @@ Administrador
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El usuario selecciona la opción de Cambiar Estado.
 #El usuario selecciona la opción de Activar.
+#Se muestra un mensaje de confirmación de activación. El usuario selecciona la opción aceptar
 #El sistema guarda el estado del proyecto. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.El Usuario no tiene permisos para activar un proyecto
-:a. Se despliega un mensaje de error
-:b. El caso de uso termina
+5-A El administrador presiona el botón cancelar
+:A-1 Vuelta al paso 2. El caso de uso termina
 
 |-
 |}
@@ -324,7 +323,7 @@ Administrador
 Administrador
 |-
 !Disparador
-|Seleccionar un proyecto existente → Inactivar
+|Seleccionar un proyecto existente → Desactivar
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -332,15 +331,15 @@ Administrador
 #El administrador selecciona un proyecto existente en su listado de proyectos
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El usuario selecciona la opción de Cambiar Estado.
-#El usuario selecciona la opción de Inactivar.
+#El usuario selecciona la opción de Desactivar.
+#Se muestra un mensaje de confirmación de activación. El usuario selecciona la opción aceptar
 #El sistema guarda el estado del proyecto. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.El Usuario no tiene permisos para Inactivar un proyecto
-:a. Se despliega un mensaje de error
-:b. El caso de uso termina
+5-A El administrador presiona el botón cancelar
+:A-1 Vuelta al paso 2. El caso de uso termina
 
 |-
 |}
@@ -378,14 +377,14 @@ Administrador
 #El administrador selecciona un proyecto existente en su listado de proyectos
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El usuario selecciona la opción de Generar Factura.
-#El sistema genera una factura en donde se muestre información sobre la factura. El caso de uso termina.
+#El sistema genera una factura en formato PDF. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.El Usuario no tiene permisos para generar la factura de un proyecto
-:a. Se despliega un mensaje de error
-:b. El caso de uso termina
+4-A El sistema no genero la factura.
+:A-1 Se despliega un mensaje error.
+:A-2 Vuelta al paso 2. El caso de uso Termina.
 
 |-
 |}
@@ -423,14 +422,14 @@ Administrador, Usuario
 #El administrador selecciona un proyecto existente en su listado de proyectos
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El usuario selecciona la opción de Generar ERS.
-#El sistema genera un documento en formato .tex en donde se muestre información sobre la factura. El caso de uso termina
+#El sistema genera un documento en formato PDF en donde se muestre información sobre la factura. El caso de uso termina
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.El Usuario no tiene permisos para generar el ERS de un proyecto
-:a. Se despliega un mensaje de error
-:b. El caso de uso termina
+4-A El sistema no genero el ERS.
+:A-1 Se despliega un mensaje error.
+:A-2 Vuelta al paso 2. El caso de uso Termina.
 
 |-
 |}
