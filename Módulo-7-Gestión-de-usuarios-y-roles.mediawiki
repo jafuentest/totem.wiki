@@ -246,45 +246,97 @@ REVISAR ACA TAMBIEN
 |colspan="3"|
 3-A. La clave que el usuario ha ingresado no cumple con los requisitos
 :A1. El sistema notificara al usuario que debe colocar obligatoriamente una clave que cumpla con los requisitos.
-:A3. Volver al paso 3.
+:A2. Volver al paso 3.
 
 3-B. Los campos de clave y confirmación no concuerdan
 :B1. El sistema notificara al usuario que la clave y su confirmación no concuerdan.
-:B3. Volver al paso 3.
+:B2. Volver al paso 3.
 
 3-C. El usuario elimina su clave actual y no ingresa una nueva en el formulario.
 :C1. El sistema notificara al usuario que debe colocar obligatoriamente una clave.
-:C3. Volver al paso 3.
+:C2. Volver al paso 3.
 
 3-D. El usuario elimina su nombre actual y no ingresa uno nueva en el formulario.
 :D1. El sistema notificara al usuario que debe colocar obligatoriamente su nombre.
-:D3. Volver al paso 3.
+:D2. Volver al paso 3.
 
 3-E. El usuario elimina su apellido actual y no ingresa uno nueva en el formulario.
 :E1. El sistema notificara al usuario que debe colocar obligatoriamente su apellido.
-:E3. Volver al paso 3.
+:E2. Volver al paso 3.
 
 3-F.  El correo electrónico que el usuario desea usar no cumple con la estructura
 :F1. El sistema notificara al usuario que el correo electrónico es invalido.
-:F3. Volver al paso 3.
+:F2. Volver al paso 3.
 
 3-G. El usuario elimina su correo electrónico actual y no ingresa uno nueva en el formulario.
 :G1. El sistema notificara al usuario que debe colocar obligatoriamente el correo electrónico .
-:G3. Volver al paso 3.
+:G2. Volver al paso 3.
 
 3-H. El correo electrónico ingresado ya esta en uso por otro usuario
 :H1. El sistema notificara al usuario que debe colocar otro correo electrónico.
-:H3. Volver al paso 3.
+:H2. Volver al paso 3.
 
 3-I. El usuario elimina su pregunta de seguridad actual y no ingresa una nueva en el formulario.
 :I1. El sistema notificara al usuario que debe colocar obligatoriamente su pregunta de seguridad .
-:I3. Volver al paso 3.
+:I2. Volver al paso 3.
 
 3-J. El usuario elimina su correo respuesta de seguridad actual y no ingresa una nueva en el formulario.
 :J1. El sistema notificara al usuario que debe colocar obligatoriamente su respuesta de seguridad .
-:K3. Volver al paso 3.
+:J2. Volver al paso 3.
 
 4-A. El usuario decide cancelar registro
+:A1. Fin de CU.
+|-
+|}
+
+{|
+!Caso de Uso
+| TOT_CU_7_1_1_4 Modificación de clave
+|-
+!Precondición
+|Usuario o administrador debe haber hecho el ingreso exitosamente.
+|-
+!Condición Final de Éxito
+|Clave modificada exitosamente.
+|-
+!Condición Final de Fallo
+|Modificación de clave fallida.
+|-
+!Actor Primario
+|Administrador o usuario.
+|-
+!Disparador
+|El usuario o administrador selecciona la opción “Modificar clave”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema despliega un formulario para el ingreso de la clave actual del usuario.
+#El usuario o administrador ingresa su clave actual.
+#El sistema despliega un formulario con los siguientes campos: clave y confirmación de clave.
+#El usuario o administrador ingresa su nueva clave y la confirmación de la misma.
+#El usuario o administrador selecciona “Siguiente”.
+#El sistema actualiza los datos del usuario.
+#El sistema notifica al usuario que el cambio de la clave a finalizado con éxito.
+#El sistema despliega la ventana de inicio, CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+Extensiones:
+2-A. La clave que el usuario introdujo no concuerda con la clave asociada a su cuenta.
+:A1. El sistema notifica al usuario o administrador que debe la clave correctamente.
+:A2. Volver al paso 2.
+
+4-A. La clave que el administrador ha ingresado no cumple con los requisitos
+:A1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
+:A2. Volver al paso 2.
+
+4-B. Los campos de clave y confirmación no concuerdan
+:B1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
+:B2. Volver al paso 5.
+
+5-A. El usuario decide cancelar registro
 :A1. Fin de CU.
 |-
 |}
