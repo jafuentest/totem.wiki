@@ -167,9 +167,10 @@
 
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Requerimiento modificado exitosamente, registrado en BD.
@@ -188,8 +189,6 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
 #El actor selecciona el requerimiento de la lista que desea modificar y presiona el botón “Modificar Requerimiento”.
 #El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
@@ -199,10 +198,12 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
-8-A. El formulario se envía con algún campo vacío
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+3-A. El proyecto se encuentra inactivo.
+:A1. El sistema muestra un mensaje de error. El CU Termina.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+6-A. El formulario se envía con algún campo vacío
 :A1. El sistema muestra mensaje de error.
 :A2. Vuelve al paso 6. El CU termina.
 |-
@@ -214,9 +215,10 @@
 
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
-*Proyecto con al menos un requerimiento.
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Requerimiento eliminado exitosamente de BD.
@@ -235,17 +237,19 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona el requerimiento de la lista que desea eliminar y presiona el botón “Eliminar Requerimiento”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El actor selecciona el requerimiento de la lista que desea eliminar y presiona el botón “Eliminar Requerimiento”. Se muestra un mensaje de confirmación de eliminación
+#El actor selecciona la opción "Eliminar". Vuelve al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+3-A. El proyecto se encuentra inactivo.
+:A1. El sistema muestra un mensaje de error. El CU Termina.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+4-A. El actor selecciona la opción "Cancelar". Vuelve al paso 2. El CU Termina.
 |-
 |}
 <br>
@@ -253,10 +257,11 @@
 !Caso de Uso
 |TOT_CU_5_5_4 Buscar requerimiento funcional o no funcional
 |-
-!Precondición
-|*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
-*Proyecto con al menos un requerimiento.
+|Precondición
+*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
 |-
 !Condición Final de Éxito
 |Búsqueda de requerimientos exitosa.
@@ -280,7 +285,6 @@
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
 #El actor selecciona el dato a buscar (ID del requerimiento o descripción del requerimiento), introduce la información y presiona el botón de búsqueda.
 #El sistema filtra la lista de requerimientos según la búsqueda y muestra los resultados. El CU Termina.
-
 |-
 !colspan="2"|Extensiones
 |-
