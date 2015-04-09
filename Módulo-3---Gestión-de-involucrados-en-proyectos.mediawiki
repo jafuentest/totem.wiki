@@ -53,7 +53,7 @@ software.
 |TOT_RF_3_5
 |-
 !Requerimiento
-|El sistema deberá mostrar una lista con el nombre, apellido y rol de cada uno de los involucrados en el proyecto.
+|El sistema deberá mostrar una lista con el nombre, apellido,cargo y empresa de cada uno de los involucrados en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
