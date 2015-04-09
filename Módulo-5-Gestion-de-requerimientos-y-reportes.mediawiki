@@ -120,8 +120,9 @@
 |TOT_CU_5_2_1 Agregar requerimiento funcional o no funcional
 |-
 !Precondición
-|*Proyecto previamente existente.
-*Proyecto con status “Activo” (Requerimiento TOT_RF_5_1).
+|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
+*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
+*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
 |-
 !Condición Final de Éxito
 |Requerimiento agregado exitosamente, registrado en BD.
@@ -140,8 +141,6 @@
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#Se despliega la pantalla de búsqueda de proyecto (Caso de uso de Mike).
-#El actor selecciona el proyecto deseado.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos, en caso de que aplique.
 #El actor presiona el botón “Agregar Requerimiento” de la barra lateral de opciones.
 #El sistema muestra el formulario agregar requerimiento.
@@ -151,10 +150,9 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El proyecto no está registrado.
-:A1. Volver al paso 2.
-:A2. Mostar mensaje de error. El CU termina.
-8-A. El formulario se envía con algún campo vacío
+1-A. El actor no ha seleccionado un proyecto anteriormente.
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+6-A. El formulario se envía con algún campo vacío
 :A1. El sistema muestra mensaje de error.
 :A2. Vuelve al paso 6. El CU termina.
 |-
