@@ -20,7 +20,7 @@ Versión|Fecha|Descripción|Autor
    + [Asunciones y Dependencias][asunciones]
 * [Requerimientos Especificos][requerimientos]
    + MODULO 1
-   + MODULO 2
+   + [MODULO 2][casosusoM2]
    + MODULO 3
    + MODULO 4
    + MODULO 5
@@ -29,7 +29,7 @@ Versión|Fecha|Descripción|Autor
    + MODULO 8
 * [Casos de uso][casosuso]
 	+ MODULO 1
-   + MODULO 2
+   + [MODULO 2][casosusoM2]
    + MODULO 3
    + MODULO 4
    + MODULO 5
@@ -56,3 +56,4 @@ Versión|Fecha|Descripción|Autor
 
 [requerimientos]: https://github.com/jafuentest/totem/wiki/3.--Requerimientos-Funcionales
 [casosuso]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[casosusoM2]: https://github.com/jafuentest/totem/wiki/M%C3%B3dulo-2---Gesti%C3%B3n-de-empresas-(clientes)
