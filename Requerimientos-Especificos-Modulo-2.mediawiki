@@ -61,7 +61,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_3_6
+|TOT_RF_2_6
 |-
 !Requerimiento
 |El sistema deberá modificar Contactos asociados a Empresas Cliente.
@@ -72,7 +72,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_3_7
+|TOT_RF_2_7
 |-
 !Requerimiento
 |El sistema deberá consultar Contactos asociados a Empresas Cliente.
@@ -85,35 +85,34 @@
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_5_2_1 Agregar requerimiento funcional o no funcional
+|TOT_CU_2_1_1 Agregar Empresa cliente
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+|Haber accedido al sistema. 
 |-
 !Condición Final de Éxito
-|Requerimiento agregado exitosamente, registrado en BD.
+|La empresa ha sido agregada exitosamente.
 |-
 !Condición Final de Fallo
-|Requerimiento no registrado en BD.
+|El sistema no ha podido registrar la empresa.
 |-
 !Actor Primario
 |*Usuario.
-*Administrador.
+*Administrador del Sistema. 
+*Usuario.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|El actor le da clic al botón de agregar Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos, en caso de que aplique.
-#El actor presiona el botón “Agregar Requerimiento” de la barra lateral de opciones.
-#El sistema muestra el formulario agregar requerimiento.
-#El actor introduce los datos del requerimiento.
-#El sistema valida que todos los campos estén llenos, genera el ID del requerimiento y lo agrega en BD con status “No Finalizado”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+# El actor selecciona en el menú, agregar un empresa.
+# El sistema muestra el formulario de agregar una empresa.
+# El actor llena los datos del formulario, luego le da clic al botón agregar empresa. 
+# El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
+# El actor termina, y abandona el sistema.
+
 |-
 !colspan="2"|Extensiones
 |-
