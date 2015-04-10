@@ -106,11 +106,11 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
      Actor para que modifique error y lo envíe nuevamente.
-4.2. El actor corrige errores y reenvía el formulario.
-5.1  El actor puede seguir navegando en el sistema.
+:4.2. El actor corrige errores y reenvía el formulario.
+:5.1  El actor puede seguir navegando en el sistema.
 
 |-
 |}
@@ -150,11 +150,11 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
      Actor. Para que modifique errores y lo envíe nuevamente.   
-6.2  El actor corrige errores y reenvía el formulario.
-7.1  El actor puede seguir navegando en el sistema.      
+:6.2  El actor corrige errores y reenvía el formulario.
+:7.1  El actor puede seguir navegando en el sistema.      
 
 |-
 |}
@@ -193,8 +193,8 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor sale del sistema. 
-5.1. El actor puede seguir navegando en el sistema
+:3.1. El actor sale del sistema. 
+:5.1. El actor puede seguir navegando en el sistema
 |-
 |}
 <br>
@@ -231,11 +231,11 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
      actor para que modifique error y lo envíe nuevamente.
-4.2. El actor corrige errores y reenvía el formulario.
-5.1  El actor puede seguir navegando en el sistema.
+:4.2. El actor corrige errores y reenvía el formulario.
+:5.1  El actor puede seguir navegando en el sistema.
 |-
 |}
 <br>
@@ -274,11 +274,11 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
      Actor. Para que modifique erros y lo envíe nuevamente.   
-6.3. El actor corrige errores y reenvía el formulario.
-7.2. El actor puede seguir navegando en el sistema. 
+:6.3. El actor corrige errores y reenvía el formulario.
+:7.2. El actor puede seguir navegando en el sistema. 
 
 |colspan="2"|
 |-
