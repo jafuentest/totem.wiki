@@ -321,7 +321,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 6-B El usuario deja al caso de uso sin requerimientos asociados
 :B.1 Se despliega mensaje de error.
 :B.2 Vuelve al paso 2.
-:B.3 El CU termina.
+:B.3 El caso de uso termina.
 |-
 |}
 
