@@ -1,8 +1,8 @@
 =Módulo 2=
-==Gestión de Empresas Cliente y Contactos de Empresas==
-===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.===
+Gestión de Empresas Cliente y Contactos de Empresas
+Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
 
-=Requerimientos=
+==Requerimientos==
 
 {|
 !ID Requerimiento
@@ -71,7 +71,7 @@
 |}
 
 <br>
-=Casos de Uso=
+==Casos de Uso==
 {|
 !Caso de Uso
 |TOT_CU_2_1_1 Agregar Empresa cliente
