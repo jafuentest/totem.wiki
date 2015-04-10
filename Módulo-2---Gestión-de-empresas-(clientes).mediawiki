@@ -4,9 +4,6 @@ Gestión de Empresas Cliente y Contactos de Empresas.
 
 =Módulo 2 Gestión de Empresas Cliente y Contactos de Empresas.=
 ===Requerimientos===
-===Casos de Uso===
-
-===Requerimientos===
 
 {|
 !ID Requerimiento
