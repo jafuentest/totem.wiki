@@ -117,14 +117,12 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-6-A. El formulario se envía con algún campo vacío
-:A1. El sistema muestra mensaje de error.
-:A2. Vuelve al paso 6. El CU termina.
+      3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+      4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
+              Actor para que modifique error y lo envíe nuevamente.
+      4.2. El actor corrige errores y reenvía el formulario.
+      5.1  El actor puede seguir navegando en el sistema.
+
 |-
 |}
 <br>
