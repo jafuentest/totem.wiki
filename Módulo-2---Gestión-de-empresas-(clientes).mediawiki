@@ -1,54 +1,320 @@
-=Módulo 2 - Gestión de empresas (clientes)=
-==Subtitulo==
-===Sub-Subtitulo===
+=Módulo 2=
+==Gestión de Empresas Cliente y Contactos de Empresas==
+===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las Empresas y sus representantes.===
 
 =Requerimientos=
+
 {|
 !ID Requerimiento
-|TOT_RF_1_1
+|TOT_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá ...
+|El sistema deberá agregar Empresas cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
 
+{|
+!ID Requerimiento
+|TOT_RF_2_2
+|-
+!Requerimiento
+|El sistema deberá modificar datos de Empresas cliente
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_3
+|-
+!Requerimiento
+| El sistema deberá permitir la consulta de Empresas cliente activas e inactivas
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_4
+|-
+!Requerimiento
+| El sistema deberá registrar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_5
+|-
+!Requerimiento
+|El sistema deberá modificar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_6
+|-
+!Requerimiento
+|El sistema deberá consultar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+<br>
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_1_1_1 Nombre Caso de Uso
+|TOT_CU_2_1_1 Agregar Empresa cliente
 |-
 !Precondición
-|Descripción 
+|Haber accedido al sistema. 
 |-
 !Condición Final de Éxito
-|Descripción
+|La empresa ha sido agregada exitosamente.
 |-
 !Condición Final de Fallo
-|Descripción
+|El sistema no ha podido registrar la empresa.
 |-
 !Actor Primario
-|Nombre
+|*Usuario.
+*Administrador. 
+*Usuario.
 |-
 !Disparador
-|Descripción
+|El actor le da clic al botón de agregar Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-##Paso 1.1
-##Paso 1.2
-###Paso 1.2.1
-#Paso 2
-#Paso 3
+# El actor selecciona en el menú, agregar un empresa.
+# El sistema muestra el formulario de agregar una empresa.
+# El actor llena los datos del formulario, luego le da clic al botón agregar empresa. 
+# El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
+# El actor termina, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+:4.2. El actor corrige errores y reenvía el formulario.
+:5.1  El actor puede seguir navegando en el sistema.
+
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_2_2_2 Modificar Empresa Cliente.
+|-
+!Precondición
+|Haber accedido al sistema. 
+|-
+!Condición Final de Éxito
+|Los datos de la empresa han sido modificados exitosamente.
+|-
+!Condición Final de Fallo
+|El sistema no ha podido modificar los datos de la empresa cliente.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|El actor le da clic al botón de modificar empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1
-#Paso 2
-#Paso 3
+:1. El actor selecciona en el menú, modificar una empresa.
+:2. El sistema muestra las empresas creadas.
+:3. El actor selecciona, la empresa a modificar, y presiona la opción modificar.
+:4. El sistema muestra los datos de la empresa.
+:5. El actor actualiza  el formulario, y lo envía.
+:6. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
+:7. El actor termina, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique errores y lo envíe nuevamente.   
+:6.2  El actor corrige errores y reenvía el formulario.
+:7.1  El actor puede seguir navegando en el sistema.      
+
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_2_3_3 Consultar Empresas Cliente.
+
+|-
+!Precondición
+|Haber accedido al sistema. 
+|-
+!Condición Final de Éxito
+|Mostrar las Empresas Cliente.
+|-
+!Condición Final de Fallo
+|No mostrar Empresas Cliente.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|El actor selecciona Consultar Empresas Cliente. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El actor selecciona en el menú Consultar Empresas Cliente.
+:2. El sistema muestra todas las Empresas cliente en el sistema, clasificado por su status (activa e inactiva).
+:3. El actor selecciona una Empresa cliente para ver su información detallada. 
+:4. El sistema muestra detalles de la empresa.
+:5. El actor termina de consultar, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor sale del sistema. 
+:5.1. El actor puede seguir navegando en el sistema
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_2_4_4 Agregar Contacto Empresa cliente.
+|-
+!Precondición
+|Haber accedido al sistema.                  
+|-
+!Condición Final de Éxito
+|El contacto de empresa ha sido agregado exitosamente.
+|-
+!Condición Final de Fallo
+|El sistema no ha podido registrar el contacto de la empresa.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|El actor le da clic al botón de agregar contacto de Empresa. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El actor selecciona en el menú, agregar un contacto de empresa.
+:2. El sistema muestra el formulario de agregar un contacto empresa.
+:3. El actor llena los datos del formulario, luego le da clic al botón agregar contacto de empresa. 
+:4. El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
+:5. El actor termina, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+:4.2. El actor corrige errores y reenvía el formulario.
+:5.1  El actor puede seguir navegando en el sistema.
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_2_5_5 Modificar Contacto Empresa Cliente.
+|-
+!Precondición
+|Haber accedido al sistema. 
+|-
+!Condición Final de Éxito
+|Los datos del contacto de empresa han sido modificados exitosamente.
+|-
+!Condición Final de Fallo
+|El sistema no ha podido modificar los datos del contacto empresa cliente.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|El actor le da clic al botón de modificar contacto empresa. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El actor selecciona en el menú, modificar el contacto de una empresa.
+:2. El sistema muestra los contactos  de empresas creados.
+:3. El actor selecciona, el contacto de empresa a modificar, y presiona la opción modificar.
+:4. El sistema muestra los datos del contacto de la empresa.
+:5. El actor actualiza  el formulario, y lo envía.
+:6. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
+:7. El actor termina, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique errores y lo envíe nuevamente.   
+:6.3. El actor corrige errores y reenvía el formulario.
+:7.2. El actor puede seguir navegando en el sistema. 
+
+
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_2_6_6 Consultar Contacto Empresas Cliente.
+|-
+!Precondición
+|Haber accedido al sistema. 
+|-
+!Condición Final de Éxito
+|Mostrar los contactos de las Empresas Cliente.
+|-
+!Condición Final de Fallo
+|No mostrar los contactos  de las Empresas Cliente.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|El actor selecciona Consultar los contactos de Empresas Cliente. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona en el menú Consultar Contactos de Empresas Cliente.
+# El sistema muestra todas las Empresas cliente en el sistema activas e inactivas.
+# El actor selecciona una Empresa cliente para ver sus contactos. 
+# El actor selecciona un contacto de la empresa Empresa cliente seleccionada.
+# El sistema muestra detalles del contacto de la empresa.
+# El actor termina de consultar, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor sale del sistema. 
+:5.1. El actor puede seguir navegando en el sistema
 |-
 |}
