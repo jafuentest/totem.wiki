@@ -1,11 +1,11 @@
 =Módulo 2=
-===Requerimientos===
+
 
 Gestión de Empresas Cliente y Contactos de Empresas. 
 
 Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
 
-==Requerimientos==
+===Requerimientos===
 
 {|
 !ID Requerimiento
