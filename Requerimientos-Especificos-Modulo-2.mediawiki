@@ -150,8 +150,7 @@
 |-
 |colspan="2"|
 :3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
-     Actor. Para que modifique errores y lo envíe nuevamente.   
+:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al Actor Para que modifique errores y lo envíe nuevamente.   
 :6.2  El actor corrige errores y reenvía el formulario.
 :7.1  El actor puede seguir navegando en el sistema.      
 
