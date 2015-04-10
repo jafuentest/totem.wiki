@@ -42,17 +42,6 @@
 |TOT_RF_2_4
 |-
 !Requerimiento
-| El sistema deberá permitir eliminar los requerimientos funcionales y no funcionales de un proyecto.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_2_5
-|-
-!Requerimiento
 | El sistema deberá registrar Contactos asociados a Empresas Cliente.
 |-
 !Prioridad del Requerimiento
@@ -61,7 +50,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_2_6
+|TOT_RF_2_5
 |-
 !Requerimiento
 |El sistema deberá modificar Contactos asociados a Empresas Cliente.
@@ -72,7 +61,7 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_2_7
+|TOT_RF_2_6
 |-
 !Requerimiento
 |El sistema deberá consultar Contactos asociados a Empresas Cliente.
@@ -331,132 +320,5 @@
 5.1. El actor puede seguir navegando en el sistema
 
 |colspan="2"|
-|-
-|}
-<br>
-{|
-!Caso de Uso
-|TOT_CU_5_8_7 Generar reporte de requerimientos no funcionales por ID
-|-
-!Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
-|-
-!Condición Final de Éxito
-|Reporte generado exitosamente.
-|-
-!Condición Final de Fallo
-|No se generó el reporte.
-|-
-!Actor Primario
-|*Usuario.
-*Administrador.
-|-
-!Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos No Funcionales”.
-#El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por ID y selecciona el botón de generar documento.
-#El sistema genera el documento. EL CU Termina.
-|-
-!colspan="2"|Extensiones
-|-
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-|colspan="2"|
-|-
-|}
-<br>
-{|
-!Caso de Uso
-|TOT_CU_5_9_8 Generar reporte de requerimientos no funcionales por prioridad
-|-
-!Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
-|-
-!Condición Final de Éxito
-|Reporte generado exitosamente.
-|-
-!Condición Final de Fallo
-|No se generó el reporte.
-|-
-!Actor Primario
-|*Usuario.
-*Administrador.
-|-
-!Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos No Funcionales”.
-#El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por prioridad y selecciona el botón de generar documento.
-#El sistema genera el documento. EL CU Termina.
-|-
-!colspan="2"|Extensiones
-|-
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-|colspan="2"|
-|-
-|}
-<br>
-{|
-!Caso de Uso
-| TOT_CU_5_10_9 Actualizar status de un requerimiento.
-|-
-!Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
-|-
-!Condición Final de Éxito
-|Status actualizado exitosamente, registrado en BD.
-|-
-!Condición Final de Fallo
-|Status no modificado en BD.
-|-
-!Actor Primario
-|*Usuario.
-*Administrador.
-|-
-!Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor presiona el botón de modificar en el requerimiento al que desea actualizar su status.
-#El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
-#El actor modifica el status del requerimiento.
-#El sistema actualiza el status en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |-
 |}
