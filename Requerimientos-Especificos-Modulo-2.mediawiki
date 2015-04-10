@@ -280,7 +280,7 @@
 :6.3. El actor corrige errores y reenvía el formulario.
 :7.2. El actor puede seguir navegando en el sistema. 
 
-|colspan="2"|
+
 |-
 |}
 <br>
