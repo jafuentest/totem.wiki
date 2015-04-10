@@ -8,7 +8,7 @@
 |TOT_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá agregar Empresas cliente.
+|El sistema deberá agregar Empresas cliente.                   
 |-
 !Prioridad del Requerimiento
 |Alta
