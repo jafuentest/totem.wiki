@@ -3,12 +3,13 @@
 ===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.===
 
 =Requerimientos=
+
 {|
 !ID Requerimiento
 |TOT_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá agregar Empresas cliente.                   
+|El sistema deberá agregar Empresas cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
