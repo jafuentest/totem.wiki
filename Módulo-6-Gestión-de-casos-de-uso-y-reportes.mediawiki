@@ -177,12 +177,12 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 3-A El usuario selecciona la opción "Listar por ID".
-##Paso 3-A.1 Caso de uso TOT_CU_6_6_3.
-##Paso 3-A.2 El caso de uso termina.
-#Paso 3-B El usuario selecciona la opción "Listar por prioridad".
-##Paso 3-B.1 Caso de uso TOT_CU_6_7_4.
-##Paso 3-B.2 El caso de uso termina.
+3-A. El usuario selecciona la opción "Listar por ID".
+:A.1 Caso de uso TOT_CU_6_6_3.
+:A.2 El caso de uso termina.
+3-B El usuario selecciona la opción "Listar por prioridad".
+:B.1 Caso de uso TOT_CU_6_7_4.
+:B.2 El caso de uso termina.
 |-
 |}
 
@@ -223,12 +223,12 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 3-A El usuario selecciona la opción "Listar por actor".
-##Paso 3-A.1 Caso de uso TOT_CU_6_5_2.
-##Paso 3-A.2 El caso de uso termina.
-#Paso 3-B El usuario selecciona la opción "Listar por prioridad".
-##Paso 3-A.1 Caso de uso TOT_CU_6_7_4.
-##Paso 3-A.2 El caso de uso termina.
+3-A El usuario selecciona la opción "Listar por actor".
+:A.1 Caso de uso TOT_CU_6_5_2.
+:A.2 El caso de uso termina.
+3-B El usuario selecciona la opción "Listar por prioridad".
+:B.1 Caso de uso TOT_CU_6_7_4.
+:B.2 El caso de uso termina.
 |-
 |}
 
@@ -268,12 +268,12 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 3-A El usuario selecciona la opción "Listar por actor".
-##Paso 3-A.1 Caso de uso TOT_CU_6_5_2.
-##Paso 3-A.2 El caso de uso termina.
-#Paso 3-B El usuario selecciona la opción "Listar por ID".
-##Paso 3-A.1 Caso de uso TOT_CU_6_6_3.
-##Paso 3-A.2 El caso de uso termina.
+3-A El usuario selecciona la opción "Listar por actor".
+:A.1 Caso de uso TOT_CU_6_5_2.
+:A.2 El caso de uso termina.
+3-B El usuario selecciona la opción "Listar por ID".
+:B.1 Caso de uso TOT_CU_6_6_3.
+:B.2 El caso de uso termina.
 |-
 |}
 
@@ -314,14 +314,14 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#Paso 6-A El usuario introduce un requerimiento que no existe.
-##Paso 6-A.1 Se despliega mensaje de error.
-##Paso 6-A.2 Vuelve al paso 2.
-##Paso 5-A.3 El CU termina.
-#Paso 6-B El usuario deja al caso de uso sin requerimientos asociados
-##Paso 6-B.1 Se despliega mensaje de error.
-##Paso 6-B.2 Vuelve al paso 2.
-##Paso 6-B.3 El CU termina.
+6-A El usuario introduce un requerimiento que no existe.
+:A.1 Se despliega mensaje de error.
+:A.2 Vuelve al paso 2.
+:A.3 El CU termina.
+6-B El usuario deja al caso de uso sin requerimientos asociados
+:B.1 Se despliega mensaje de error.
+:B.2 Vuelve al paso 2.
+:B.3 El CU termina.
 |-
 |}
 
