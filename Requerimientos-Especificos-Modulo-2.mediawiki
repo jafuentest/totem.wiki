@@ -1,6 +1,6 @@
-=Módulo 5=
-==Gestión de requerimientos y reportes==
-===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.===
+=Módulo 2=
+==Gestión de Empresas Cliente y Contactos de Empresas==
+===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las Empresas y sus representantes.===
 
 =Requerimientos=
 
