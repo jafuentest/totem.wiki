@@ -111,13 +111,10 @@
 |-
 |colspan="2"|
 :2.1 El usuario no está registrado.
-::2.1.1 Caso de uso Registrar Usuario 
-::2.1.2 El caso de Uso Termina
- 
+::2.1.1 Caso de uso Registrar Usuario. 
+::2.1.2 El caso de Uso Termina. 
 |-
 |}
-
-
 {|
 !Caso de Uso 
 |TOT_CU_1_2_2  Ingresar correo registrado del usuario
@@ -140,21 +137,19 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción de ¿Necesita ayuda? -> Olvido Contraseña o ¿Necesita ayuda? -> Olvido Nombre de Usuario. 
-# El sistema despliega la pantalla de ingresar correo registrado por el usuario.  
-# El usuario introduce el correo. 
-# El sistema verifica la existencia del correo ingresado y le envía un correo al correo ingresado. El Caso de Uso termina.
+:1. El usuario selecciona la opción de ¿Necesita ayuda? -> Olvido Contraseña o ¿Necesita ayuda? -> Olvido Nombre de Usuario. 
+:2. El sistema despliega la pantalla de ingresar correo registrado por el usuario.  
+:3. El usuario introduce el correo. 
+:4. El sistema verifica la existencia del correo ingresado y le envía un correo al correo ingresado. El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El correo ingresado no existe 
-## Mostrar mensaje de ERROR
-##El caso de uso termina
+:4.1 El correo ingresado no existe 
+::4.1.1 Mostrar mensaje de ERROR
+::4.1.2 El caso de uso termina
 |-
 |}
-
-
 {|
 !Caso de Uso 
 |TOT_CU_1_3_3  Responder pregunta de seguridad
@@ -177,17 +172,17 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.
-# El sistema despliega la pantalla de Pregunta de Seguridad. 
-# El usuario ingresa la respuesta ante la pregunta de seguridad.
-# El sistema valida que la respuesta ingresada por el usuario sea igual a la respuesta que ingresó cuando se registró en el sistema y se direcciona al usuario a la ventana de Crear Nueva Contraseña. El Caso de Uso Termina. 
+:1. El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.
+:2. El sistema despliega la pantalla de Pregunta de Seguridad. 
+:3. El usuario ingresa la respuesta ante la pregunta de seguridad.
+:4. El sistema valida que la respuesta ingresada por el usuario sea igual a la respuesta que ingresó cuando se registró en el sistema y se direcciona al usuario a la ventana de Crear Nueva Contraseña. El Caso de Uso Termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# La respuesta de seguridad fue incorrecta
-## Mostrar mensaje de ERROR
-## El caso de uso termina
+:4.1 La respuesta de seguridad fue incorrecta
+::4.1.1 Mostrar mensaje de ERROR
+::4.1.2 El caso de uso termina
 |-
 |}
 
@@ -213,17 +208,17 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario seleccionó Continuar al momento de responder la pregunta de seguridad y el sistema valido con éxito que la respuesta de seguridad fue correcta. 
-# El sistema despliega la pantalla de Crear nueva Contraseña. 
-# El usuario ingresa los datos en campos de nueva contraseña y confirmación de la nueva contraseña.
-# El sistema valida que lo ingresado por el usuario en los campos de nueva contraseña y confirmación de la nueva contraseña sean iguales. El Caso de Uso termina. 
+:1. El usuario seleccionó Continuar al momento de responder la pregunta de seguridad y el sistema valido con éxito que la respuesta de seguridad fue correcta. 
+:2. El sistema despliega la pantalla de Crear nueva Contraseña. 
+:3. El usuario ingresa los datos en campos de nueva contraseña y confirmación de la nueva contraseña.
+:4. El sistema valida que lo ingresado por el usuario en los campos de nueva contraseña y confirmación de la nueva contraseña sean iguales. El Caso de Uso termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# Los campos de nueva contraseña y confirmación de la nueva contraseña no coinciden
-## Mostrar mensaje de ERROR
-## El caso de uso termina
+:4.1 Los campos de nueva contraseña y confirmación de la nueva contraseña no coinciden
+::4.1.1 Mostrar mensaje de ERROR
+::4.1.2 El caso de uso termina
 |-
 |}
 
@@ -249,15 +244,15 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El empleado selecciona el botón de cerrar sesión. 
-# El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
+:1. El empleado selecciona el botón de cerrar sesión. 
+:2. El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El sistema no pudo cerrar la sesión 
-## Mostrar mensaje de fuera de conexión 
-## El caso de uso termina
+:2.1 El sistema no pudo cerrar la sesión 
+::2.1.1 Mostrar mensaje de fuera de conexión 
+::2.1.2 El caso de uso termina
 |-
 |}
 
@@ -283,15 +278,15 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario ingresa el correo con el que se registró en el sistema.
-# El sistema valida el correo ingresado y le muestra un mensaje de correo enviado éxitosamente. El Caso de Uso termina 
+:1. El usuario ingresa el correo con el que se registró en el sistema.
+:2. El sistema valida el correo ingresado y le muestra un mensaje de correo enviado éxitosamente. El Caso de Uso termina 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El correo ingresado no estaba registrado en el sistema.
-## Mostrar mensaje de ERROR. 
-## El caso de uso termina.
+:2.1 El correo ingresado no estaba registrado en el sistema.
+::2.1.1 Mostrar mensaje de ERROR. 
+::2.1.2 El caso de uso termina.
 |-
 |}
 
