@@ -95,8 +95,7 @@
 #El sistema muestra el formulario para crear la minuta.
 #El usuario introduce los datos necesarios para crear la minuta.
 #El usuario selecciona la opción "Crear Minuta".
-#El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado 
-y la guarda en la BD.
+#El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado y la guarda en la BD.
 #El sistema muestra al usuario la minuta creada.
 |-
 !colspan="2"|Extensiones
@@ -152,7 +151,7 @@ y la guarda en la BD.
 2-A. Error al cargar y mostrar todas las minutas.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 1.
-6.i.a-A. Error al modificar la minuta y guardarla en la BD.
+7.i.a-A. Error al modificar la minuta y guardarla en la BD.
 :A1. Mensaje de Error. El CU termina.
 :A2. Volver al paso 5.
 |-
@@ -163,7 +162,7 @@ y la guarda en la BD.
 |TOT_CU_8_3_3 Consultar minuta.
 |-
 !Precondición
-|**Sesión iniciada por un usuario o administrador (Caso de Uso TOT_CU_1_1_1).
+|*Sesión iniciada por un usuario o administrador (Caso de Uso TOT_CU_1_1_1).
 |-
 !Condición Final de Éxito
 |Minutas cargadas y mostradas al usuario.
