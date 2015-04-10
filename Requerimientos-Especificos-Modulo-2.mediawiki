@@ -98,7 +98,7 @@
 |-
 !Actor Primario
 |*Usuario.
-*Administrador del Sistema. 
+*Administrador. 
 *Usuario.
 |-
 !Disparador
@@ -117,227 +117,219 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-      3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-      4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
-              Actor para que modifique error y lo envíe nuevamente.
-      4.2. El actor corrige errores y reenvía el formulario.
-      5.1  El actor puede seguir navegando en el sistema.
+3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
+     Actor para que modifique error y lo envíe nuevamente.
+4.2. El actor corrige errores y reenvía el formulario.
+5.1  El actor puede seguir navegando en el sistema.
 
 |-
 |}
 <br>
 {|
 !Caso de Uso
-|TOT_CU_5_3_2 Modificar requerimiento funcional o no funcional
+|TOT_CU_2_2_2 Modificar Empresa Cliente.
+|-
+!Precondición
+|Haber accedido al sistema. 
+|-
+!Condición Final de Éxito
+|Los datos de la empresa han sido modificados exitosamente.
+|-
+!Condición Final de Fallo
+|El sistema no ha podido modificar los datos de la empresa cliente.
+|-
+!Actor Primario
+|*Usuario.
+*Administrador.
+|-
+!Disparador
+|El actor le da clic al botón de modificar empresa. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+1. El actor selecciona en el menú, modificar una empresa.
+2. El sistema muestra las empresas creadas.
+3. El actor selecciona, la empresa a modificar, y presiona la opción modificar.
+4. El sistema muestra los datos de la empresa.
+5. El actor actualiza  el formulario, y lo envía.
+6. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
+7. El actor termina, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
+     Actor. Para que modifique errores y lo envíe nuevamente.   
+6.2  El actor corrige errores y reenvía el formulario.
+7.1  El actor puede seguir navegando en el sistema.      
+
+|-
+|}
+<br>
+{|
+!Caso de Uso
+|TOT_CU_2_3_3 Consultar Empresas Cliente.
 
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|Haber accedido al sistema. 
 |-
 !Condición Final de Éxito
-|Requerimiento modificado exitosamente, registrado en BD.
+|Mostrar las Empresas Cliente.
 |-
 !Condición Final de Fallo
-|Requerimiento no modificado en BD.
+|No mostrar Empresas Cliente.
 |-
 !Actor Primario
 |*Usuario.
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|El actor selecciona Consultar Empresas Cliente. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El presiona el botón de modificar en el requerimiento que desea.
-#El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
-#El actor modifica los datos del requerimiento.
-#El sistema valida que el formulario no se envíe con algún campo vacío, modifica el requerimiento en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-6-A. El formulario se envía con algún campo vacío
-:A1. El sistema muestra mensaje de error.
-:A2. Vuelve al paso 6. El CU termina.
-|-
-|}
-<br>
-{|
-!Caso de Uso
-|TOT_CU_5_4_3 Eliminar requerimiento funcional o no funcional
+1. El actor selecciona en el menú Consultar Empresas Cliente.
+2. El sistema muestra todas las Empresas cliente en el sistema, clasificado por su status (activa e inactiva).
+3. El actor selecciona una Empresa cliente para ver su información detallada. 
+4. El sistema muestra detalles de la empresa.
+5. El actor termina de consultar, y abandona el sistema.
 
 |-
-!Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
-|-
-!Condición Final de Éxito
-|Requerimiento eliminado exitosamente de BD.
-|-
-!Condición Final de Fallo
-|Requerimiento no eliminado de BD.
-|-
-!Actor Primario
-|*Usuario.
-*Administrador.
-|-
-!Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona el requerimiento de la lista que desea eliminar y presiona el botón “Eliminar Requerimiento”. Se muestra un mensaje de confirmación de eliminación
-#El actor selecciona la opción "Eliminar". Vuelve al paso 2. El CU termina.
-|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-4-A. El actor selecciona la opción "Cancelar". Vuelve al paso 2. El CU Termina.
+3.1. El actor sale del sistema. 
+5.1. El actor puede seguir navegando en el sistema
 |-
 |}
 <br>
 {|
 !Caso de Uso
-|TOT_CU_5_5_4 Buscar requerimiento funcional o no funcional
+|TOT_CU_2_4_4 Agregar Contacto Empresa cliente.
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|Haber accedido al sistema.                  
 |-
 !Condición Final de Éxito
-|Búsqueda de requerimientos exitosa.
+|El contacto de empresa ha sido agregado exitosamente.
 |-
 !Condición Final de Fallo
-|No se encontraron requerimientos según la búsqueda.
+|El sistema no ha podido registrar el contacto de la empresa.
 |-
 !Actor Primario
 |*Usuario.
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|El actor le da clic al botón de agregar contacto de Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor escribe en la barra de búsqueda la información que desea buscar de los requerimientos y presiona el botón de búsqueda.
-#El sistema filtra la lista de requerimientos según la búsqueda y muestra los resultados. El CU Termina.
+1. El actor selecciona en el menú, agregar un contacto de empresa.
+2. El sistema muestra el formulario de agregar un contacto empresa.
+3. El actor llena los datos del formulario, luego le da clic al botón agregar contacto de empresa. 
+4. El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
+5. El actor termina, y abandona el sistema.
+
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-4-A. No se encontró ningún requerimiento que se asocie a la búsqueda realizada.
-:A1. Volver al paso 4.
-:A2. Mostrar mensaje de error. El CU termina.
+3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al
+     actor para que modifique error y lo envíe nuevamente.
+4.2. El actor corrige errores y reenvía el formulario.
+5.1  El actor puede seguir navegando en el sistema.
 |-
 |}
 <br>
 {|
 !Caso de Uso
-|TOT_CU_5_6_5 Generar reporte de requerimientos funcionales por ID
+|TOT_CU_2_5_5 Modificar Contacto Empresa Cliente.
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|Haber accedido al sistema. 
 |-
 !Condición Final de Éxito
-|Reporte generado exitosamente.
+|Los datos del contacto de empresa han sido modificados exitosamente.
 |-
 !Condición Final de Fallo
-|No se generó el reporte.
+|El sistema no ha podido modificar los datos del contacto empresa cliente.
 |-
 !Actor Primario
 |*Usuario.
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|El actor le da clic al botón de modificar contacto empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos Funcionales”.
-#El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por ID y selecciona el botón de generar documento.
-#El sistema genera el documento. EL CU Termina.
+8. El actor selecciona en el menú, modificar el contacto de una empresa.
+9. El sistema muestra los contactos  de empresas creados.
+10. El actor selecciona, el contacto de empresa a modificar, y presiona la opción modificar.
+11. El sistema muestra los datos del contacto de la empresa.
+12. El actor actualiza  el formulario, y lo envía.
+13. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
+14. El actor termina, y abandona el sistema.
+
 |-
 !colspan="2"|Extensiones
 |-
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al   
+     Actor. Para que modifique erros y lo envíe nuevamente.   
+6.3. El actor corrige errores y reenvía el formulario.
+7.2. El actor puede seguir navegando en el sistema. 
+
 |colspan="2"|
 |-
 |}
 <br>
 {|
 !Caso de Uso
-|TOT_CU_5_7_6 Generar reporte de requerimientos funcionales por prioridad
+|TOT_CU_2_6_6 Consultar Contacto Empresas Cliente.
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|Haber accedido al sistema. 
 |-
 !Condición Final de Éxito
-|Reporte generado exitosamente.
+|Mostrar los contactos de las Empresas Cliente.
 |-
 !Condición Final de Fallo
-|No se generó el reporte.
+|No mostrar los contactos  de las Empresas Cliente.
 |-
 !Actor Primario
 |*Usuario.
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|El actor selecciona Consultar los contactos de Empresas Cliente. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos Funcionales”.
-#El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por prioridad y selecciona el botón de generar documento.
-#El sistema genera el documento. EL CU Termina.
+1. El actor selecciona en el menú Consultar Contactos de Empresas Cliente.
+2. El sistema muestra todas las Empresas cliente en el sistema activas e inactivas.
+3. El actor selecciona una Empresa cliente para ver sus contactos. 
+4. El actor selecciona un contacto de la empresa Empresa cliente seleccionada.
+5. El sistema muestra detalles del contacto de la empresa.
+6. El actor termina de consultar, y abandona el sistema.
+
 |-
 !colspan="2"|Extensiones
 |-
-1-A. El actor no ha seleccionado un proyecto anteriormente.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+3.1. El actor sale del sistema. 
+5.1. El actor puede seguir navegando en el sistema
+
 |colspan="2"|
 |-
 |}
