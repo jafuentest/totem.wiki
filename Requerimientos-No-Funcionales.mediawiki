@@ -3,6 +3,16 @@ __NOTOC__
 
 A continuación se describen los Requerimientos No Funcionales del Proyecto Totem.
 
+{|
+!ID Requerimiento
+|TOT_RNF_6_1
+|-
+!Requerimiento
+|El tiempo de respuesta para consultas debe ser no mayor a 2 segundos.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
 
 {|
 !ID Requerimiento
