@@ -28,9 +28,7 @@ Versión|Fecha|Descripción|Autor
    + MODULO 6
    + MODULO 7
    + MODULO 8
-
 * [Casos de uso][casosuso]
-
    + MODULO 1
    + MODULO 2
    + MODULO 3
@@ -39,9 +37,7 @@ Versión|Fecha|Descripción|Autor
    + MODULO 6
    + MODULO 7
    + MODULO 8
-
 * [Diagramas de Caso de Uso][diagramasuso]
-
    + MODULO 1
    + MODULO 2
    + MODULO 3
