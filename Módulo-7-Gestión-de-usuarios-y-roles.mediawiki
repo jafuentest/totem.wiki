@@ -66,68 +66,12 @@
 |El sistema deberá validar que cada correo electrónico este asociado únicamente a una cuenta en particular
 |-
 !Prioridad del Requerimiento
-|Media
+|Alta
 |}
 
-REVISAR ACA
 {|
 !ID Requerimiento
 |TOT_RF_7_7
-|-
-!Requerimiento
-|El sistema deberá tener únicamente dos roles Usuario y Administrador.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-REVISAR ACA TAMBIEN
-{|
-!ID Requerimiento
-|TOT_RF_7_8
-|-
-!Requerimiento
-|El sistema deberá permitir a los usuarios con el rol de usuario editar y manejar minutas, casos de uso y manejar requerimientos.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-REVISAR ACA TAMBIEN
-{|
-!ID Requerimiento
-|TOT_RF_7_9
-|-
-!Requerimiento
-|El sistema deberá permitir a las cuentas con rol de usuario consultar todos los demás módulos pero no editarlos.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-REVISAR ACA TAMBIEN
-{|
-!ID Requerimiento
-|TOT_RF_7_10
-|-
-!Requerimiento
-|El sistema deberá permitir a las cuentas con rol de usuario imprimir cualquier reporte pero restringirá dicha acción sobre las facturas.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-REVISAR ACA TAMBIEN
-{|
-!ID Requerimiento
-|TOT_RF_7_11
-|-
-!Requerimiento
-|El sistema deberá permitir a las cuentas con el rol de administrador editar y manejar minutas ,requerimientos, clientes, proyectos,usuarios e involucrados.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_7_12
 |-
 !Requerimiento
 |El sistema deberá validar que las claves de los usuarios cumplan los siguientes requisitos:  
@@ -142,7 +86,7 @@ REVISAR ACA TAMBIEN
 
 {|
 !ID Requerimiento
-|TOT_RF_7_13
+|TOT_RF_7_8
 |-
 !Requerimiento
 |El sistema deberá permitir únicamente los siguientes cargos dentro de la empresa:  
