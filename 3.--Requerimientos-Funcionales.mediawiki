@@ -1,4 +1,4 @@
-
+__NOTOC__
 =Especificación de Estándares=
 This subsection should specify the requirements derived from existing standards or regulations. They may include the following:
 a) Report format;
@@ -200,5 +200,4 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 =Requerimientos No Funcionales=
 
 A continuación se describen los requerimientos no funcionales asociados al proyecto Totem.
-
 
