@@ -1,4 +1,4 @@
-#Descripción General 
+
 
 ###Perspectiva del Producto
 ====
