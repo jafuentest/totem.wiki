@@ -30,7 +30,7 @@
    + MODULO 6
    + MODULO 7
    + MODULO 8
-
+* [Diagramas de Casos de uso][diagramasuso]
 [home]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n
 [proposito]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n/#pr%C3%B3posito
 [alcance]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n#alcance
@@ -50,3 +50,5 @@
 
 [requerimientos]: https://github.com/jafuentest/totem/wiki/3.--Requerimientos-Funcionales
 [casosuso]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+
+[diagramasuso]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
