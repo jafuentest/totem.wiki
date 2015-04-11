@@ -1,8 +1,3 @@
-##Versiones del documento
-
-Versión|Fecha|Descripción|Autor
--------|------|--------|--------
-4-Abril-2015|1.0| Versión inicial | revisar
 
 ## Índice
 * [Introducción][home]
@@ -18,7 +13,8 @@ Versión|Fecha|Descripción|Autor
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
    + [Asunciones y Dependencias][asunciones]
-* [Requerimientos Especificos][requerimientos]
+* [Requerimientos Específicos][requerimientos]
+
    + [MODULO 1][requerimientosmodulo1]
    + [MODULO 2][requerimientosmodulo2]
    + [MODULO 3][requerimientosmodulo3]
@@ -27,6 +23,7 @@ Versión|Fecha|Descripción|Autor
    + [MODULO 6][requerimientosmodulo6]
    + [MODULO 7][requerimientosmodulo7]
    + [MODULO 8][requerimientosmodulo8]
+
 * [Casos de uso][casosuso]
    + [MODULO 1][casosusomodulo1]
    + [MODULO 2][casosusomodulo2]
