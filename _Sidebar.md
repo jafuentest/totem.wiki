@@ -13,6 +13,7 @@
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
    + [Asunciones y Dependencias][asunciones]
+
 * [Requerimientos Específicos][requerimientos]
 
    + [MODULO 1][requerimientosmodulo1]
@@ -75,13 +76,13 @@
 [casosusomodulo8]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
 
 [requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
-[requerimientosmodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo2]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo3]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo4]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo5]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo6]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo7]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
+[requerimientosmodulo8]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
 
 
 [diagramasusomodulo1]: https://github.com/jafuentest/totem/wiki/4.--Casos-de-Uso
