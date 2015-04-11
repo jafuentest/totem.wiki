@@ -6,6 +6,217 @@ A continuación se describen los casos de uso asociados a los requerimientos fun
 
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
+{|
+!Caso de Uso
+|TOT_CU_1_1_1 Iniciar Sesión 
+|-
+!Precondición
+|El usuario debe estar registrado en el sistema TOTEM
+|-
+!Condición Final de Éxito
+|El usuario inicie la sesión éxitosamente. 
+|-
+!Condición Final de Fallo
+|El usuario no puede iniciar sesión. El usuario no está registrado en la Base de Datos.
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador 
+|Seleccionar el botón de Iniciar Sesión en la página de Inicio de Sesión
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El empleado introduce los datos de Usuario y contraseña y presiona el botón de Iniciar Sesión.
+:2. El sistema verifica la existencia del usuario en Base de Datos y permite el ingreso del usuario al sistema, desplegando la pantalla principal del sistema TOTEM. El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:2.1 El usuario no está registrado.
+::2.1.1 Caso de uso Registrar Usuario. 
+::2.1.2 El caso de Uso Termina. 
+|-
+|}
+{|
+!Caso de Uso 
+|TOT_CU_1_2_2  Ingresar correo registrado del usuario
+|-
+!Precondición
+|El usuario debe haber seleccionado el link de ¿Necesita ayuda? en la ventana de Inicio de Sesión y haya seleccionado las opciones de Olvidó contraseña u olvidó nombre de usuario
+|-
+!Condición Final de Éxito
+|El sistema le envíe un correo con el nombre del usuario olvidado o un enlace a una página para responder la pregunta de seguridad en caso de olvidar la contraseña.
+|-
+!Condición Final de Fallo
+|El correo no se encuentre registrado en el sistema. Fallo al enviar el correo. 
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador 
+|El usuario selecciona ¿Necesita ayuda? -> Olvido Contraseña o ¿Necesita ayuda? -> Olvido Nombre de Usuario. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El usuario selecciona la opción de ¿Necesita ayuda? -> Olvido Contraseña o ¿Necesita ayuda? -> Olvido Nombre de Usuario. 
+:2. El sistema despliega la pantalla de ingresar correo registrado por el usuario.  
+:3. El usuario introduce el correo. 
+:4. El sistema verifica la existencia del correo ingresado y le envía un correo al correo ingresado. El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:4.1 El correo ingresado no existe 
+::4.1.1 Mostrar mensaje de ERROR
+::4.1.2 El caso de uso termina
+|-
+|}
+{|
+!Caso de Uso 
+|TOT_CU_1_3_3  Responder pregunta de seguridad
+|-
+!Precondición
+|El usuario haya recibido a su correo el enlace a la página para recuperar su clave.
+|-
+!Condición Final de Éxito
+|La pregunta de seguridad con la que se registró el usuario la haya respondido correctamente.
+|-
+!Condición Final de Fallo
+|Respuesta a la pregunta de seguridad incorrecta. 
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador 
+|El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.  
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.
+:2. El sistema despliega la pantalla de Pregunta de Seguridad. 
+:3. El usuario ingresa la respuesta ante la pregunta de seguridad.
+:4. El sistema valida que la respuesta ingresada por el usuario sea igual a la respuesta que ingresó cuando se registró en el sistema y se direcciona al usuario a la ventana de Crear Nueva Contraseña. El Caso de Uso Termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:4.1 La respuesta de seguridad fue incorrecta
+::4.1.1 Mostrar mensaje de ERROR
+::4.1.2 El caso de uso termina
+|-
+|}
+
+{|
+!Caso de Uso 
+|TOT_CU_1_4_4 Crear nueva contraseña
+|-
+!Precondición
+|El usuario haya respondido correctamente la pregunta de seguridad
+|-
+!Condición Final de Éxito
+|El usuario cambió éxitosamente su contraseña.
+|-
+!Condición Final de Fallo
+|El usuario no pudo cambiar su contraseña.
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador 
+|El usuario seleccionó Continuar al momento de responder la pregunta de seguridad y el sistema valido con éxito que la respuesta de seguridad fue correcta. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El usuario seleccionó Continuar al momento de responder la pregunta de seguridad y el sistema valido con éxito que la respuesta de seguridad fue correcta. 
+:2. El sistema despliega la pantalla de Crear nueva Contraseña. 
+:3. El usuario ingresa los datos en campos de nueva contraseña y confirmación de la nueva contraseña.
+:4. El sistema valida que lo ingresado por el usuario en los campos de nueva contraseña y confirmación de la nueva contraseña sean iguales. El Caso de Uso termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:4.1 Los campos de nueva contraseña y confirmación de la nueva contraseña no coinciden
+::4.1.1 Mostrar mensaje de ERROR
+::4.1.2 El caso de uso termina
+|-
+|}
+
+{|
+!Caso de Uso 
+|TOT_CU_1_5_5 Cerrar Sesión 
+|-
+!Precondición
+|El usuario debió haber iniciado la sesión.
+|-
+!Condición Final de Éxito
+|El usuario cerró la sesión éxitosamente. 
+|-
+!Condición Final de Fallo
+|El usuario no pudo cerrar la sesión del sistema.
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador 
+|Seleccionar el botón Cerrar sesión
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El empleado selecciona el botón de cerrar sesión. 
+:2. El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:2.1 El sistema no pudo cerrar la sesión 
+::2.1.1 Mostrar mensaje de fuera de conexión 
+::2.1.2 El caso de uso termina
+|-
+|}
+
+{|
+!Caso de Uso 
+|TOT_CU_1_6_6 Enviar enlace con pregunta de seguridad 
+|-
+!Precondición
+|El usuario haya ingresado la opción de ¿Necesito ayuda?->Olvidó contraseña y haya ingresado el correo con el que se registró correctamente. 
+|-
+!Condición Final de Éxito
+|Correo enviado éxitosamente. 
+|-
+!Condición Final de Fallo
+|Fallo en el envío del correo. Correo no registrado en el sistema. 
+|-
+!Actor Primario
+|Usuario
+|-
+!Disparador 
+|El usuario ingresó el correo con el que se registró en el sistema. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+:1. El usuario ingresa el correo con el que se registró en el sistema.
+:2. El sistema valida el correo ingresado y le muestra un mensaje de correo enviado éxitosamente. El Caso de Uso termina 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:2.1 El correo ingresado no estaba registrado en el sistema.
+::2.1.1 Mostrar mensaje de ERROR. 
+::2.1.2 El caso de uso termina.
+|-
+|}
+
+
+
+
 ==Modulo 2==
 
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
