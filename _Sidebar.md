@@ -13,9 +13,7 @@
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
    + [Asunciones y Dependencias][asunciones]
-
 * [Requerimientos Específicos][requerimientos]
-
    + [MODULO 1][requerimientosmodulo1]
    + [MODULO 2][requerimientosmodulo2]
    + [MODULO 3][requerimientosmodulo3]
@@ -24,7 +22,6 @@
    + [MODULO 6][requerimientosmodulo6]
    + [MODULO 7][requerimientosmodulo7]
    + [MODULO 8][requerimientosmodulo8]
-
 * [Casos de uso][casosuso]
    + [MODULO 1][casosusomodulo1]
    + [MODULO 2][casosusomodulo2]
