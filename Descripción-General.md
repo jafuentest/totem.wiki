@@ -3,17 +3,14 @@
 ###Perspectiva del Producto
 ====
 
-This subsection of the SRS should put the product into perspective with other related products. If the product is independent and totally self-contained, it should be so stated here. If the SRS defines a product that is a component of a larger system, as frequently occurs, then this subsection should relate the requirements of that larger system to functionality of the software and should identify interfaces between that system and the software.
-A block diagram showing the major components of the larger system, interconnections, and external inter- faces can be helpful.
-This subsection should also describe how the software operates inside various constraints. For example, these constraints could include
-a) System interfaces;
-b) User interfaces;
-c) Hardware interfaces;
-d) Software interfaces;
-e) Communications interfaces;
-f) Memory;
-g) Operations;
-h) Site adaptation requirements.
+
+
+
+
+Interfaces de Usuario (formularios diseno bootstrap estandares de diseno que sigue 
+Proyecto self contained
+Diagrama de Arquitectura
+
 ###Funciones del Producto
 ====
 Las funcionalidades del software se listan a continuación: 
@@ -55,3 +52,8 @@ k) Safety and security considerations.
 ===
 
 This subsection of the SRS should list each of the factors that affect the requirements stated in the SRS. These factors are not design constraints on the software but are, rather, any changes to them that can affect the requirements in the SRS. For example, an assumption may be that a specific operating system will be available on the hardware designated for the software product. If, in fact, the operating system is not avail- able, the SRS would then have to change accordingly.
+
+Que tenga un windows con  manejador, iis y esa paja
+Funcionalidades dependen de activado java script
+
+
