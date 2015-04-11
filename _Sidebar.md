@@ -14,6 +14,7 @@
    + [Restricciones][restricciones]
    + [Asunciones y Dependencias][asunciones]
 * [Requerimientos Funcionales][requerimientos]
+   + [Especificación de Estándares][estandar]
    + [MODULO 1][requerimientosmodulo1]
    + [MODULO 2][requerimientosmodulo2]
    + [MODULO 3][requerimientosmodulo3]
@@ -48,7 +49,7 @@
 [alcance]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#alcance
 [personal]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#personal-involucrado 
 [definiciones]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#definiciones-acr%C3%B3nimos-y-abreviaciones
-
+[estandar]: https://github.com/jafuentest/totem/wiki/Requerimientos-Funcionales#especificaci%C3%B3n-de-est%C3%A1ndares
 [resumen]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#resumen
 
 [referencia]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#referencias
