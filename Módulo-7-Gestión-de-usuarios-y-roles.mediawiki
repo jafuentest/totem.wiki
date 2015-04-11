@@ -240,6 +240,78 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 
 {|
 !Caso de Uso
+| TOT_CU_7_1_1_2 Modificación de usuario por administrador
+|-
+!Precondición
+|La cuenta con la cual se ingreso al sistema debe poseer privilegios de administrador.
+|-
+!Condición Final de Éxito
+|Usuario modificado exitosamente en el sistema.
+|-
+!Condición Final de Fallo
+|Modificación de usuario fallida.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción “Modificar usuario”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema despliega una lista con todos los usuarios del sistema
+#El administrado elige un usuario a modificar
+#El sistema despliega un formulario con los siguientes campos: Nombre del usuario, apellido del usuario, correo electrónico, rol dentro de la empresa, cargo dentro de la empresa, pregunta y respuesta de seguridad.
+#El sistema llena los campos del formulario con los datos actuales del usuario.
+#El administrador ingresa la información correspondiente a cada campo desplegado en el formulario.
+#El administrador selecciona “Siguiente”
+#El sistema almacena los cambios en los datos del usuario.
+#El sistema notifica al administrador que el registro a finalizado con éxito.
+#El sistema despliega la ventana de inicio, CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El username que el usuario desea usar ya se encuentra registrado.
+:A1. El sistema notifica al administrador que debe colocar otro username en el formulario.
+:A2. Volver al paso 5.
+
+5-B. El administrador elimina el nombre actual y no ingresa uno nuevo en el formulario.
+:B1. El sistema notificara al administrador que debe colocar obligatoriamente el nombre del usuario.
+:B2. Volver al paso 5.
+
+5-D. El administrador elimina el apellido actual y no ingresa uno nuevo en el formulario.
+:D1. El sistema notificara al administrador que debe colocar obligatoriamente el apellido del usuario.
+:D2. Volver al paso 5.
+
+5-E.  El correo electrónico que el usuario desea usar no cumple con la estructura
+:E1. El sistema notificara al administrador que el correo electrónico es invalido.
+:E2. Volver al paso 5.
+
+5-F. El administrador elimina el correo electronico actual y no ingresa uno nuevo en el formulario.
+:F1. El sistema notificara al administrador que debe colocar obligatoriamente el correo electrónico del usuario.
+:F2. Volver al paso 5.
+
+5-G. El correo electrónico ingresado ya esta en uso por otro usuario
+:G1. El sistema notificara al administrador que debe colocar otro correo electrónico.
+:G2. Volver al paso 5.
+
+5-H. El administrador elimina la pregunta de seguridad actual y no ingresa una nuevo en el formulario.
+:H1. El sistema notificara al administrador que debe colocar obligatoriamente la pregunta de seguridad del usuario.
+:H2. Volver al paso 5.
+
+5-I. El administrador elimina la respuesta de seguridad actual y no ingresa una nuevo en el formulario.
+:I1. El sistema notificara al administrador que debe colocar obligatoriamente la respuesta de seguridad del usuario.
+:I2. Volver al paso 5.
+
+6-A. El administrador decide cancelar registro
+:A1. Fin de CU.
+|-
+|}
+
+{|
+!Caso de Uso
 | TOT_CU_7_1_1_3 Modificación de usuario
 |-
 !Precondición
