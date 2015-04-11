@@ -1,0 +1,54 @@
+
+=Especificación de Estándares=
+This subsection should specify the requirements derived from existing standards or regulations. They may include the following:
+a) Report format;
+b) Data naming;
+c) Accounting procedures;
+d) Audit tracing.
+For example, this could specify the requirement for software to trace processing activity. Such traces are needed for some applications to meet minimum regulatory or financial standards. An audit trace requirement may, for example, state that all changes to a payroll database must be recorded in a trace file with before and after values.
+
+Los id son autogenerados y tienen un formato especifico que no se cual es
+
+
+=Requerimientos Funcionales=
+
+A continuación se describen los requerimientos Funcionales asociados al proyecto Totem, divididos por Módulos de funcionalidades.
+
+==Modulo 1==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+==Modulo 2==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+==Modulo 3==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+==Modulo 4==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+==Modulo 5==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+==Modulo 6==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+==Modulo 7==
+===Gestión de Roles y Usuarios===
+Este módulo se encarga de la gestión de los usuarios y el manejo de los roles del sistema.
+
+==Modulo 8==
+===Ingreso y Recuperación de Clave===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+
+
+=Requerimientos No Funcionales=
+
+A continuación se describen los requerimientos no funcionales asociados al proyecto Totem.
+
+
