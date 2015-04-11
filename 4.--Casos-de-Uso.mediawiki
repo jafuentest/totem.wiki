@@ -1,9 +1,10 @@
+{{toclimit|limit=1}}
 =Casos de uso=
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Totem, divididos por Módulos.
 
 ==Modulo 1==
-
+===Ingreso y Recuperación de Clave===
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
 {|
