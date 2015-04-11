@@ -36,7 +36,17 @@ Versión|Fecha|Descripción|Autor
    + MODULO 6
    + MODULO 7
    + MODULO 8
-*[Diagramas de Caso de Uso][diagramasuso]
+* [Diagramas de Caso de Uso][diagramasuso]
+   + MODULO 1
+   + MODULO 2
+   + MODULO 3
+   + MODULO 4
+   + MODULO 5
+   + MODULO 6
+   + MODULO 7
+   + MODULO 8
+
+
 [home]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n
 [proposito]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n/#pr%C3%B3posito
 [alcance]: https://github.com/jafuentest/totem/wiki/1.--Introducci%C3%B3n#alcance
