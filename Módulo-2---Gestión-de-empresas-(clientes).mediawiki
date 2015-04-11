@@ -88,8 +88,7 @@ Gestión de Empresas Cliente y Contactos de Empresas.
 |-
 !Actor Primario
 |*Usuario.
-*Administrador. 
-*Usuario.
+*Administrador.
 |-
 !Disparador
 |El actor le da clic al botón de agregar Empresa. 
