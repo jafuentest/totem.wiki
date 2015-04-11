@@ -4,7 +4,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 ##Modulo 1
 ###Inicio de Sesion
 
-[ ![Diagrama de Caso de Uso Modulo 6](http://i.imgur.com/YBSZ1wv.jpg =300x) ](http://imgur.com/MKDw91T.jpg) 
+[ ![Diagrama de Caso de Uso Modulo 1](http://i.imgur.com/YBSZ1wv.jpg =300x) ](http://imgur.com/MKDw91T.jpg) 
 
 ##Modulo 2
 ###Inicio de Sesion
