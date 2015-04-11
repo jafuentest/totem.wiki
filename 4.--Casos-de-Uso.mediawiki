@@ -6,30 +6,27 @@ A continuación se describen los casos de uso asociados a los requerimientos fun
 
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
+==Modulo 2==
 
-===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
+==Modulo 3==
 
-===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
+==Modulo 4==
 
-====Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.====
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
+==Modulo 5==
 
-===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
+==Modulo 7==
 
-===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
+==Modulo 8==
 
-===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
+Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
-==Modulo 1==
-
-===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
