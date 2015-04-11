@@ -1,9 +1,11 @@
-Gestión de Empresas Cliente y Contactos de Empresas. 
+=Módulo 2 Gestión de Empresas Cliente y Contactos de Empresas=
 
-Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
+==Gestión de Empresas Cliente y Contactos de Empresas== 
 
-=Módulo 2 Gestión de Empresas Cliente y Contactos de Empresas.=
-===Requerimientos===
+===Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.===
+
+
+=Requerimientos=
 
 {|
 !ID Requerimiento
