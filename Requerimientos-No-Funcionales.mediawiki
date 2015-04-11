@@ -24,11 +24,10 @@ ejecución) de un 95% al usar la aplicación.
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_1
+|TOT_RNF_1_2
 |-
 !Requerimiento No Funcional
 |El tiempo de respuesta a los usuarios será de 1 a 2 segundos.
-Seguridad
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -38,7 +37,7 @@ Seguridad
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_1
+|TOT_RNF_1_3
 |-
 !Requerimiento No Funcional
 |Garantizar la confiabilidad, la seguridad y el desempeño del sistema
@@ -46,7 +45,6 @@ informático a los diferentes usuarios. En este sentido la información
 almacenada o registros realizados podrán ser consultados y actualizados
 permanente y simultáneamente, sin que se afecte el tiempo de respuesta.
 
-Seguridad
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -56,13 +54,12 @@ Seguridad
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_1
+|TOT_RNF_1_4
 |-
 !Requerimiento No Funcional
 | Garantizar la seguridad del sistema con respecto a la información y datos que
 se manejan tales sean documentos, archivos y contraseñas.
 
-Seguridad
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -74,13 +71,12 @@ Seguridad
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_1
+|TOT_RNF_1_5
 |-
 !Requerimiento No Funcional
 | La aplicación web automatizara y dará seguridad con una fiabilidad de un
 98%.
 
-Seguridad
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -91,12 +87,11 @@ Seguridad
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_1
+|TOT_RNF_1_6
 |-
 !Requerimiento No Funcional
 | El sistema debe tener una interfaz de uso intuitiva y sencilla.
 
-Seguridad
 |-
 !Prioridad del Requerimiento
 |Alta
