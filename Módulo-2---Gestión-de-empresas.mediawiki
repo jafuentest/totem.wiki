@@ -74,7 +74,7 @@
 |}
 
 <br>
-===Casos de Uso===
+=Casos de Uso=
 {|
 !Caso de Uso
 |TOT_CU_2_1_1 Agregar Empresa cliente
