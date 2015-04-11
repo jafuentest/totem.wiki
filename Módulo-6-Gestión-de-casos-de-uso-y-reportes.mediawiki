@@ -87,17 +87,6 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |Alta
 |}
 
-{|
-!ID Requerimiento
-|TOT_RNF_6_1
-|-
-!Requerimiento
-|El tiempo de respuesta para consultas debe ser no mayor a 2 segundos.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
 ==Casos de Uso==
 {|
 !Caso de Uso
