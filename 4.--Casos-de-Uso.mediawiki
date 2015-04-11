@@ -1,12 +1,7 @@
-##Casos de Uso
+=Casos de uso=
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Totem, divididos por Módulos.
 
-###Modulo 1
-###Modulo 2
-###Modulo 3
-###Modulo 4
-###Modulo 5
-###Modulo 6
-###Modulo 7
-###Modulo 8
+==Modulo 1==
+
+===Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.===
