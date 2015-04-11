@@ -1,4 +1,4 @@
-{toclimit|limit=1}
+{toclimit|limit=2}
 =Casos de uso=
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Totem, divididos por Módulos.
