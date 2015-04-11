@@ -1,8 +1,6 @@
 __NOTOC__
 
 
-=Requerimientos Funcionales=
-
 A continuación se describen los Requerimientos No Funcionales del Proyecto Totem.
 
 
