@@ -10,7 +10,8 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 ###Inicio de Sesion
 
 ##Modulo 3
-###Inicio de Sesion
+###Gestión de Involucrados.
+[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/cwwce6H.jpg =300x) ](http://i.imgur.com/cwwce6H.jpg)
 
 ##Modulo 4
 ###Gestión de Proyectos
