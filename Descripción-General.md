@@ -22,7 +22,7 @@ Las funcionalidades del software se listan a continuación:
 * Gestionar la creación y estatus de los proyectos
 * Generar el documento ERS de un proyecto específico
 * Generar la factura del proyecto acorde al avance del mismo
-* Gestionar los requerimientos funcionales relacionados a un proyecto
+* Gestionar los requerimientos funcionales y no funcionales relacionados a un proyecto
 * Gestionar los casos de uso con la plantilla definida
 * Gestionar los usuarios que utilizan el sistema 
 * Gestionar las minutas relacionadas a las reuniones y proyectos
