@@ -27,8 +27,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
 ==Modulo 4==
-==Gestión de proyectos==
-===Este módulo se encarga de la gestión de todo lo relacionado con los proyectos===
+===Gestión de proyectos===
+Este módulo se encarga de la gestión de todo lo relacionado con los proyectos
 
 
 =Requerimientos=
