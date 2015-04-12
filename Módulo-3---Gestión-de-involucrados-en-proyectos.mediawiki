@@ -59,6 +59,17 @@ software.
 |Alta
 |}
 
+{|
+!ID Requerimiento
+|TOT_RF_3_6
+|-
+!Requerimiento
+|El sistema deberá mostrar el detalle de cada personal involucrado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 =Casos de Uso=
 {|
 !Caso de Uso
@@ -85,17 +96,15 @@ software.
 #  El actor selecciona la opción de “Agregar Involucrados”.
 #  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
 #  El actor selecciona el tipo de empresa, "Cliente".
-#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
+#  El sistema muestra un listado de cargos: Gerente, Desarrollador, Diseñador, Líder de Proyecto, Arquitecto de solución, Arquitecto de Base de Datos, Documentador.
 #  El actor selecciona el cargo.
 #  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
 #  El actor selecciona el empleado que desea agregar.
-#  El sistema muestra una lista de los empleados agregados.
+#  El sistema muestra una lista de los empleados seleccionados.
 #  El actor presiona el botón “Agregar”
 #  El sistema pregunta si está seguro que desea Agregar al personal.
-#  El actor presiona el botón de “Si”.
-#  El sistema muestra un mensaje “El personal se ha agregado correctamente”. 
-#  El actor presiona el botón “Aceptar”.
-#  El sistema agrega el empleado y se regresa al paso numero 2:El caso de uso termina.
+#  El actor presiona el botón de “Aceptar”. 
+#  El sistema se regresa al paso numero 2:El caso de uso termina.
 
 |-
 !colspan="2"|Extensiones
@@ -105,8 +114,7 @@ software.
 :A1. El sistema regresa a la página principal del actor.El caso de uso termina.
 9-B. El actor no selecciona un empleado y presiona el botón “Agregar” :
 :B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
-:B2. Se regresa al paso número 2.
-11-A El actor presiona el botón “No” :
+11-A El actor presiona el botón “Cancelar” :
 :A1. Se regresa al paso número 2.
 |-
 |}
@@ -136,16 +144,14 @@ software.
 #  El actor selecciona la opción de “Agregar Involucrados”.
 #  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
 #  El actor selecciona el tipo de empresa, "Compañía de software".
-#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
+#  El sistema muestra un listado de cargos: Gerente, Desarrollador, Diseñador, Líder de Proyecto, Arquitecto de solución, Arquitecto de Base de Datos, Documentador.
 #  El actor selecciona el cargo.
 #  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
 #  El actor selecciona el empleado que desea agregar.
 #  El sistema muestra una lista de los empleados agregados.
 #  El actor presiona el botón “Agregar”
 #  El sistema pregunta si está seguro que desea Agregar al personal.
-#  El actor presiona el botón de “Si”.
-#  El sistema muestra un mensaje “El personal se ha agregado correctamente”. 
-#  El actor presiona el botón “Aceptar”.
+#  El actor presiona el botón de “Aceptar”.
 #  El sistema agrega el empleado y se regresa al paso numero 2:El caso de uso termina.
 |-
 !colspan="2"|Extensiones
@@ -178,24 +184,17 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Eliminar Involucrados”.
+|El actor selecciona la opción de “Listar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#  El actor selecciona la opción de “Eliminar Involucrados”.
-#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
-#  El actor selecciona el tipo de empresa, "Cliente".
-#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
-#  El actor selecciona el cargo.
-#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
-#  El actor selecciona el empleado que desea eliminar.
-#  El sistema muestra una lista de los empleados a eliminar.
-#  El actor presiona el botón “Eliminar”
-#  El sistema pregunta si está seguro que desea Eliminar al personal.
-#  El actor presiona el botón de “Si”.
+#  El actor selecciona la opción de “Listar Involucrados”.
+#  El sistema muestra una lista de los empleados involucrados.
+#  El actor presiona el botón rojo “x” en el empleado que desea eliminar.
+#  El sistema pregunta: Seguro que desea eliminar a este involucrado del proyecto.
+#  El actor presiona el botón de “Aceptar”.
 #  El sistema muestra un mensaje “El personal se ha eliminado correctamente”. 
-#  El actor presiona el botón “Aceptar”.
 #  El sistema elimina al personal y se regresa al paso numero 2:El caso de uso termina.
 |-
 !colspan="2"|Extensiones
@@ -203,10 +202,7 @@ software.
 |colspan="2"|
 9-A. El actor presiona el botón “Cancelar” :
 :A1. El sistema regresa a la página principal del actor.El caso de uso termina.
-9-B. El actor no selecciona un empleado y presiona el botón “Eliminar” :
-:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
-:B2. Se regresa al paso número 2.
-11-A El actor presiona el botón “No” :
+11-A El actor presiona el botón “Cancelar” :
 :A1. Se regresa al paso número 2.
 |-
 |}
@@ -228,24 +224,17 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Eliminar Empleado Involucrado”.
+|El actor selecciona la opción de “Listar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#  El actor selecciona la opción de “Eliminar Involucrados”.
-#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
-#  El actor selecciona el tipo de empresa, "Compañía de software".
-#  El sistema muestra un listado de cargos: Líder, Técnico, Desarrollador, Cliente, Programador.
-#  El actor selecciona el cargo.
-#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
-#  El actor selecciona el empleado que desea eliminar.
-#  El sistema muestra una lista de los empleados a eliminar.
-#  El actor presiona el botón “Eliminar”
-#  El sistema pregunta si está seguro que desea Eliminar al personal.
-#  El actor presiona el botón de “Si”.
+#  El actor selecciona la opción de “Listar Involucrados”.
+#  El sistema muestra una lista de los empleados involucrados.
+#  El actor presiona el botón rojo “x” en el empleado que desea eliminar.
+#  El sistema pregunta: Seguro que desea eliminar a este involucrado del proyecto.
+#  El actor presiona el botón de “Aceptar”.
 #  El sistema muestra un mensaje “El personal se ha eliminado correctamente”. 
-#  El actor presiona el botón “Aceptar”.
 #  El sistema elimina al personal y se regresa al paso numero 2:El caso de uso termina.
 |-
 !colspan="2"|Extensiones
@@ -253,10 +242,7 @@ software.
 |colspan="2"|
 9-A. El actor presiona el botón “Cancelar” :
 :A1. El sistema regresa a la página principal del actor.El caso de uso termina.
-9-B. El actor no selecciona un empleado y presiona el botón “Eliminar” :
-:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
-:B2. Se regresa al paso número 2.
-11-A El actor presiona el botón “No” :
+11-A El actor presiona el botón “Cancelar” :
 :A1. Se regresa al paso número 2.
 |-
 |}
@@ -278,12 +264,12 @@ software.
 |Administrador.
 |-
 !Disparador
-|El actor selecciona la opción de “Consultar Involucrados”.
+|El actor selecciona la opción de “Listar Involucrados”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Consultar Involucrados”.
+#El actor selecciona la opción de “Listar Involucrados”.
 #El sistema muestra una lista con todos los empleados involucrados en el proyecto.
 #El administrador o el Usuario presiona el botón de “Aceptar”
 #Se regresa a la página principal del actor: El Caso de Uso termina.
