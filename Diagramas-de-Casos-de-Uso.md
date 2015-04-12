@@ -27,4 +27,5 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/o5lHfgy.png =300x) ](http://i.imgur.com/o5lHfgy.png) 
 
 ##Modulo 8
-###Inicio de Sesion
+###Gestión de Minutas y Reportes
+[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/wf4AEw7.jpg =300x) ](http://i.imgur.com/wf4AEw7.jpg) 
