@@ -618,7 +618,7 @@ Extensiones:
 
 
 ==Modulo 8==
-===Ingreso y Recuperación de Clave===
+===Gestión de Minutas.===
 Este módulo se encarga se encarga de gestionar las minutas, que se levantan en cada una de las reuniones asociadas a un Proyecto.
 
 =Casos de Uso=
