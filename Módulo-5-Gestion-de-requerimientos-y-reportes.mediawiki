@@ -52,7 +52,7 @@
 |TOT_RF_5_5
 |-
 !Requerimiento
-| El sistema deberá permitir buscar requerimientos funcionales y no funcionales, por ID y por descripción, que se encuentran asociados a un proyecto en específico.
+| El sistema deberá permitir la búsqueda de requerimientos funcionales y no funcionales, que se encuentran asociados a un proyecto en específico.
 |-
 !Prioridad del Requerimiento
 |Media.
