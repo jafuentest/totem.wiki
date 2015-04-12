@@ -204,7 +204,7 @@ Administrador
 #El administrador selecciona un proyecto existente en su listado de proyectos
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El administrador selecciona la opción de Modificar.
-#El administrador selecciona el botón de Activar.
+#El administrador selecciona el botón de Activar/Desactivar.
 #El administrador selecciona la opción Modificar.
 #El administrador guarda las modificaciones del proyecto y actualiza la información en la base de datos. El caso de uso termina|-
 !colspan="2"|Extensiones
@@ -244,7 +244,7 @@ Administrador
 #El administrador selecciona un proyecto existente en su listado de proyectos
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado. 
 #El administrador selecciona la opción de Modificar.
-#El administrador selecciona el botón de Desactivar.
+#El administrador selecciona el botón de Activar/Desactivar.
 #El administrador selecciona la opción Modificar.
 #El administrador guarda las modificaciones del proyecto y actualiza la información en la base de datos. El caso de uso termina|-
 |-
