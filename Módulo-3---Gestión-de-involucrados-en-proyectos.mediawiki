@@ -277,3 +277,38 @@ software.
 |colspan="2"|
 |-
 |}
+
+{|
+!Caso de Uso
+|TOT_CU_3_5_6 Consultar detalle del Personal Involucrado del Proyecto.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado [TOT_CU_3_1_1 y TOT_CU_3_3_2].
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del personal involucrado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Listar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Listar Involucrados”.
+#El sistema muestra una lista con todos los empleados involucrados en el proyecto.
+#El actor selecciona el botón gris para ver los detalles del involucrado.
+#El sistema muestra los datos del involucrado.
+#El administrador o el Usuario presiona el botón de “Aceptar”
+#Se regresa a la página principal del actor: El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
