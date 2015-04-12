@@ -83,6 +83,7 @@ software.
 |}
 
 {|
+!ID Requerimiento
 |TOT_RF_3_6
 |-
 !Requerimiento
@@ -91,6 +92,7 @@ software.
 !Prioridad del Requerimiento
 |Alta
 |}
+
 ==Modulo 4==
 ===Gestión de proyectos===
 Este módulo se encarga de la gestión de todo lo relacionado con los proyectos
@@ -417,4 +419,3 @@ El presente módulo se encarga de gestionar las minutas, que se levantan en cada
 =Requerimientos No Funcionales=
 
 A continuación se describen los requerimientos no funcionales asociados al proyecto Totem.
-
