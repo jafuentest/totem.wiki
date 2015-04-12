@@ -97,8 +97,6 @@ software.
 ===Gestión de proyectos===
 Este módulo se encarga de la gestión de todo lo relacionado con los proyectos
 
-
-=Requerimientos=
 {|
 !ID Requerimiento
 |TOT_RF_4_1
