@@ -82,6 +82,7 @@ software.
 |Alta
 |}
 
+{|
 |TOT_RF_3_6
 |-
 !Requerimiento
