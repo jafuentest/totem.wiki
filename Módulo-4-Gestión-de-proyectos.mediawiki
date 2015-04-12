@@ -9,7 +9,7 @@
 |TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario crear proyectos los cules tedran los siguientes datos:
+|El sistema deberá permitir al administrador crear proyectos los cules tedran los siguientes datos:
 codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia></nowiki>'' (El codigo de proyecto podra ser editador por el administrador del proyecto). Nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
 |-
 !Prioridad del Requerimiento
@@ -32,7 +32,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_3
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios modificar la información referente a los proyectos existentes asociados a su cuenta, siempre y cuando tenga los permisos para realizar esta acción.
+|El sistema deberá permitir al administrador modificar el código, nombre, descripción y costo de proyectos existentes.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -43,7 +43,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_4
 |-
 !Requerimiento
-|El sistema permitirá a los usuarios eliminar proyectos existentes siempre y cuando estos estén asociados a su cuenta y el usuario posea los permisos pertinentes para realizar la operación.
+|El sistema permitirá al administrador eliminar proyectos existentes.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -54,7 +54,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_5
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios activar un proyecto, siempre y cuando el usuario posea los permisos pertinentes para realizar la operación
+|El sistema deberá permitir al administrador activar o desactivar un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -65,7 +65,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_6
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios desactivar  un proyecto, siempre y cuando el usuario posea los permisos pertinentes para realizar la operación.
+|El sistema deberá permitir a los usuarios generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -76,17 +76,6 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_7
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_4_8
-|-
-!Requerimiento
 |El sistema deberá permitir al usuario, que posea los permisos necesarios, generar el documento de especificación de requerimientos del software (ERS) del proyecto como producto final entregable, el cual contendrá los requerimientos funcionales y no funcionales, involucrados con sus respectivas responsabilidades y casos de uso asociados a un proyecto.
 |-
 !Prioridad del Requerimiento
@@ -95,7 +84,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 
 {|
 !ID Requerimiento
-|TOT_RF_4_9
+|TOT_RF_4_8
 |-
 !Requerimiento
 |El sistema deberá mostrar una lista con los requerimientos funcionales y no funcionales, los casos de uso asociados a ese proyecto y las personas involucradas a ese proyecto.
@@ -215,7 +204,7 @@ Administrador
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-5-A El administrador guarda los cambios del proyecto con un campo vacio
+5-A El administrador guarda los cambios del proyecto con un campo vacío
 :A1 Se despliega un mensaje de error.
 :A2 Vuelve al paso 2. El caso de uso termina
 
@@ -306,7 +295,7 @@ Administrador
 
 {|
 !Caso de Uso
-|TOT_CU_4_6_6 Desactivar Proyecto
+|TOT_CU_4_5_6 Desactivar Proyecto
 |-
 !Precondición
 |*El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
