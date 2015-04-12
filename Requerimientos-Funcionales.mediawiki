@@ -193,8 +193,8 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 |}
 
 ==Modulo 8==
-===Ingreso y Recuperación de Clave===
-Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+===Gestión de Minutas y reportes===
+Este módulo se encargará de la Gestión de las minutas de los proyectos y el reporte de las mismas.
 
 
 =Requerimientos No Funcionales=
