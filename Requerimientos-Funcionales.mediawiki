@@ -24,7 +24,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 
 ==Modulo 3==
 ===Ingreso y Recuperación de Clave===
-Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañía del software
+    Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañía del software.
 
 {|
 !ID Requerimiento
