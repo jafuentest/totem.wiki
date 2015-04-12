@@ -158,7 +158,9 @@ código del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyec
 |TOT_RF_4_6
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
+|
+CORREGIR (Especificar lo del porcentaje de requerimientos realizados)
+El sistema deberá permitir al administrador generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, el cual  empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
 |-
 !Prioridad del Requerimiento
 |Alta
