@@ -240,10 +240,8 @@ software.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-9-A. El actor presiona el botón “Cancelar” :
+5-A. El actor presiona el botón “Cancelar” :
 :A1. El sistema regresa a la página principal del actor.El caso de uso termina.
-11-A El actor presiona el botón “Cancelar” :
-:A1. Se regresa al paso número 2.
 |-
 |}
 
