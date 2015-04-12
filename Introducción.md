@@ -64,6 +64,8 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 
 **Requerimiento no Funcional:** Describen aspectos del sistema que son visibles por el usuario que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales incluyen restricciones como el tiempo de respuesta (desempeño), la precisión, recursos consumidos, seguridad, etc.
 
+**BD (Base de Datos):** Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
+
 
 ###Referencias
 ===
