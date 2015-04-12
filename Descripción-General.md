@@ -7,7 +7,7 @@
 
 
 
-Interfaces de Usuario (formularios diseno bootstrap estandares de diseno que sigue 
+Interfaces de Usuario (formularios diseño bootstrap estandares de diseno que sigue 
 Proyecto self contained
 Diagrama de Arquitectura
 
