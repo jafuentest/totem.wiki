@@ -194,7 +194,67 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 
 ==Modulo 8==
 ===Gestión de Minutas y reportes===
-Este módulo se encargará de la Gestión de las minutas de los proyectos y el reporte de las mismas.
+El presente módulo se encarga de gestionar las minutas, que se levantan en cada una de las reuniones asociadas a un Proyecto.
+
+=Requerimientos=
+{|
+!ID Requerimiento
+|TOT_RF_8_1
+|-
+!Requerimiento
+|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la siguiente información: Proyecto al cual está asociada la minuta, Fecha, hora, motivo de la reunión, participantes (asistentes, ausentes, correo y compañía), puntos tratados, desarrollo de puntos tratados, observaciones, acuerdos y compromisos, responsables de los acuerdos y compromisos más fecha de dicho compromiso.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_2
+|-
+!Requerimiento
+|El sistema deberá permitir editar minutas (todos los campos) de proyectos que se encuentren activos.
+
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_3
+|-
+!Requerimiento
+|El sistema tendrá la opción de consultar todas las minutas, además de poder filtar por fecha, proyecto y tema.
+
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_4
+|-
+!Requerimiento
+|El sistema deberá mostrar en detalle (Todos los campos pertenecientes a la minuta) la minuta una vez creada o modificada.
+
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_8_5
+|-
+!Requerimiento
+|El sistema deberá tener la opción de imprimir la minuta en un documento PDF.
+
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
 
 
 =Requerimientos No Funcionales=
