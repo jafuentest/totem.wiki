@@ -102,8 +102,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los proyectos
 |TOT_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador crear proyectos los cules tedran los siguientes datos:
-codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia></nowiki>'' (El codigo de proyecto podra ser editador por el administrador del proyecto). Nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
+|El sistema deberá permitir al administrador crear proyectos los cuales tedran los siguientes datos:
+código del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia></nowiki>'' (El código de proyecto podrá ser editado por el administrador del proyecto). Nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -125,7 +125,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_3
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador modificar el código, nombre, descripción y costo de proyectos existentes.
+|El sistema deberá permitir al administrador modificar los datos del proyecto los cuales son el código, nombre, descripción y costo de proyectos existentes.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -158,7 +158,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_6
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
+|El sistema deberá permitir al administrador generar una factura asociada a un proyecto existente, reflejando información como costo total del proyecto o costo con respecto al % realizado del proyecto, empresa cliente, empresa desarrolladora y % del proyecto realizado al tiempo de generación de la factura.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -169,7 +169,7 @@ codigo del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyect
 |TOT_RF_4_7
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario, que posea los permisos necesarios, generar el documento de especificación de requerimientos del software (ERS) del proyecto como producto final entregable, el cual contendrá los requerimientos funcionales y no funcionales, involucrados con sus respectivas responsabilidades y casos de uso asociados a un proyecto.
+|El sistema deberá permitir al usuario generar el documento de especificación de requerimientos del software (ERS) del proyecto como producto final entregable, el cual contendrá los requerimientos funcionales y no funcionales, involucrados con sus respectivas responsabilidades y casos de uso asociados a un proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
