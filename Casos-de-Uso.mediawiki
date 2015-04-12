@@ -618,7 +618,7 @@ Extensiones:
 
 
 ==Modulo 8==
-===Gestión de Minutas.===
+===Gestión de Minutas y reportes.===
 Este módulo se encarga se encarga de gestionar las minutas, que se levantan en cada una de las reuniones asociadas a un Proyecto.
 
 =Casos de Uso=
