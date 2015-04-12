@@ -24,8 +24,72 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 
 ==Modulo 3==
 ===Ingreso y Recuperación de Clave===
-Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañía del software
 
+{|
+!ID Requerimiento
+|TOT_RF_3_1
+|-
+!Requerimiento
+|El sistema deberá asignar al  proyecto él o los empleados involucrados del cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_2
+|-
+!Requerimiento
+|El sistema podrá eliminar del  proyecto él o los empleados involucrados del cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_3
+|-
+!Requerimiento
+|El sistema deberá asignar al proyecto el personal involucrado de la compañía de 
+software.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_4
+|-
+!Requerimiento
+|El sistema deberá eliminar del proyecto el personal involucrado de la compañía de software.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_3_5
+|-
+!Requerimiento
+|El sistema deberá mostrar una lista con el nombre, apellido,cargo y empresa de cada uno de los involucrados en el proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+|TOT_RF_3_6
+|-
+!Requerimiento
+|El sistema deberá mostrar el detalle de cada personal involucrado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
 ==Modulo 4==
 ===Gestión de proyectos===
 Este módulo se encarga de la gestión de todo lo relacionado con los proyectos
