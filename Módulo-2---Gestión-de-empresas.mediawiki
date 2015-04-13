@@ -89,7 +89,7 @@
 |El sistema no ha podido registrar la empresa.
 |-
 !Actor Primario
-|*Usuario.
+|
 *Administrador.
 |-
 !Disparador
@@ -130,7 +130,7 @@
 |El sistema no ha podido modificar los datos de la empresa cliente.
 |-
 !Actor Primario
-|*Usuario.
+|
 *Administrador.
 |-
 !Disparador
@@ -212,7 +212,7 @@
 |El sistema no ha podido registrar el contacto de la empresa.
 |-
 !Actor Primario
-|*Usuario.
+|
 *Administrador.
 |-
 !Disparador
@@ -252,7 +252,7 @@
 |El sistema no ha podido modificar los datos del contacto empresa cliente.
 |-
 !Actor Primario
-|*Usuario.
+|
 *Administrador.
 |-
 !Disparador
