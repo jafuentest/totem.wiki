@@ -19,8 +19,132 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
 ==Modulo 2==
-===Ingreso y Recuperación de Clave===
-Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+===Gestión de Empresas===
+Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
+
+{|
+!ID Requerimiento
+|TOT_RF_2_1
+|-
+!Requerimiento
+|El sistema deberá agregar Empresas cliente. Los datos a manejar son:
+* RIF.
+* Razón Social.
+* País.
+* Estado.
+* Dirección.
+* Código Postal.
+* Teléfono.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_2
+|-
+!Requerimiento
+|El sistema deberá modificar datos de Empresas cliente
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_3
+|-
+!Requerimiento
+| El sistema deberá permitir la consulta de Empresas cliente activas e inactivas
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_4
+|-
+!Requerimiento
+| El sistema deberá registrar Contactos asociados a Empresas Cliente.
+Los datos de los contactos de empresas a resgistrar son los siguientes:
+* Nombre.
+* Apellido.
+* C.I.
+* Cargo Empresarial.
+* Correo Electrónico.
+* Teléfono.
+
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_5
+|-
+!Requerimiento
+|El sistema deberá modificar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_2_6
+|-
+!Requerimiento
+|El sistema deberá consultar Contactos asociados a Empresas Cliente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+<br>
+=Casos de Uso=
+{|
+!Caso de Uso
+|TOT_CU_2_1_1 Agregar Empresa cliente
+|-
+!Precondición
+|Haber accedido al sistema. 
+|-
+!Condición Final de Éxito
+|La empresa ha sido agregada exitosamente.
+|-
+!Condición Final de Fallo
+|El sistema no ha podido registrar la empresa.
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador
+|El actor le da clic al botón de agregar Empresa. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona en el menú, agregar un empresa.
+# El sistema muestra el formulario de agregar una empresa.
+# El actor llena los datos del formulario, luego le da clic al botón agregar empresa. 
+# El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
+# El actor termina, y abandona el sistema.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
+:4.2. El actor corrige errores y reenvía el formulario.
+:5.1  El actor puede seguir navegando en el sistema.
+
+|-
+|}
 
 ==Modulo 3==
 ===Ingreso y Recuperación de Clave===
