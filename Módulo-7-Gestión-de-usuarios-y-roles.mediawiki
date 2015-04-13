@@ -364,18 +364,17 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-Extensiones:
 2-A. La clave que el usuario introdujo no concuerda con la clave asociada a su cuenta.
 :A1. El sistema notifica al usuario o administrador que debe la clave correctamente.
 :A2. Volver al paso 2.
 
 2-B. La clave que el administrador ha ingresado no cumple con los requisitos
-:A1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
-:A2. Volver al paso 2.
+:B1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
+:B2. Volver al paso 2.
 
 2-C. Los campos de clave y confirmación no concuerdan
-:B1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
-:B2. Volver al paso 5.
+:C1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
+:C2. Volver al paso 2.
 
 3-A. El usuario decide cancelar registro
 :A1. Fin de CU.
