@@ -209,15 +209,15 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 #El sistema despliega un formulario con los siguientes campos: Nombre del usuario, clave del usuario, confirmación de clave, apellido del usuario, correo electrónico, rol dentro de la empresa, cargo dentro de la empresa, pregunta y respuesta de seguridad.
 #El sistema llena los campos del formulario con los datos actuales del usuario.
 #El administrador ingresa la información correspondiente a cada campo desplegado en el formulario.
-#El administrador selecciona “Siguiente”
+#El administrador selecciona “Editar”
 #El sistema almacena los cambios en los datos del usuario.
 #El sistema notifica al administrador que el registro a finalizado con éxito.
-#El sistema despliega la ventana de inicio, CU termina.
+#El sistema despliega la ventana de listado de usuario, CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-5-A. El username que el usuario desea usar ya se encuentra registrado.
+5-A. El administrador ingresa un username que ya se encuentra en uso por otro usuario
 :A1. El sistema notifica al administrador que debe colocar otro username en el formulario.
 :A2. Volver al paso 5.
 
@@ -229,7 +229,7 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 :D1. El sistema notificara al administrador que debe colocar obligatoriamente el apellido del usuario.
 :D2. Volver al paso 5.
 
-5-E.  El correo electrónico que el usuario desea usar no cumple con la estructura
+5-E.  El correo electrónico que el administrador ingreso no cumple con la estructura
 :E1. El sistema notificara al administrador que el correo electrónico es invalido.
 :E2. Volver al paso 5.
 
@@ -344,14 +344,14 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 |Administrador o usuario.
 |-
 !Disparador
-|El usuario o administrador selecciona la opción “Modificar clave”
+|El usuario o administrador selecciona la opción “Cambiar contraseña”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El sistema despliega un formulario con los siguientes campos: clave actual, clave nueva y confirmación de clave.
+#El sistema despliega un modal con un formulario con los siguientes campos: clave actual, clave nueva y confirmación de clave.
 #El usuario o administrador ingresa su clave actual, nueva clave y la confirmación de la misma.
-#El usuario o administrador selecciona “Siguiente”.
+#El usuario o administrador selecciona “Confirmar”.
 #El sistema actualiza los datos del usuario.
 #El sistema notifica al usuario que el cambio de la clave a finalizado con éxito.
 #El sistema despliega la ventana de inicio, CU termina.
@@ -359,19 +359,19 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. La clave que el usuario introdujo no concuerda con la clave asociada a su cuenta.
+2-A. La clave que el usuario o administrador introdujo no concuerda con la clave asociada a su cuenta.
 :A1. El sistema notifica al usuario o administrador que debe la clave correctamente.
 :A2. Volver al paso 2.
 
-2-B. La clave que el administrador ha ingresado no cumple con los requisitos
-:B1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
+2-B. La clave que el usuario o administrador ha ingresado no cumple con los requisitos
+:B1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
 :B2. Volver al paso 2.
 
 2-C. Los campos de clave y confirmación no concuerdan
-:C1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
+:C1. El sistema notificara al usuario o administrador que la clave y su confirmación no concuerdan.
 :C2. Volver al paso 2.
 
-3-A. El usuario decide cancelar registro
+3-A. El usuario o administrador decide cancelar registro
 :A1. Fin de CU.
 |-
 |}
