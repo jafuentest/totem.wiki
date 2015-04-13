@@ -354,10 +354,8 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El sistema despliega un formulario para el ingreso de la clave actual del usuario.
-#El usuario o administrador ingresa su clave actual.
-#El sistema despliega un formulario con los siguientes campos: clave y confirmación de clave.
-#El usuario o administrador ingresa su nueva clave y la confirmación de la misma.
+#El sistema despliega un formulario con los siguientes campos: clave actual, clave nueva y confirmación de clave.
+#El usuario o administrador ingresa su clave actual, nueva clave y la confirmación de la misma.
 #El usuario o administrador selecciona “Siguiente”.
 #El sistema actualiza los datos del usuario.
 #El sistema notifica al usuario que el cambio de la clave a finalizado con éxito.
@@ -371,15 +369,15 @@ Extensiones:
 :A1. El sistema notifica al usuario o administrador que debe la clave correctamente.
 :A2. Volver al paso 2.
 
-4-A. La clave que el administrador ha ingresado no cumple con los requisitos
+2-B. La clave que el administrador ha ingresado no cumple con los requisitos
 :A1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
-:A2. Volver al paso 4.
+:A2. Volver al paso 2.
 
-4-B. Los campos de clave y confirmación no concuerdan
+2-C. Los campos de clave y confirmación no concuerdan
 :B1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
-:B2. Volver al paso 4.
+:B2. Volver al paso 5.
 
-5-A. El usuario decide cancelar registro
+3-A. El usuario decide cancelar registro
 :A1. Fin de CU.
 |-
 |}
