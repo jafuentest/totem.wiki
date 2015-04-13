@@ -14,12 +14,12 @@
 !Requerimiento
 |El sistema deberá agregar Empresas cliente. Los datos a manejar son:
 * RIF.
-* Razon Social.
-* Pais.
+* Razón Social.
+* País.
 * Estado.
-* Direccion.
-* Codigo Postal.
-* Telefono.
+* Dirección.
+* Código Postal.
+* Teléfono.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -58,8 +58,8 @@ Los datos de los contactos de empresas a resgistrar son los siguientes:
 * Apellido.
 * C.I.
 * Cargo Empresarial.
-* Correo Electronico.
-* Telefono.
+* Correo Electrónico.
+* Teléfono.
 
 |-
 !Prioridad del Requerimiento
