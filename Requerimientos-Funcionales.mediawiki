@@ -18,6 +18,36 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 ===Ingreso y Recuperación de Clave===
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
+
+Requerimientos No Funcionales:
+
+
+
+
+{|
+!ID Requerimiento
+|TOT_RNF_1_2
+|-
+!Requerimiento No Funcional
+|El sistema garantiza el manejo de la concurrencia, ofreciendo confiabilidad, seguridad y desempeño del sistema TI a los diferentes usuarios.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RNF_1_5
+|-
+!Requerimiento No Funcional
+| El sistema brindará una interfaz intuitiva con un diseño amigable.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
 ==Modulo 2==
 ===Gestión de Empresas===
 Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
