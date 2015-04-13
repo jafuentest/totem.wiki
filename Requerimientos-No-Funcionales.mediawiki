@@ -7,19 +7,6 @@ __NOTOC__
 A continuación se describen los Requerimientos No Funcionales del Proyecto Totem.
 
 
-{|
-!ID Requerimiento
-|TOT_RNF_1_1
-|-
-!Requerimiento No Funcional
-|La aplicación garantizara que los usuarios tendrán una eficiencia (rapidez,
-ejecución) de un 95% al usar la aplicación.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-
 
 
 
@@ -32,27 +19,11 @@ ejecución) de un 95% al usar la aplicación.
 informático a los diferentes usuarios. En este sentido la información
 almacenada o registros realizados podrán ser consultados y actualizados
 permanente y simultáneamente, sin que se afecte el tiempo de respuesta.
-
+DECIR QUE ES CONCURRENCIA
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
-
-
-
-{|
-!ID Requerimiento
-|TOT_RNF_1_3
-|-
-!Requerimiento No Funcional
-| Garantizar la seguridad del sistema con respecto a la información y datos que
-se manejan tales sean documentos, archivos y contraseñas.
-
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
 
 
 
@@ -62,8 +33,7 @@ se manejan tales sean documentos, archivos y contraseñas.
 |TOT_RNF_1_4
 |-
 !Requerimiento No Funcional
-| La aplicación web automatizara y dará seguridad con una fiabilidad de un
-98%.
+| La aplicación web automatizara y dará seguridad con una fiabilidad alta.
 
 |-
 !Prioridad del Requerimiento
@@ -79,7 +49,7 @@ se manejan tales sean documentos, archivos y contraseñas.
 |-
 !Requerimiento No Funcional
 | El sistema debe tener una interfaz de uso intuitiva y sencilla.
-
+AGREGAR ESTANDARES DE DISENO AMIGABLE
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -91,22 +61,12 @@ se manejan tales sean documentos, archivos y contraseñas.
 |TOT_RNF_6_1
 |-
 !Requerimiento
-|El tiempo de respuesta para consultas debe ser no mayor a 2 segundos.
+|El tiempo de respuesta para consultas en la base de datos debe ser no mayor a 2 segundos.
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
 
-{|
-!ID Requerimiento
-|TOT_RNF_7_1
-|-
-!Requerimiento No Funcional
-|El sistema deberá permitir el registro de nuevos usuarios, almacenando la siguiente información por usuario : username, clave, nombre y apellido del usuario, cargo del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
 
 {|
 !ID Requerimiento
@@ -118,3 +78,30 @@ se manejan tales sean documentos, archivos y contraseñas.
 !Prioridad del Requerimiento
 |Alta
 |}
+
+{|
+!ID Requerimiento
+|TOT_RNF_7_3
+|-
+!Requerimiento No Funcional
+|El sistema deberá presentar mensajes de error que permitan al usuario identificar el error ocurrido y mensajes de éxito que permitan identificar que la operación se hizo correctamente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RNF_7_4
+|-
+!Requerimiento No Funcional
+|SQL Injection
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+
+
