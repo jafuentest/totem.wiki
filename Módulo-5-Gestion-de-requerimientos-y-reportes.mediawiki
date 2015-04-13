@@ -197,7 +197,9 @@
 #El presiona el botón de modificar en el requerimiento que desea.
 #El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
 #El actor modifica los datos del requerimiento.
-#El sistema valida que el formulario no se envíe con algún campo vacío, modifica el requerimiento en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El sistema valida que todos los campos estén llenos y habilita el botón "Modificar".
+#El actor presiona el botón "Modificar".
+#El sistema modifica el requerimiento en BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -210,6 +212,8 @@
 6-A. El formulario se envía con algún campo vacío
 :A1. El sistema muestra mensaje de error.
 :A2. Vuelve al paso 6. El CU termina.
+7-A. El actor ha presionado el botón de "Cancelar".
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |-
 |}
 <br>
@@ -253,7 +257,8 @@
 3-A. El proyecto se encuentra inactivo.
 :A1. El sistema muestra un mensaje de error. El CU Termina.
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-4-A. El actor selecciona la opción "Cancelar". Vuelve al paso 2. El CU Termina.
+4-A. El actor selecciona la opción "Cancelar"
+:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 |-
 |}
 <br>
