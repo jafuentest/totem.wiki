@@ -45,7 +45,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_RF_1_3
 |-
 !Requerimiento
-| El sistema deberá enviarle un correo con un enlace a una página que le permita al usuario la recuperación o ingreso de una nueva contraseña.
+| El sistema deberá enviarle al usuario que quiera recuperar su clave, un correo con un enlace a una página que lo redireccione a responder correctamente la pregunta de seguridad con la que se registró al sistema. 
 |-
 !Prioridad del Requerimiento
 |Alta
