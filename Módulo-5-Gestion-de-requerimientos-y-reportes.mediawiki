@@ -323,9 +323,11 @@
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos Funcionales”.
+#El actor selecciona la opción “Reportes”.
 #El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por ID y selecciona el botón de generar documento.
+#El actor ordena la lista de requerimientos por ID y selecciona el tipo de requerimiento a filtrar ("Requerimientos Funcionales").
+#El sistema despliega la lista de requerimientos filtrada.
+#El actor presiona el botón de imprimir.
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -364,9 +366,11 @@
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos Funcionales”.
+#El actor selecciona la opción “Reportes”.
 #El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por prioridad y selecciona el botón de generar documento.
+#El actor ordena la lista de requerimientos por prioridad y selecciona el tipo de requerimiento a filtrar ("Requerimientos Funcionales").
+#El sistema despliega la lista de requerimientos filtrada.
+#El actor presiona el botón de imprimir.
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -405,9 +409,11 @@
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos No Funcionales”.
+#El actor selecciona la opción “Reportes”.
 #El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por ID y selecciona el botón de generar documento.
+#El actor ordena la lista de requerimientos por ID y selecciona el tipo de requerimiento a filtrar ("Requerimientos No Funcionales").
+#El sistema despliega la lista de requerimientos filtrada.
+#El actor presiona el botón de imprimir.
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -446,9 +452,11 @@
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes de Requerimientos No Funcionales”.
+#El actor selecciona la opción “Reportes”.
 #El sistema genera la lista de los requerimientos.
-#El actor ordena la lista de los proyectos por prioridad y selecciona el botón de generar documento.
+#El actor ordena la lista de requerimientos por prioridad y selecciona el tipo de requerimiento a filtrar ("Requerimientos No Funcionales").
+#El sistema despliega la lista de requerimientos filtrada.
+#El actor presiona el botón de imprimir.
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
