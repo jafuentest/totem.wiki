@@ -12,7 +12,14 @@
 |TOT_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá agregar Empresas cliente.
+|El sistema deberá agregar Empresas cliente. Los datos a manejar son:
+* RIF.
+* Razon Social.
+* Pais.
+* Estado.
+* Direccion.
+* Codigo Postal.
+* Telefono.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -46,6 +53,14 @@
 |-
 !Requerimiento
 | El sistema deberá registrar Contactos asociados a Empresas Cliente.
+Los datos de los contactos de empresas a resgistrar son los siguientes:
+* Nombre.
+* Apellido.
+* C.I.
+* Cargo Empresarial.
+* Correo Electronico.
+* Telefono.
+
 |-
 !Prioridad del Requerimiento
 |Alta.
