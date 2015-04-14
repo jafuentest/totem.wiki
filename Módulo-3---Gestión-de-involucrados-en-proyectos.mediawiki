@@ -340,7 +340,7 @@ software.
 
 {|
 !Caso de Uso
-|TOT_CU_3_5_6 Consultar detalle del Personal del Cliente Involucrado en el Proyecto.
+|TOT_CU_3_5_7 Consultar detalle del Personal del Cliente Involucrado en el Proyecto.
 |-
 !Precondición
 |Se debe haber agregado al personal involucrado.
