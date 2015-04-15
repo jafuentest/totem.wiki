@@ -398,7 +398,6 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 ===Gestión de Roles y Usuarios===
 Este módulo se encarga de la gestión de los usuarios y el manejo de los roles del sistema.
 
-
 {|
 !ID Requerimiento
 |TOT_RF_7_1
@@ -462,87 +461,27 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 |El sistema deberá validar que cada correo electrónico este asociado únicamente a una cuenta en particular
 |-
 !Prioridad del Requerimiento
-|Media
-|}
-
-REVISAR ACA
-{|
-!ID Requerimiento
-|TOT_RF_7_7
-|-
-!Requerimiento
-|El sistema deberá tener únicamente dos roles Usuario y Administrador.
-|-
-!Prioridad del Requerimiento
 |Alta
 |}
-REVISAR ACA TAMBIEN
+
 {|
 !ID Requerimiento
 |TOT_RF_7_8
 |-
 !Requerimiento
-|El sistema deberá permitir a los usuarios con el rol de usuario editar y manejar minutas, casos de uso y manejar requerimientos.
+|El sistema deberá contar con los siguientes cargos dentro de la empresa:  
+Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base de datos y documentador 
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
-REVISAR ACA TAMBIEN
+
 {|
 !ID Requerimiento
 |TOT_RF_7_9
 |-
 !Requerimiento
-|El sistema deberá permitir a las cuentas con rol de usuario consultar todos los demás módulos pero no editarlos.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-REVISAR ACA TAMBIEN
-{|
-!ID Requerimiento
-|TOT_RF_7_10
-|-
-!Requerimiento
-|El sistema deberá permitir a las cuentas con rol de usuario imprimir cualquier reporte pero restringirá dicha acción sobre las facturas.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-REVISAR ACA TAMBIEN
-{|
-!ID Requerimiento
-|TOT_RF_7_11
-|-
-!Requerimiento
-|El sistema deberá permitir a las cuentas con el rol de administrador editar y manejar minutas ,requerimientos, clientes, proyectos,usuarios e involucrados.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_7_12
-|-
-!Requerimiento
-|El sistema deberá validar que las claves de los usuarios cumplan los siguientes requisitos:  
-*La clave debe ser alfanumérica
-*Debe contener al menos 6 caracteres
-*No puede contener mas de 12 caracteres 
-*Debe contener al menos una letra en mayúscula 
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TOT_RF_7_13
-|-
-!Requerimiento
-|El sistema deberá permitir únicamente los siguientes cargos dentro de la empresa:  
-Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base de datos y documentador 
+|El sistema deberá permitir el ingreso de nuevos cargos dentro de la empresa 
 |-
 !Prioridad del Requerimiento
 |Alta
