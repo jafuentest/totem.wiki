@@ -73,7 +73,7 @@ software.
 =Casos de Uso=
 {|
 !Caso de Uso
-|TOT_CU_3_1_1 Agregar personal involucrado de la empresa cliente.
+|TOT_CU_3_1_1 Asignar el personal involucrado de la empresa cliente.
 |-
 !Precondición
 |Se debe haber creado el cliente y el proyecto.
@@ -131,7 +131,7 @@ software.
 
 {|
 !Caso de Uso
-|TOT_CU_3_3_2 Agregar personal involucrado de la compañía de software.
+|TOT_CU_3_3_2 Asignar el personal involucrado de la compañía de software.
 |-
 !Precondición
 |Se debe haber creado el usuario y el proyecto.
