@@ -387,7 +387,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_RF_6_7
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o administrador consultar los casos de uso ordenados por prioridad.
+|El sistema deberá permitir al usuario o administrador Listar los actores del proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
