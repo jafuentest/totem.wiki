@@ -1,6 +1,6 @@
 =Módulo 2=
 
-==Gestión de Empresas y CLiente== 
+==Gestión de Empresas y Clientes== 
 
 ===Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.===
 
