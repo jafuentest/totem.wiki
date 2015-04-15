@@ -1419,22 +1419,26 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |-
 |colspan="2"|
 #El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Agregar actor" del menú.
-#El sistema despliega la pantalla de obtener los datos del caso de uso.
+#El sistema despliega la pantalla de obtener los datos del actor.
 #El usuario o admin introduce los datos del actor.
 #El sistema registra el actor. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A. El actor ya existe.
+4-A. El actor ya existe.
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
+
+4-B. El actor no tiene datos suficientes.
+:B1. Desplegar mensaje de error.
+:B2. Volver al paso 2.
 |-
 |}
 
 {|
 !Caso de Uso
-|TOT_CU_6_9_8 Modificar actor
+|TOT_CU_6_9_8 Actualizar datos del actor
 |-
 !Precondición
 |*Usuario registrado
@@ -1442,34 +1446,36 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 *Proyecto creado 
 |-
 !Condición Final de Éxito
-|Caso de uso creado
+|Datos del actor modificados
 |-
 !Condición Final de Fallo
-|El caso de uso no pudo ser creado
+|Los datos del actor no pudieron ser modificados
 |-
 !Actor Primario
 |*Usuario
 *Administrador
 |-
 !Disparador
-|Seleccionar opción "Gestión de Casos de uso" → "Agregar caso de uso" del menú
+|Seleccionar opción "Gestión de Casos de uso" → "Listar actores" → Boton "Modificar actor" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Agregar caso de uso" del menú.
-#El sistema despliega la pantalla de obtener los datos del caso de uso.
-#El usuario o admin ingresa los números de los requerimientos asociados.
-#El sistema verifica la existencia de esos requerimientos.
-#El usuario o admin introduce los datos del caso de uso.
-#El sistema registra el caso de uso. Volver paso 2. El CU termina.
+#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Boton "Modificar actor" del menú.
+#El sistema despliega la pantalla de obtener los datos del actor.
+#El usuario o admin introduce los datos del actor.
+#El sistema registra los datos modificados. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4-A. El o los requerimientos no existen.
+4-A. El actor ya existe.
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
+
+4-B. El actor no tiene datos suficientes.
+:B1. Desplegar mensaje de error.
+:B2. Volver al paso 2.
 |-
 |}
 
