@@ -1395,7 +1395,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 
 {|
 !Caso de Uso
-|TOT_CU_6_MODIFICAR_7 Crear actor
+|TOT_CU_6_8_7 Crear actor
 |-
 !Precondición
 |*Usuario registrado
@@ -1436,7 +1436,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 
 {|
 !Caso de Uso
-|TOT_CU_6_MODIFICAR_8 Modificar actor
+|TOT_CU_6_9_8 Modificar actor
 |-
 !Precondición
 |*Usuario registrado
