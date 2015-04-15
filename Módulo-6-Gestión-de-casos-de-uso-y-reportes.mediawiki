@@ -255,7 +255,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |*Usuario registrado
 *Usuario logeado
 *Proyecto creado
-*Caso de uso creado 
+*Actor creado 
 |-
 !Condición Final de Éxito
 |Información consultada y mostrada del caso de uso
