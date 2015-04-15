@@ -1353,7 +1353,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 *administrador
 |-
 !Disparador
-|Seleccionar opción "Gestión de Casos de uso" → "Modificar caso de uso" del menú
+|Seleccionar opción "Gestión de Casos de uso" → Boton "Modificar caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
