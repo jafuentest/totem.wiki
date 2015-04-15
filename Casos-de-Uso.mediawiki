@@ -920,20 +920,20 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
-#Paso 2 El sistema despliega la pantalla de listar casos de uso.
-#Paso 3 El usuario o admin selecciona la opción "Listar por actor" del menú.
-#Paso 4 El sistema despliega la pantalla lista de casos de uso.
-#Paso 5 El usuario o admin selecciona el caso de uso que desea.
-#Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
+#El sistema despliega la pantalla de listar casos de uso.
+#El usuario o admin selecciona la opción "Listar por actor" del menú.
+#El sistema despliega la pantalla lista de casos de uso.
+#El usuario o admin selecciona el caso de uso que desea.
+#El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 3-A. El usuario selecciona la opción "Listar por ID".
-:A.1 Caso de uso TOT_CU_6_6_3.
-:A.2 El caso de uso termina.
-3-B El usuario selecciona la opción "Listar por prioridad".
+:A.1. Caso de uso TOT_CU_6_6_3.
+:A.2. El caso de uso termina.
+3-B. El usuario selecciona la opción "Listar por prioridad".
 :B.1 Caso de uso TOT_CU_6_7_4.
 :B.2 El caso de uso termina.
 |-
@@ -966,22 +966,22 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
-#Paso 2 El sistema despliega la pantalla de listar casos de uso.
-#Paso 3 El usuario o admin selecciona la opción "Listar por ID" del menú.
-#Paso 4 El sistema despliega la pantalla lista de casos de uso.
-#Paso 5 El usuario o admin selecciona el caso de uso que desea.
-#Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
+#El sistema despliega la pantalla de listar casos de uso.
+#El usuario o admin selecciona la opción "Listar por ID" del menú.
+#El sistema despliega la pantalla lista de casos de uso.
+#El usuario o admin selecciona el caso de uso que desea.
+#El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A El usuario selecciona la opción "Listar por actor".
-:A.1 Caso de uso TOT_CU_6_5_2.
-:A.2 El caso de uso termina.
-3-B El usuario selecciona la opción "Listar por prioridad".
-:B.1 Caso de uso TOT_CU_6_7_4.
-:B.2 El caso de uso termina.
+3-A. El usuario selecciona la opción "Listar por actor".
+:A.1. Caso de uso TOT_CU_6_5_2.
+:A.2. El caso de uso termina.
+3-B. El usuario selecciona la opción "Listar por prioridad".
+:B.1. Caso de uso TOT_CU_6_7_4.
+:B.2. El caso de uso termina.
 |-
 |}
 
@@ -1011,22 +1011,22 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
-#Paso 2 El sistema despliega la pantalla de listar casos de uso.
-#Paso 3 El usuario o admin selecciona la opción "Listar por prioridad" del menú.
-#Paso 4 El sistema despliega la pantalla lista de casos de uso.
-#Paso 5 El usuario o admin selecciona el caso de uso que desea.
-#Paso 6 El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
+#El sistema despliega la pantalla de listar casos de uso.
+#El usuario o admin selecciona la opción "Listar por prioridad" del menú.
+#El sistema despliega la pantalla lista de casos de uso.
+#El usuario o admin selecciona el caso de uso que desea.
+#El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A El usuario selecciona la opción "Listar por actor".
-:A.1 Caso de uso TOT_CU_6_5_2.
-:A.2 El caso de uso termina.
-3-B El usuario selecciona la opción "Listar por ID".
-:B.1 Caso de uso TOT_CU_6_6_3.
-:B.2 El caso de uso termina.
+3-A. El usuario selecciona la opción "Listar por actor".
+:A.1. Caso de uso TOT_CU_6_5_2.
+:A.2. El caso de uso termina.
+3-B. El usuario selecciona la opción "Listar por ID".
+:B.1. Caso de uso TOT_CU_6_6_3.
+:B.2. El caso de uso termina.
 |-
 |}
 
@@ -1057,24 +1057,24 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Modificar caso de uso" del menú.
-#Paso 2 El sistema despliega una pantalla lista de casos de uso del proyecto.
-#Paso 3 El usuario o admin selecciona de la lista el caso de uso que desea modificar.
-#Paso 4 El sistema despliega la pantalla con los datos del caso de uso.
-#Paso 5 El usuario o admin modifica los datos del caso de uso.
-#Paso 6 El sistema guarda los cambios realizados. Vuelve al paso 2. El CU termina.
+#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Modificar caso de uso" del menú.
+#El sistema despliega una pantalla lista de casos de uso del proyecto.
+#El usuario o admin selecciona de la lista el caso de uso que desea modificar.
+#El sistema despliega la pantalla con los datos del caso de uso.
+#El usuario o admin modifica los datos del caso de uso.
+#El sistema guarda los cambios realizados. Vuelve al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-6-A El usuario introduce un requerimiento que no existe.
-:A.1 Se despliega mensaje de error.
-:A.2 Vuelve al paso 2.
-:A.3 El CU termina.
-6-B El usuario deja al caso de uso sin requerimientos asociados
-:B.1 Se despliega mensaje de error.
-:B.2 Vuelve al paso 2.
-:B.3 El caso de uso termina.
+6-A. El usuario introduce un requerimiento que no existe.
+:A.1. Se despliega mensaje de error.
+:A.2. Vuelve al paso 2.
+:A.3. El CU termina.
+6-B. El usuario deja al caso de uso sin requerimientos asociados
+:B.1. Se despliega mensaje de error.
+:B.2. Vuelve al paso 2.
+:B.3. El caso de uso termina.
 |-
 |}
 
@@ -1105,10 +1105,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#Paso 1 El usuario selecciona la opción "Gestión de Casos de uso" → "Eliminar caso de uso" del menú.
-#Paso 2 El sistema despliega la pantalla de lista casos de uso del proyecto.
-#Paso 3 El usuario selecciona el caso de uso a eliminar.
-#Paso 4 El sistema elimina el caso de uso. Volver al paso 2. El CU termina.
+#El usuario selecciona la opción "Gestión de Casos de uso" → "Eliminar caso de uso" del menú.
+#El sistema despliega la pantalla de lista casos de uso del proyecto.
+#El usuario selecciona el caso de uso a eliminar.
+#El sistema elimina el caso de uso. Volver al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
