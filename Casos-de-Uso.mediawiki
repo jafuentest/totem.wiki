@@ -470,6 +470,307 @@ Este módulo se encarga de gestionar los requerimientos funcionales y no funcion
 ===Ingreso y Recuperación de Clave===
 Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
 
+{|
+!Caso de Uso
+|TOT_CU_3_1_1 Asignar el personal involucrado de la empresa cliente.
+|-
+!Precondición
+|Se debe haber creado el cliente y el proyecto.
+|-
+!Condición Final de Éxito
+|El personal involucrado se ha agregado correctamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar al personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Agregar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#  El actor selecciona la opción de “Agregar Involucrados”.
+#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
+#  El actor selecciona el tipo de empresa, "Cliente".
+#  El sistema muestra un listado de cargos: Director General, Director Ejecutivo, Gerente Departamental.
+#  El actor selecciona el cargo.
+#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
+#  El actor selecciona el empleado que desea agregar.
+#  El sistema muestra una lista de los empleados seleccionados.
+#  El actor presiona el botón “Agregar”
+#  El sistema pregunta: Seguro que deseas agregar al personal seleccionado al proyecto?.
+#  El actor presiona el botón de “Aceptar”. 
+#  El sistema se redirecciona a la Listar Involucrados
+#  El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+8-A. El actor presiona el botón rojo "x" de eliminar.
+:A1. El sistema muestra muestra la opción: Seguro que deseas quitar a esta persona de la selección?
+:A2. El actor presiona el botón "Eliminar".
+:A3. Se quita el personal de la lista de involucrados.
+9-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a Listar Involucrados.
+:A2. El caso de uso termina.
+9-B. El actor no selecciona una empresa y presiona el botón “Agregar” :
+:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
+9-C. El actor selecciona cargo sin haber seleccionado la empresa y presiona el botón “Agregar” :
+:C1. Se muestra mensaje de error,"No has seleccionado ninguna empresa". 
+9-D. El actor selecciona un personal sin haber seleccionado un cargo y presiona el botón “Agregar” :
+:D1. Se muestra mensaje de error,"No has seleccionado ningún cargo". 
+11-A El actor presiona el botón “Cancelar” :
+:A1. Se regresa al paso número 2.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_3_2 Asignar el personal involucrado de la compañía de software.
+|-
+!Precondición
+|Se debe haber creado el usuario y el proyecto.
+|-
+!Condición Final de Éxito
+|El personal involucrado se ha agregado correctamente.
+|-
+!Condición Final de Fallo
+|No se pudo agregar al personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Agregar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#  El actor selecciona la opción de “Agregar Involucrados”.
+#  El sistema muestra las opciones con el tipo de empresa: Cliente o Compañía de software.
+#  El actor selecciona el tipo de empresa, "Compañía de software.".
+#  El sistema muestra un listado de cargos: Gerente, Desarrollador, Diseñador, Líder de Proyecto, Arquitecto de solución, Arquitecto de Base de Datos, Documentador.
+#  El actor selecciona el cargo.
+#  El sistema muestra un listado de empleados pertenecientes al cargo seleccionado.
+#  El actor selecciona el empleado que desea agregar.
+#  El sistema muestra una lista de los empleados seleccionados.
+#  El actor presiona el botón “Agregar”
+#  El sistema pregunta: Seguro que deseas agregar al personal seleccionado al proyecto?.
+#  El actor presiona el botón de “Aceptar”. 
+#  El sistema se re-direcciona a la Listar Involucrados
+#  El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+8-A. El actor presiona el botón rojo "x" de eliminar.
+:A1. El sistema muestra muestra la opción: Seguro que deseas quitar a esta persona de la selección?
+:A2. El actor presiona el botón "Eliminar".
+:A3. Se quita el personal de la lista de involucrados.
+9-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a Listar Involucrados.
+:A2. El caso de uso termina.
+9-B. El actor no selecciona una empresa y presiona el botón “Agregar” :
+:B1. Se muestra mensaje de error,"No has seleccionado ningún personal". 
+9-C. El actor selecciona cargo sin haber seleccionado la empresa y presiona el botón “Agregar” :
+:C1. Se muestra mensaje de error,"No has seleccionado ninguna empresa". 
+9-D. El actor selecciona un personal sin haber seleccionado un cargo y presiona el botón “Agregar” :
+:D1. Se muestra mensaje de error,"No has seleccionado ningún cargo". 
+11-A El actor presiona el botón “Cancelar” :
+:A1. Se regresa al paso número 2.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_2_3 Eliminar personal involucrado de la empresa cliente.
+|-
+!Precondición
+|Se debe haber agregado al cliente involucrado.
+|-
+!Condición Final de Éxito
+|El empleado involucrado se ha elimina correctamente.
+|-
+!Condición Final de Fallo
+|No se pudo eliminar el empleado involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Listar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#  El actor selecciona la opción de “Listar Involucrados”.
+#  El sistema muestra una lista de los empleados involucrados.
+#  El actor presiona el botón rojo “x” en el empleado que desea eliminar.
+#  El sistema pregunta: "Seguro que desea eliminar a este involucrado del proyecto".
+#  El actor presiona el botón de “Eliminar”.
+#  El sistema muestra un mensaje “El personal se ha eliminado exitosamente”. 
+#  El sistema elimina al persona de la lista de involucrados.
+#  El actor presiona el botón "Aceptar".
+#  El sistema re-direcciona a Gestión de Proyectos.
+#  El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a Listar Involucrados.
+:A2. El caso de uso termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_4_4 Eliminar personal involucrado de la compañía de software.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado de la compañía del software.
+|-
+!Condición Final de Éxito
+|El empleado involucrado se elimina correctamente.
+|-
+!Condición Final de Fallo
+|No se pudo eliminar el empleado involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Listar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#  El actor selecciona la opción de “Listar Involucrados”.
+#  El sistema muestra una lista de los empleados involucrados.
+#  El actor presiona el botón rojo “x” en el empleado que desea eliminar.
+#  El sistema pregunta: "Seguro que desea eliminar a este involucrado del proyecto".
+#  El actor presiona el botón de “Eliminar”.
+#  El sistema muestra un mensaje “El personal se ha eliminado exitosamente”. 
+#  El sistema elimina al persona de la lista de involucrados.
+#  El actor presiona el botón "Aceptar".
+#  El sistema re-direcciona a Gestión de Proyectos.
+#  El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El actor presiona el botón “Cancelar” :
+:A1. El sistema regresa a Listar Involucrados.
+:A2. El caso de uso termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_5_5 Consultar el Personal Involucrado del Proyecto.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del personal involucrado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del personal involucrado.
+|-
+!Actor Primario
+|Administrador o Usuario.
+|-
+!Disparador
+|El actor selecciona la opción de “Listar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Listar Involucrados”.
+#El sistema muestra una lista con todos los empleados involucrados en el proyecto.
+#El administrador o el Usuario presiona el botón de “Aceptar”
+#Se re-direcciona a Gestión de Proyectos.
+#El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+{|
+!Caso de Uso 
+|TOT_CU_3_5_6 Consultar detalle del Personal Involucrado de la Compañia del Software en el Proyecto.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del personal involucrado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Listar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Listar Involucrados”.
+#El sistema muestra una lista con todos los empleados involucrados en el proyecto.
+#El actor selecciona el botón gris para ver los detalles del involucrado en donde el cargo dice "Compañia de Software".
+#El sistema re-direcciona a Detalle Usuario.
+#El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_3_5_7 Consultar detalle del Personal del Cliente Involucrado en el Proyecto.
+|-
+!Precondición
+|Se debe haber agregado al personal involucrado.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta del personal involucrado exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta del personal involucrado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El actor selecciona la opción de “Listar Involucrados”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Listar Involucrados”.
+#El sistema muestra una lista con todos los empleados involucrados en el proyecto.
+#El actor selecciona el botón gris para ver los detalles del involucrado en donde el cargo dice "Cliente".
+#El sistema re-direcciona a Detalle del CLiente.
+#El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
 ==Modulo 4==
 ===Gestión de proyectos===
 Este módulo se encarga de la gestión de todo lo relacionado con los proyectos.
