@@ -19,9 +19,9 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 |Álvaro Garrido | Inicio de Sesión y Recuperación de Clave |  1| 
 |Minerva Verdugo| Inicio de Sesión y Recuperación de Clave    |    1| 
 | Sandra Villamizar| Inicio de Sesión y Recuperación de Clave     |     1|
-| Wolfgang Dielingen  | Gestión de Empresas |  2|
-|  Boris Treccani  |  Gestión de Empresas |    2|
-| Eduardo Pacheco|   Gestión de Empresas   |     2|
+| Wolfgang Dielingen  | Gestión de Empresas y Clientes |  2|
+|  Boris Treccani  |  Gestión de Empresas y Clientes |    2|
+| Eduardo Pacheco|   Gestión de Empresas y Clientes  |     2|
 |Alberto Da Silva  |  Gestión de Involucrados en Proyectos|  3|
 |Argenis Rodríguez  |   Gestión de Involucrados en Proyectos |    3|
 |Scheryl Palencia|     Gestión de Involucrados en Proyectos  |     3|
