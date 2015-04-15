@@ -33,7 +33,7 @@ DECIR QUE ES CONCURRENCIA
 |TOT_RNF_1_4
 |-
 !Requerimiento No Funcional
-| La aplicación web automatizara y dará seguridad con una fiabilidad alta.
+| La aplicación web automatizará y dará seguridad con una fiabilidad alta.
 
 |-
 !Prioridad del Requerimiento
