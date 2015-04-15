@@ -348,20 +348,25 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 *administrador
 |-
 !Disparador
-|Seleccionar opción de "Gestión de Casos de uso" → "Eliminar caso de uso" del menú
+|Seleccionar opción de "Gestión de Casos de uso" → "Listar Casos de Uso" → Botón "Eliminar caso de uso" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción "Gestión de Casos de uso" → "Eliminar caso de uso" del menú.
-#El sistema despliega la pantalla de lista casos de uso del proyecto.
-#El usuario selecciona el caso de uso a eliminar.
+#El usuario selecciona la opción "Gestión de Casos de uso" → "Listar Casos de Uso" del menú.
+#El sistema despliega la pantalla listar.
+#El usuario selecciona el botón "Eliminar caso de uso" del caso de uso que desee eliminar.
+#El sistema despliega una alerta para asegurar la eliminación del caso de uso.
+#El usuario selecciona la opción eliminar.
 #El sistema elimina el caso de uso. Volver al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 |-
+5-A. El usuario selecciona cancelar.
+:A1. Volver al paso 2.
+
 |}
 
 {|
@@ -414,7 +419,8 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !Precondición
 |*Usuario registrado
 *Usuario logeado
-*Proyecto creado 
+*Proyecto creado
+*Actor creado 
 |-
 !Condición Final de Éxito
 |Datos del actor modificados
@@ -448,4 +454,45 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 :B1. Desplegar mensaje de error.
 :B2. Volver al paso 2.
 |-
+|}
+
+{|
+!Caso de Uso
+|TOT_CU_6_10_9 Eliminar Actor
+|-
+!Precondición
+|*Usuario registrado
+*Usuario logeado
+*Proyecto creado
+*Actor creado
+|-
+!Condición Final de Éxito
+|Actor eliminado.
+|-
+!Condición Final de Fallo
+|El actor no se logra eliminar.
+|-
+!Actor Primario
+|*Usuario
+*administrador
+|-
+!Disparador
+|Seleccionar opción de "Gestión de Casos de uso" → "Listar actores" → Boton "Eliminar actor" del menú
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Botón "Eliminar actor" del menú.
+#El sistema despliega la pantalla con la lista de los actores.
+#El usuario selecciona el botón "Eliminar actor" del menú del menú.
+#El sistema despliega una alerta para asegurar la eliminación del actor.
+#El usuario selecciona eliminar.
+#El sistema elimina el actor. Volver al paso 1. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+5-A. El usuario selecciona cancelar.
+:A1. Volver al paso 2.
 |}
