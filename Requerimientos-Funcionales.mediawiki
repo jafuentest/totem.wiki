@@ -137,7 +137,7 @@ Los datos de los contactos de empresas a resgistrar son los siguientes:
 |}
 
 ==Modulo 3==
-===Ingreso y Recuperación de Clave===
+===Gestión de Involucrados===
 Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañía del software.
 
 {|
@@ -145,7 +145,7 @@ Este módulo se encarga de la gestión de los involucrados en los proyectos, tan
 |TOT_RF_3_1
 |-
 !Requerimiento
-|El sistema deberá asignar al  proyecto él o los empleados involucrados del cliente.
+|El sistema deberá permitir la asignación al  proyecto él o los empleados involucrados del cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -156,7 +156,7 @@ Este módulo se encarga de la gestión de los involucrados en los proyectos, tan
 |TOT_RF_3_2
 |-
 !Requerimiento
-|El sistema podrá eliminar del  proyecto él o los empleados involucrados del cliente.
+|El sistema deberá permitir la eliminación de él o los empleados involucrados del cliente en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -167,8 +167,7 @@ Este módulo se encarga de la gestión de los involucrados en los proyectos, tan
 |TOT_RF_3_3
 |-
 !Requerimiento
-|El sistema deberá asignar al proyecto el personal involucrado de la compañía de 
-software.
+|El sistema permitirá la asignación del personal involucrado de la compañía de software al proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -179,7 +178,7 @@ software.
 |TOT_RF_3_4
 |-
 !Requerimiento
-|El sistema deberá eliminar del proyecto el personal involucrado de la compañía de software.
+|El sistema deberá permitir la eliminación de él o los empleados involucrados de la compañía del software en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -190,7 +189,7 @@ software.
 |TOT_RF_3_5
 |-
 !Requerimiento
-|El sistema deberá mostrar una lista con el nombre, apellido,cargo y empresa de cada uno de los involucrados en el proyecto.
+|El sistema permitirá la consulta de los siguientes datos del involucrado: nombre, apellido,cargo y empresa de cada uno de los involucrados en el proyecto.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -201,7 +200,7 @@ software.
 |TOT_RF_3_6
 |-
 !Requerimiento
-|El sistema deberá mostrar el detalle de cada personal involucrado.
+|El sistema permitirá consultar el detalle de cada personal involucrado.
 |-
 !Prioridad del Requerimiento
 |Alta
