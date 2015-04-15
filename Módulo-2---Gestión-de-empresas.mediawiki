@@ -12,7 +12,7 @@
 |TOT_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador agregar. Los datos a manejar son:
+|El sistema deberá permitir al administrador agregar, los datos a manejar son:
 * RIF.
 * Razón Social.
 * País.
