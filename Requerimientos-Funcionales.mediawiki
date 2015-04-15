@@ -23,7 +23,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_RF_1_1
 |-
 !Requerimiento
-|El sistema deberá tomar como datos para el ingreso al sistema: el nombre del usuario y la contraseña.
+|El sistema deberá permitir el inicio de sesión, pidiendo a los usuarios el Username y la contraseña.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -45,7 +45,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_RF_1_3
 |-
 !Requerimiento
-| El sistema deberá enviarle al usuario que quiera recuperar su clave, un correo con un enlace a una página que lo redireccione a responder correctamente la pregunta de seguridad con la que se registró al sistema. 
+| El sistema deberá permitir la recuperación de la clave a través de un mensaje enviado a la cuenta del correo electrónico del usuario, donde se le proporcionara un Link que lo redireccionará a la pregunta de seguridad permitiendo así el cambio de clave. 
 |-
 !Prioridad del Requerimiento
 |Alta
