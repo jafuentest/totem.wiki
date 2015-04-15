@@ -467,8 +467,8 @@ Este módulo se encarga de gestionar los requerimientos funcionales y no funcion
 |}
 
 ==Modulo 3==
-===Ingreso y Recuperación de Clave===
-Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+===Gestión de Involucrados===
+Este módulo se encarga de la gestión de los involucrados en los proyectos, tanto el personal de los clientes como de la compañía del software.
 
 {|
 !Caso de Uso
