@@ -363,10 +363,10 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-|-
+
 5-A. El usuario selecciona cancelar.
 :A1. Volver al paso 2.
-
+|-
 |}
 
 {|
@@ -484,7 +484,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |colspan="2"|
 #El usuario selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Botón "Eliminar actor" del menú.
 #El sistema despliega la pantalla con la lista de los actores.
-#El usuario selecciona el botón "Eliminar actor" del menú del menú.
+#El usuario selecciona el botón "Eliminar actor" del actor que desee eliminar.
 #El sistema despliega una alerta para asegurar la eliminación del actor.
 #El usuario selecciona eliminar.
 #El sistema elimina el actor. Volver al paso 1. El CU termina.
@@ -492,7 +492,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-|-
 5-A. El usuario selecciona cancelar.
 :A1. Volver al paso 2.
+|-
 |}
