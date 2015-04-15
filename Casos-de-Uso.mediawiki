@@ -1238,7 +1238,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 
 {|
 !Caso de Uso
-|TOT_CU_6_6_3 Consultar caso de uso listado por ID
+|TOT_CU_6_6_3 Consultar caso de uso Clasificado por ID
 |-
 !Precondición
 |*Usuario registrado
@@ -1278,7 +1278,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 
 {|
 !Caso de Uso
-|TOT_CU_6_7_4 Consultar caso de uso listado por prioridad
+|TOT_CU_6_7_4 Consultar Listado de actores
 |-
 !Precondición
 |*Usuario registrado
@@ -1297,27 +1297,17 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 *administrador
 |-
 !Disparador
-|Seleccionar opción "Gestión de Casos de uso" → "Consultar caso de uso" del menú
+|Seleccionar opción "Gestión de Casos de uso" → "Listar Actores" del menú
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Consultar caso de uso" del menú.
-#El sistema despliega la pantalla de listar casos de uso.
-#El usuario o admin selecciona la opción "Listar por prioridad" del menú.
-#El sistema despliega la pantalla lista de casos de uso.
-#El usuario o admin selecciona el caso de uso que desea.
-#El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
+#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Listar Actores" del menú.
+#El sistema despliega la pantalla de listar actores con sus datos. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A. El usuario selecciona la opción "Listar por actor".
-:A.1. Caso de uso TOT_CU_6_5_2.
-:A.2. El caso de uso termina.
-3-B. El usuario selecciona la opción "Listar por ID".
-:B.1. Caso de uso TOT_CU_6_6_3.
-:B.2. El caso de uso termina.
 |-
 |}
 
