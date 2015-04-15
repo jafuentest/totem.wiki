@@ -135,33 +135,28 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → "Agregar Requerimiento".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos, en caso de que aplique.
-#El actor presiona el botón “Agregar Requerimiento” de la barra lateral de opciones.
-#El sistema muestra el formulario agregar requerimiento.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → "Agregar Requerimiento".
+#El sistema muestra el formulario de agregar requerimiento.
 #El actor introduce los datos del requerimiento.
 #El sistema valida que todos los campos estén llenos y habilita el botón "Agregar".
 #El actor presiona el botón "Agregar".
-#El sistema genera el ID del requerimiento y lo agrega en BD con status “No Finalizado”. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El sistema genera el ID del requerimiento y lo agrega en BD con status “No Finalizado”. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 1-A. El actor no ha seleccionado un proyecto anteriormente.
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-6-A. El formulario se envía con algún campo vacío
-:A1. El sistema muestra mensaje de error.
-:A2. Vuelve al paso 6. El CU termina.
-7-A. El actor ha presionado el botón de "Cancelar".
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+1-B. El proyecto se encuentra inactivo.
+:B1. El sistema muestra un mensaje de error. El CU Termina.
+:B2. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+4-A. El actor ha presionado el botón de "Cancelar".
+:A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 |}
 <br>
@@ -187,33 +182,28 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → Botón de Modificar en la lista de requerimientos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El presiona el botón de modificar en el requerimiento que desea.
-#El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → Botón de Modificar en la lista de requerimientos.
+#El sistema muestra el formulario de modificar requerimiento (los campos no modificables estarán deshabilitados para el actor) con los datos cargados del requerimiento a editar.
 #El actor modifica los datos del requerimiento.
 #El sistema valida que todos los campos estén llenos y habilita el botón "Modificar".
 #El actor presiona el botón "Modificar".
-#El sistema modifica el requerimiento en BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El sistema modifica el requerimiento en BD. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 1-A. El actor no ha seleccionado un proyecto anteriormente.
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-6-A. El formulario se envía con algún campo vacío
-:A1. El sistema muestra mensaje de error.
-:A2. Vuelve al paso 6. El CU termina.
-7-A. El actor ha presionado el botón de "Cancelar".
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+1-B. El proyecto se encuentra inactivo.
+:B1. El sistema muestra un mensaje de error. El CU Termina.
+:B2. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+5-A. El actor ha presionado el botón de "Cancelar".
+:A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 |}
 <br>
@@ -239,26 +229,26 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → Botón de Eliminar en la lista de requerimientos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona el requerimiento de la lista que desea eliminar y presiona el botón “Eliminar Requerimiento”. Se muestra un mensaje de confirmación de eliminación
-#El actor selecciona la opción "Eliminar". Vuelve al paso 2. El CU termina.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → Botón de Eliminar en la lista de requerimientos.
+#El sistema muestra un mensaje de confirmación de la eliminación.
+#El actor selecciona la opción "Eliminar".
+#El sistema elimina el requerimiento en BD. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 1-A. El actor no ha seleccionado un proyecto anteriormente.
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-3-A. El proyecto se encuentra inactivo.
-:A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
-4-A. El actor selecciona la opción "Cancelar"
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+1-B. El proyecto se encuentra inactivo.
+:B1. El sistema muestra un mensaje de error. El CU Termina.
+:B2. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+3-A. El actor ha presionado el botón de "Cancelar".
+:A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 |}
 <br>
@@ -283,14 +273,14 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 #El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
 #El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor escribe en la barra de búsqueda la información que desea buscar de los requerimientos y presiona el botón de búsqueda.
+#El actor escribe en la barra de búsqueda la información que desea buscar de los requerimientos.
 #El sistema filtra la lista de requerimientos según la búsqueda y muestra los resultados. El CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -299,8 +289,7 @@
 1-A. El actor no ha seleccionado un proyecto anteriormente.
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 4-A. No se encontró ningún requerimiento que se asocie a la búsqueda realizada.
-:A1. Volver al paso 4.
-:A2. Mostrar mensaje de error. El CU termina.
+:A1. Muestra la tabla vacía. El CU termina.
 |-
 |}
 <br>
@@ -325,18 +314,16 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes”.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”.
 #El sistema genera la lista de los requerimientos.
 #El actor ordena la lista de requerimientos por ID y selecciona el tipo de requerimiento a filtrar ("Requerimientos Funcionales").
 #El sistema despliega la lista de requerimientos filtrada.
-#El actor presiona el botón de imprimir.
+#El actor presiona el botón "Generar Documento".
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -368,18 +355,16 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes”.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”.
 #El sistema genera la lista de los requerimientos.
 #El actor ordena la lista de requerimientos por prioridad y selecciona el tipo de requerimiento a filtrar ("Requerimientos Funcionales").
 #El sistema despliega la lista de requerimientos filtrada.
-#El actor presiona el botón de imprimir.
+#El actor presiona el botón "Generar Documento".
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -411,18 +396,16 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes”.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”.
 #El sistema genera la lista de los requerimientos.
 #El actor ordena la lista de requerimientos por ID y selecciona el tipo de requerimiento a filtrar ("Requerimientos No Funcionales").
 #El sistema despliega la lista de requerimientos filtrada.
-#El actor presiona el botón de imprimir.
+#El actor presiona el botón "Generar Documento".
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -454,18 +437,16 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor selecciona la opción “Reportes”.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → “Reportes”.
 #El sistema genera la lista de los requerimientos.
 #El actor ordena la lista de requerimientos por prioridad y selecciona el tipo de requerimiento a filtrar ("Requerimientos No Funcionales").
 #El sistema despliega la lista de requerimientos filtrada.
-#El actor presiona el botón de imprimir.
+#El actor presiona el botón "Generar Documento".
 #El sistema genera el documento. EL CU Termina.
 |-
 !colspan="2"|Extensiones
@@ -497,17 +478,17 @@
 *Administrador.
 |-
 !Disparador
-|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requisitos”
+|Seleccionar la opción “Gestión de Documentos” → “Gestión de Requerimientos” → Botón de Modificar en la lista de requerimientos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos”.
-#El sistema despliega una pantalla con información general del proyecto y su lista de requerimientos.
-#El actor presiona el botón de modificar en el requerimiento al que desea actualizar su status.
+#El Administrador o el Usuario selecciona la opción “Gestión de Documentos” → “Gestión de Requerimientos” → Botón de Modificar en la lista de requerimientos.
 #El sistema muestra el formulario de modificar requerimiento con los datos cargados del requerimiento a editar.
 #El actor modifica el status del requerimiento.
-#El sistema actualiza el status en la BD. Se muestra un mensaje de operación exitosa. Vuelve al paso 4. El CU termina.
+#El sistema valida que todos los campos estén llenos y habilita el botón "Modificar".
+#El actor presiona el botón "Modificar".
+#El sistema modifica el requerimiento en BD. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 
 |-
 !colspan="2"|Extensiones
@@ -517,6 +498,6 @@
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 3-A. El proyecto se encuentra inactivo.
 :A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+:A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina
 |-
 |}
