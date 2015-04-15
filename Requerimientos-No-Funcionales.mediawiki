@@ -49,7 +49,7 @@ DECIR QUE ES CONCURRENCIA
 |-
 !Requerimiento No Funcional
 | El sistema debe tener una interfaz de uso intuitiva y sencilla.
-AGREGAR ESTANDARES DE DISENO AMIGABLE
+Para la cual se usaran estándares de diseño siguiendo la norma ISO 14915 garantizando congruencia temática, carga de información manipulable, consistencia y refuerzos de mensajes. Con un diseño en Bootstrap que causa una compatibilidad con el entendimiento del usuario.
 |-
 !Prioridad del Requerimiento
 |Alta
