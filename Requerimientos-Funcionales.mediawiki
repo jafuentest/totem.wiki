@@ -398,7 +398,9 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |TOT_RF_6_8
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario o administrador Crear los actores del proyecto.
+|El sistema deberá permitir al usuario o administrador Crear los actores del proyecto. Los datos a manejar serán:
+* Nombre.
+* Descripción.
 |-
 !Prioridad del Requerimiento
 |Alta
