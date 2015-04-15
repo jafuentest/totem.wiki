@@ -111,3 +111,14 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !Prioridad del Requerimiento
 |Alta
 |}
+
+{|
+!ID Requerimiento
+|TOT_RF_6_10
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de los actores de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
