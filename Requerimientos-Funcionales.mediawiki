@@ -418,7 +418,16 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 |Alta
 |}
 
-
+{|
+!ID Requerimiento
+|TOT_RF_6_10
+|-
+!Requerimiento
+|El sistema deberá permitir la eliminación de los actores de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
 ==Modulo 7==
 ===Gestión de Roles y Usuarios===
 Este módulo se encarga de la gestión de los usuarios y el manejo de los roles del sistema.
