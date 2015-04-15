@@ -71,14 +71,11 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_7_7
+|TOT_RF_7_8
 |-
 !Requerimiento
-|El sistema deberá validar que las claves de los usuarios cumplan los siguientes requisitos:  
-*La clave debe ser alfanumérica
-*Debe contener al menos 6 caracteres
-*No puede contener mas de 12 caracteres 
-*Debe contener al menos una letra en mayúscula 
+|El sistema deberá contar con los siguientes cargos dentro de la empresa:  
+Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base de datos y documentador 
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -86,11 +83,10 @@
 
 {|
 !ID Requerimiento
-|TOT_RF_7_8
+|TOT_RF_7_9
 |-
 !Requerimiento
-|El sistema deberá permitir únicamente los siguientes cargos dentro de la empresa:  
-Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base de datos y documentador 
+|El sistema deberá permitir el ingreso de nuevos cargos dentro de la empresa 
 |-
 !Prioridad del Requerimiento
 |Alta
