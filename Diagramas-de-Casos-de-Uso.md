@@ -27,7 +27,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 
 ##Modulo 7
 ###Gestión de Usuarios y Roles
-[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/o5lHfgy.png =300x) ](http://i.imgur.com/o5lHfgy.png) 
+[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/As0PqLT.png?1 =300x) ](http://i.imgur.com/As0PqLT.png?1) 
 
 ##Modulo 8
 ###Gestión de Minutas y Reportes
