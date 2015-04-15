@@ -498,6 +498,6 @@
 :A1. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 3-A. El proyecto se encuentra inactivo.
 :A1. El sistema muestra un mensaje de error. El CU Termina.
-:A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina
+:A2. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina
 |-
 |}
