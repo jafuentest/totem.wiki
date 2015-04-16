@@ -31,7 +31,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |colspan="2"|
 # El empleado introduce los datos de Usuario y contraseña.
 # El Usuario presiona el botón de "Iniciar Sesión".
-# El sistema verifica la existencia del usuario en Base de Datos y permite el ingreso del usuario al sistema
+# El sistema verifica la existencia del usuario en Base de Datos y permite el ingreso del usuario al sistema.
 # El sistema despliega la pantalla principal del sistema TOTEM. El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
