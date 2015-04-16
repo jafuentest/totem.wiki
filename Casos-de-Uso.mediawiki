@@ -107,9 +107,9 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:4.1 La respuesta de seguridad fue incorrecta
-::4.1.1 Mostrar mensaje de ERROR
-::4.1.2 El caso de uso termina
+:4-A La respuesta de seguridad fue incorrecta
+::A-1 Mostrar mensaje de ERROR
+::A-2 El caso de uso termina
 |-
 |}
 
