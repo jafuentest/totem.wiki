@@ -35,8 +35,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :2-A El usuario no está registrado.
-:2.A-1 Caso de uso Registrar Usuario. 
-:2.A-2 El caso de Uso Termina. 
+:A1 Caso de uso Registrar Usuario. 
+:A2 El caso de Uso Termina. 
 |-
 |}
 {|
