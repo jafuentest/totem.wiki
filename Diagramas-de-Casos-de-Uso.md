@@ -8,7 +8,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 
 ##Modulo 2
 ###Gestión de Empresas y Clientes.
-[ ![Diagrama de Caso de Uso Modulo 2](http://i.imgur.com/ul4RSkj.jpg =300x) ](http://i.imgur.com/ul4RSkj.jpg)
+[ ![Diagrama de Caso de Uso Modulo 2](http://i.imgur.com/lm4IayD.jpg =300x) ](http://i.imgur.com/lm4IayD.jpg)
 
 ##Modulo 3
 ###Gestión de Involucrados.
