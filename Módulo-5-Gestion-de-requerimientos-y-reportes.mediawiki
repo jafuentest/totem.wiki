@@ -155,6 +155,10 @@
 1-B. El proyecto se encuentra inactivo.
 :B1. El sistema muestra un mensaje de error. El CU Termina.
 :B2. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+2-A. El actor no ha ingresado ningún valor en el campo de la funcionalidad del requerimiento.
+:A1. El sistema despliega una notificación indicando que el campo de la funcionalidad del requerimiento no debe estar vacío. El CU Termina.
+:B1. El sistema muestra un mensaje de error. El CU Termina.
+:B2. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
 4-A. El actor ha presionado el botón de "Cancelar".
 :A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
@@ -202,6 +206,8 @@
 1-B. El proyecto se encuentra inactivo.
 :B1. El sistema muestra un mensaje de error. El CU Termina.
 :B2. El sistema lo redirecciona a la pantalla de buscar proyectos. El CU Termina.
+3-A. El actor no ha ingresado ningún valor en el campo de la funcionalidad del requerimiento.
+:A1. El sistema despliega una notificación indicando que el campo de la funcionalidad del requerimiento no debe estar vacío. El CU Termina.
 5-A. El actor ha presionado el botón de "Cancelar".
 :A1. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
