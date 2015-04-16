@@ -17,7 +17,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |El usuario inicio la sesión éxitosamente. 
 |-
 !Condición Final de Fallo
-|El usuario no pueda iniciar sesión. El usuario no está registrado en la Base de Datos.
+|El usuario no pueda iniciar sesión. El usuario no está registrado en el sistema TOTEM.
 |-
 !Actor Primario
 |*Usuario
@@ -51,7 +51,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_CU_1_2_2  Ingresar correo registrado del usuario
 |-
 !Precondición
-|El usuario debe haber seleccionado el link de ¿Olvido su contraseña? en la ventana de Inicio de Sesión 
+|El usuario debe haber seleccionado el link de ¿Olvidó su contraseña? en la ventana de Inicio de Sesión 
 |-
 !Condición Final de Éxito
 |El sistema le envíe un correo con el enlace a una página para responder la pregunta de seguridad. 
@@ -64,12 +64,12 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 *Administrador
 |-
 !Disparador 
-|El usuario selecciona la opcion de ¿Olvido su contraseña? . 
+|El usuario selecciona la opción de ¿Olvidó su contraseña? . 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-:# El usuario selecciona la opción de ¿Olvido su contraseña?  
+:# El usuario selecciona la opción de ¿Olvidó su contraseña?  
 :#  El sistema despliega la pantalla de ingresar correo registrado por el usuario.  
 :#  El usuario introduce el correo. 
 :#  El sistema verifica la existencia del correo ingresado y le envía un correo al correo ingresado. El Caso de Uso termina.
@@ -77,7 +77,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:4-A. El correo ingresado no existe 
+:4-A. El correo ingresado no existe en el sistema TOTEM.
 ::A1. Mostrar mensaje de ERROR
 ::A2. El caso de uso termina
 |-
