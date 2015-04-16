@@ -14,34 +14,35 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |El usuario debe estar registrado en el sistema TOTEM
 |-
 !Condición Final de Éxito
-|El usuario inicie la sesión éxitosamente. 
+|El usuario inicio la sesión éxitosamente. 
 |-
 !Condición Final de Fallo
-|El usuario no puede iniciar sesión. El usuario no está registrado en la Base de Datos.
+|El usuario no pueda iniciar sesión. El usuario no está registrado en la Base de Datos.
 |-
 !Actor Primario
 |*Usuario
 *Administrador
 |-
 !Disparador 
-|Seleccionar el botón de Iniciar Sesión en la página de Inicio de Sesión
+|El usuario ingresa al sistema TOTEM
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El empleado introduce los datos de Usuario y contraseña.
-# El Usuario presiona el botón de "Iniciar Sesión".
-# El sistema verifica la existencia del usuario en Base de Datos y permite el ingreso del usuario al sistema.
+# El usuario ingresa al sistema TOTEM.
+# El sistema despliega la pantalla de Inicio de Sesión.
+# El Usuario ingresa los datos de Nombre de Usuario y Contraseña. 
+# El sistema verifica la existencia del usuario en el sistema y permite el ingreso del usuario al sistema.
 # El sistema despliega la pantalla principal del sistema TOTEM. El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:2-A. El usuario que se ingresó no está registrado en la base de datos.
-::A1. El sistema notificará al usuario que debe ingresar un username que esté registrado en la base de datos.
+:4-A. El usuario que se ingresó no está registrado en la base de datos.
+::A1. El sistema notificará al usuario que debe ingresar un Nombre de Usuario que esté registrado en la base de datos.
 ::A2. Caso de uso Registrar Usuario. 
 ::A3. El caso de Uso Termina. 
-:2-B. La clave que el usuario introdujo no concuerda con la almacenada en la base de datos.
+:4-B. La clave que el usuario introdujo no concuerda con la almacenada en la base de datos.
 ::B1. Volver al paso 1.
 |-
 |}
@@ -50,10 +51,10 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_CU_1_2_2  Ingresar correo registrado del usuario
 |-
 !Precondición
-|El usuario debe haber seleccionado el link de ¿Necesita ayuda? en la ventana de Inicio de Sesión y haya seleccionado las opciones de Olvidó contraseña u olvidó nombre de usuario
+|El usuario debe haber seleccionado el link de ¿Olvido su contraseña? en la ventana de Inicio de Sesión 
 |-
 !Condición Final de Éxito
-|El sistema le envíe un correo con el nombre del usuario olvidado o un enlace a una página para responder la pregunta de seguridad en caso de olvidar la contraseña.
+|El sistema le envíe un correo con el enlace a una página para responder la pregunta de seguridad. 
 |-
 !Condición Final de Fallo
 |El correo no se encuentre registrado en el sistema. Fallo al enviar el correo. 
@@ -63,12 +64,12 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 *Administrador
 |-
 !Disparador 
-|El usuario selecciona ¿Necesita ayuda? -> Olvido Contraseña o ¿Necesita ayuda? -> Olvido Nombre de Usuario. 
+|El usuario selecciona la opcion de ¿Olvido su contraseña? . 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-:# El usuario selecciona la opción de ¿Necesita ayuda? -> Olvido Contraseña o ¿Necesita ayuda? -> Olvido Nombre de Usuario. 
+:# El usuario selecciona la opción de ¿Olvido su contraseña?  
 :#  El sistema despliega la pantalla de ingresar correo registrado por el usuario.  
 :#  El usuario introduce el correo. 
 :#  El sistema verifica la existencia del correo ingresado y le envía un correo al correo ingresado. El Caso de Uso termina.
@@ -154,7 +155,6 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 ::A2. El caso de uso termina
 |-
 |}
-
 {|
 !Caso de Uso 
 |TOT_CU_1_5_5 Cerrar Sesión 
@@ -178,7 +178,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-:1. El empleado selecciona el botón de cerrar sesión. 
+:1. El usuario selecciona el botón de cerrar sesión. 
 :2. El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
 |-
 !colspan="2"|Extensiones
