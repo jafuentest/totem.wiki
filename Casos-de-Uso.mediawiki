@@ -46,115 +46,63 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 ::B1. Volver al paso 1.
 |-
 |}
-{|
-!Caso de Uso 
-|TOT_CU_1_2_2  Ingresar correo registrado del usuario
-|-
-!Precondición
-|El usuario debe haber seleccionado el link de ¿Olvidó su contraseña? en la ventana de Inicio de Sesión 
-|-
-!Condición Final de Éxito
-|El sistema le envíe un correo con el enlace a una página para responder la pregunta de seguridad. 
-|-
-!Condición Final de Fallo
-|El correo no se encuentre registrado en el sistema. Fallo al enviar el correo. 
-|-
-!Actor Primario
-|*Usuario
-*Administrador
-|-
-!Disparador 
-|El usuario selecciona la opción de ¿Olvidó su contraseña? . 
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-:# El usuario selecciona la opción de ¿Olvidó su contraseña?  
-:#  El sistema despliega la pantalla de ingresar correo registrado por el usuario.  
-:#  El usuario introduce el correo. 
-:#  El sistema verifica la existencia del correo ingresado y le envía un correo al correo ingresado. El Caso de Uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-:4-A. El correo ingresado no existe en el sistema TOTEM.
-::A1. Mostrar mensaje de ERROR
-::A2. Volver al paso 1. 
-|-
-|}
-{|
-!Caso de Uso 
-|TOT_CU_1_3_3  Responder pregunta de seguridad
-|-
-!Precondición
-|El usuario haya recibido a su correo el enlace a la página para recuperar su clave.
-|-
-!Condición Final de Éxito
-|La pregunta de seguridad con la que se registró el usuario la haya respondido correctamente.
-|-
-!Condición Final de Fallo
-|Respuesta a la pregunta de seguridad incorrecta. 
-|-
-!Actor Primario
-|*Usuario
-*Administrador
-|-
-!Disparador 
-|El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.  
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-:1. El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.
-:2. El sistema despliega la pantalla de Pregunta de Seguridad. 
-:3. El usuario ingresa la respuesta ante la pregunta de seguridad.
-:4. El sistema valida que la respuesta ingresada por el usuario sea igual a la respuesta que ingresó cuando se registró en el sistema y se direcciona al usuario a la ventana de Crear Nueva Contraseña. El Caso de Uso Termina. 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-:4-A. La respuesta de seguridad fue incorrecta
-::A1. Mostrar mensaje de ERROR
-::A2. El caso de uso termina.
-|-
-|}
 
 {|
 !Caso de Uso 
-|TOT_CU_1_4_4 Crear nueva contraseña
+|TOT_CU_1_2_2 Cambio de Contraseña 
 |-
 !Precondición
-|El usuario haya respondido correctamente la pregunta de seguridad
+|El usuario o administrador debe estar en la pantalla de Inicio de Sesión. 
 |-
 !Condición Final de Éxito
-|El usuario cambió éxitosamente su contraseña.
+|El usuario o administrador realizó el cambio de clave éxitosamente. 
 |-
 !Condición Final de Fallo
-|El usuario no pudo cambiar su contraseña.
+|El usuario o administrador no pudo realizar el cambio de clave.
 |-
 !Actor Primario
 |*Usuario
 *Administrador
 |-
 !Disparador 
-|El usuario seleccionó Continuar al momento de responder la pregunta de seguridad y el sistema valido con éxito que la respuesta de seguridad fue correcta. 
+|El usuario o administrador selecciona la opción de ¿Olvidó su contraseña?
+
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-:1. El usuario seleccionó Continuar al momento de responder la pregunta de seguridad y el sistema valido con éxito que la respuesta de seguridad fue correcta. 
-:2. El sistema despliega la pantalla de Crear nueva Contraseña. 
-:3. El usuario ingresa los datos en campos de nueva contraseña y confirmación de la nueva contraseña.
-:4. El sistema valida que lo ingresado por el usuario en los campos de nueva contraseña y confirmación de la nueva contraseña sean iguales. El Caso de Uso termina. 
+# El usuario o administrador selecciona la opción de ¿Olvidó su contraseña?. 
+# El sistema despliega la pantalla Ingresar Correo.
+# El usuario o administrador ingresa su correo con el que se registró al sistema.
+# El sistema valida el correo ingresado y envía un mensaje a dicho correo.
+# El usuario o administrador selecciona el enlace enviado a su correo.
+# El sistema despliega la pantalla con la pregunta de seguridad.
+# El usuario o administrador ingresa la respuesta de la pregunta formulada.
+# El sistema valida la respuesta ingresada y despliega la pantalla de Cambio de Clave. 
+# El usuario o administrador ingresa la Nueva Clave y la Confirmación de la misma. 
+# El sistema valida que ambas claves ingresadas en el punto anterior sean iguales. 
+# El sistema registra en la Base de Datos la nueva clave asociada al usuario. El Caso de Uso termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:4-A. Los campos de nueva contraseña y confirmación de la nueva contraseña no coinciden
-::A1. Mostrar mensaje de ERROR
-::A2. Volver al paso 3.
+:4-A. El correo ingresado no está registrado. 
+::A1. Se despliega el siguiente mensaje de error :"El correo ingresado es inválido o no está registrado". 
+::A2. Volver al paso 3. 
+:8-A. La respuesta es inválida
+::A1. Se despliega el siguiente mensaje de error: "La respuesta es inválida, consulte a su administrador".
+::A2. Volver al paso 7. 
+:10-A. Las claves no son iguales
+::A1. Se despliega el siguiente mensaje de error:"Las claves no coinciden."
+::A2. Volver al paso 9. 
+:11-A. El sistema no pudo registrar el cambio de clave en la Base de Datos.
+::A1. Se despliega el siguiente mensaje de error:"Error en la conexión. Intente más tarde."
+::A2. CU_1_1_1 Iniciar Sesion
 |-
 |}
+
+
+
 {|
 !Caso de Uso 
 |TOT_CU_1_5_5 Cerrar Sesión 
