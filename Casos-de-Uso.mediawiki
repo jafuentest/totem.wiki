@@ -79,7 +79,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |colspan="2"|
 :4-A. El correo ingresado no existe en el sistema TOTEM.
 ::A1. Mostrar mensaje de ERROR
-::A2. El caso de uso termina
+::A2. Volver al paso 1. 
 |-
 |}
 {|
