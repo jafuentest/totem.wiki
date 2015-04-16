@@ -53,7 +53,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 
 ==Modulo 2==
 ===Gestión de Empresas y Clientes===
-Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
+Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes.
 
 {|
 !ID Requerimiento
