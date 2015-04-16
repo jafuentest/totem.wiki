@@ -70,8 +70,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :4.1 El correo ingresado no existe 
-::4.1.1 Mostrar mensaje de ERROR
-::4.1.2 El caso de uso termina
+:4.1.1 Mostrar mensaje de ERROR
+:4.1.2 El caso de uso termina
 |-
 |}
 {|
