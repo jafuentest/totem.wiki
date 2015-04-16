@@ -88,7 +88,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |Respuesta a la pregunta de seguridad incorrecta. 
 |-
 !Actor Primario
-|Usuario
+|*Usuario
+*Administrador
 |-
 !Disparador 
 |El usuario selecciona el enlace enviado a su correo para recuperar la contraseña.  
