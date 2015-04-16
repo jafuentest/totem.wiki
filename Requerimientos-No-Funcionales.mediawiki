@@ -96,7 +96,7 @@ Para la cual se usaran estándares de diseño siguiendo la norma ISO 14915 garan
 |TOT_RNF_7_4
 |-
 !Requerimiento No Funcional
-|SQL Injection
+|El sistema deberá evitar SQL Injection
 |-
 !Prioridad del Requerimiento
 |Alta
