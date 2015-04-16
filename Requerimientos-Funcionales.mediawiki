@@ -52,7 +52,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |}
 
 ==Modulo 2==
-===Gestión de Empresas===
+===Gestión de Empresas y Clientes===
 Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a las empresas y sus representantes.
 
 {|
@@ -60,7 +60,7 @@ Este módulo se encarga de gestionar los requerimientos funcionales y no funcion
 |TOT_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá agregar Empresas cliente. Los datos a manejar son:
+|El sistema deberá permitir al administrador agregar, los datos a manejar son:
 * RIF.
 * Razón Social.
 * País.
@@ -78,7 +78,7 @@ Este módulo se encarga de gestionar los requerimientos funcionales y no funcion
 |TOT_RF_2_2
 |-
 !Requerimiento
-|El sistema deberá modificar datos de Empresas cliente
+|El sistema deberá permitir al administrador la modificación.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -100,8 +100,7 @@ Este módulo se encarga de gestionar los requerimientos funcionales y no funcion
 |TOT_RF_2_4
 |-
 !Requerimiento
-| El sistema deberá registrar Contactos asociados a Empresas Cliente.
-Los datos de los contactos de empresas a resgistrar son los siguientes:
+| El sistema deberá permitir al administrador registrar. Los datos de los contactos de empresas a registrar son los siguientes:
 * Nombre.
 * Apellido.
 * C.I.
@@ -119,7 +118,7 @@ Los datos de los contactos de empresas a resgistrar son los siguientes:
 |TOT_RF_2_5
 |-
 !Requerimiento
-|El sistema deberá modificar Contactos asociados a Empresas Cliente.
+|El sistema deberá permitir al administrador modificar Contactos asociados a Empresas Cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -130,7 +129,7 @@ Los datos de los contactos de empresas a resgistrar son los siguientes:
 |TOT_RF_2_6
 |-
 !Requerimiento
-|El sistema deberá consultar Contactos asociados a Empresas Cliente.
+|El sistema deberá permitir a los usuarios consultar Contactos asociados a Empresas Cliente.
 |-
 !Prioridad del Requerimiento
 |Alta
