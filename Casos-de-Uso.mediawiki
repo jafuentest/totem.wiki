@@ -20,7 +20,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |El usuario no puede iniciar sesión. El usuario no está registrado en la Base de Datos.
 |-
 !Actor Primario
-|Usuario
+|Usuario, Administrador
 |-
 !Disparador 
 |Seleccionar el botón de Iniciar Sesión en la página de Inicio de Sesión
