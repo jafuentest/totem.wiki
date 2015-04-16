@@ -30,7 +30,7 @@
 |TOT_RF_2_2
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador la modificación
+|El sistema deberá permitir al administrador la modificación.
 |-
 !Prioridad del Requerimiento
 |Alta
