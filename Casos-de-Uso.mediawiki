@@ -221,7 +221,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |colspan="2"|
 :2-A. El correo ingresado no estaba registrado en el sistema.
 ::A1. Mostrar mensaje de ERROR. 
-::A2. El caso de uso termina.
+::A2. Volver al paso 1.
 |-
 |}
 
