@@ -107,7 +107,7 @@ Para la cual se usaran estándares de diseño siguiendo la norma ISO 14915 garan
 |TOT_RNF_8_1
 |-
 !Requerimiento No Funcional
-|El sistema generará los reportes en un archivo .tex, luego de su posterior compilación, se generará un archivo en formato PDF el cual sera el que estará a la disposición del usuario.
+|El sistema generará los reportes en un archivo .tex, luego de su posterior compilación, se generará un archivo en formato PDF el cual será el que estará a la disposición del usuario.
 |-
 !Prioridad del Requerimiento
 |Alta
