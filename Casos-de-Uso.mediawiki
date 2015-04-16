@@ -36,8 +36,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :2-A El usuario no está registrado.
-:A1 Caso de uso Registrar Usuario. 
-:A2 El caso de Uso Termina. 
+::A1 Caso de uso Registrar Usuario. 
+::A2 El caso de Uso Termina. 
 |-
 |}
 {|
@@ -72,8 +72,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :4-A El correo ingresado no existe 
-:A1 Mostrar mensaje de ERROR
-:A2 El caso de uso termina
+::A1 Mostrar mensaje de ERROR
+::A2 El caso de uso termina
 |-
 |}
 {|
@@ -108,8 +108,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :4-A La respuesta de seguridad fue incorrecta
-:A1 Mostrar mensaje de ERROR
-:A2 El caso de uso termina
+::A1 Mostrar mensaje de ERROR
+::A2 El caso de uso termina
 |-
 |}
 
@@ -145,8 +145,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :4-A Los campos de nueva contraseña y confirmación de la nueva contraseña no coinciden
-:A1 Mostrar mensaje de ERROR
-:A2 El caso de uso termina
+::A1 Mostrar mensaje de ERROR
+::A2 El caso de uso termina
 |-
 |}
 
@@ -180,8 +180,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :2-A El sistema no pudo cerrar la sesión 
-:A1 Mostrar mensaje de fuera de conexión 
-:A2 El caso de uso termina
+::A1 Mostrar mensaje de fuera de conexión 
+::A2 El caso de uso termina
 |-
 |}
 
@@ -215,8 +215,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :2-A El correo ingresado no estaba registrado en el sistema.
-:A1 Mostrar mensaje de ERROR. 
-:A2 El caso de uso termina.
+::A1 Mostrar mensaje de ERROR. 
+::A2 El caso de uso termina.
 |-
 |}
 
