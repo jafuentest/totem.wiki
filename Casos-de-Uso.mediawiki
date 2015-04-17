@@ -105,7 +105,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 
 {|
 !Caso de Uso 
-|TOT_CU_1_5_5 Cerrar Sesión 
+|TOT_CU_1_3_3 Cerrar Sesión 
 |-
 !Precondición
 |El usuario debió haber iniciado la sesión.
@@ -133,14 +133,14 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :2-A. El sistema no pudo cerrar la sesión 
-::A1. Mostrar mensaje de error, fuera de conexión 
-::A2. El caso de uso termina
+::A1. Mostrar mensaje de error:"No se pudo cerrar la sesión. Intente más nuevamente."
+::A2. Volver al paso 1. 
 |-
 |}
 
 {|
 !Caso de Uso 
-|TOT_CU_1_6_6 Enviar enlace con pregunta de seguridad 
+|TOT_CU_1_4_4 Enviar enlace con pregunta de seguridad 
 |-
 !Precondición
 |El usuario haya ingresado la opción de ¿Necesito ayuda?->Olvidó contraseña y haya ingresado el correo con el que se registró correctamente. 
