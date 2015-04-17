@@ -133,7 +133,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |colspan="2"|
 :2-A. El sistema no pudo cerrar la sesión 
-::A1. Mostrar mensaje de error:"No se pudo cerrar la sesión. Intente más nuevamente."
+::A1. Mostrar mensaje de error:"No se pudo cerrar la sesión. Intente nuevamente."
 ::A2. Volver al paso 1. 
 |-
 |}
