@@ -100,9 +100,6 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 ::A2. CU_1_1_1 Iniciar Sesion
 |-
 |}
-
-
-
 {|
 !Caso de Uso 
 |TOT_CU_1_3_3 Cerrar Sesión 
@@ -138,40 +135,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |-
 |}
 
-{|
-!Caso de Uso 
-|TOT_CU_1_4_4 Enviar enlace con pregunta de seguridad 
-|-
-!Precondición
-|El usuario haya ingresado la opción de ¿Necesito ayuda?->Olvidó contraseña y haya ingresado el correo con el que se registró correctamente. 
-|-
-!Condición Final de Éxito
-|Correo enviado éxitosamente. 
-|-
-!Condición Final de Fallo
-|Fallo en el envío del correo. Correo no registrado en el sistema. 
-|-
-!Actor Primario
-|*Usuario
-*Administrador
-|-
-!Disparador 
-|El usuario ingresó el correo con el que se registró en el sistema. 
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-:1. El usuario ingresa el correo con el que se registró en el sistema.
-:2. El sistema valida el correo ingresado y le muestra un mensaje de correo enviado éxitosamente. El Caso de Uso termina 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-:2-A. El correo ingresado no estaba registrado en el sistema.
-::A1. Mostrar mensaje de ERROR. 
-::A2. Volver al paso 1.
-|-
-|}
+
 
 
 ==Modulo 2==
