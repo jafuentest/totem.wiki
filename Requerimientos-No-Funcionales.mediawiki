@@ -29,7 +29,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |TOT_RNF_1_4
 |-
 !Requerimiento No Funcional
-| La aplicación web automatizará y dará seguridad con una fiabilidad alta.
+| El Sistema garantizará la seguridad de los datos para todos los usuarios.
 
 |-
 !Prioridad del Requerimiento
