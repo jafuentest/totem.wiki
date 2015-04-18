@@ -120,9 +120,9 @@
 |TOT_CU_5_2_1 Agregar requerimiento funcional o no funcional
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
 |-
 !Condición Final de Éxito
 |Requerimiento agregado exitosamente, registrado en BD.
@@ -170,10 +170,10 @@
 
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Requerimiento modificado exitosamente, registrado en BD.
@@ -219,10 +219,10 @@
 
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Requerimiento eliminado exitosamente de BD.
@@ -263,10 +263,10 @@
 |TOT_CU_5_5_4 Buscar requerimiento funcional o no funcional
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Búsqueda de requerimientos exitosa.
@@ -304,10 +304,10 @@
 |TOT_CU_5_6_5 Generar reporte de requerimientos funcionales por ID
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -345,10 +345,10 @@
 |TOT_CU_5_7_6 Generar reporte de requerimientos funcionales por prioridad
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -386,10 +386,10 @@
 |TOT_CU_5_8_7 Generar reporte de requerimientos no funcionales por ID
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -427,10 +427,10 @@
 |TOT_CU_5_9_8 Generar reporte de requerimientos no funcionales por prioridad
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Reporte generado exitosamente.
@@ -468,10 +468,10 @@
 | TOT_CU_5_10_9 Actualizar status de un requerimiento.
 |-
 !Precondición
-|*Sesión iniciada por un usuario (Caso de Uso TOT_CU_1_1_1).
-*Proyecto existente (Caso de Uso TOT_CU_4_1_1).
-*Proyecto previamente buscado y seleccionado (Caso de Uso TOT_CU_4_2_2).
-*Proyecto con al menos un requerimiento (Caso de Uso TOT_CU_5_2_1).
+|*Iniciar Sesión.
+*Crear Proyecto.
+*Consultar Proyecto.
+*Agregar requerimiento funcional o no funcional.
 |-
 !Condición Final de Éxito
 |Status actualizado exitosamente, registrado en BD.
