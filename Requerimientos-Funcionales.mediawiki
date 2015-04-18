@@ -583,7 +583,3 @@ El presente módulo se encarga de gestionar las minutas, que se levantan en cada
 |Alta
 |}
 
-
-=Requerimientos No Funcionales=
-
-A continuación se describen los requerimientos no funcionales asociados al proyecto Totem.
