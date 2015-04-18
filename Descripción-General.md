@@ -3,13 +3,12 @@
 ###Perspectiva del Producto
 ====
 
-
-
-
-
-Interfaces de Usuario (formularios diseño bootstrap estandares de diseno que sigue 
-Proyecto self contained
-Diagrama de Arquitectura
+El software Totem no forma parte de un sistema más grande, es independiente y no se relaciona con otros sistemas.
+La interfaz del usuario y administrador, cumplen los criterios de la norma ISO 14915, la cual establece que las interfaces deben tener una congruencia temática, es decir todo el contenido sigue un mismo tema, sin desviarse. 
+La interacción con este sistema se basa en consultar, crear, eliminar y modificar información, esto se hace a través de inputs que se pueden verificar.
+También tiene compatibilidad con el entendimiento del usuario, se usan diseños conocidos en un tema de Boostrap que asegura que los usuarios del sistema, se familiaricen de la manera más rápida. 
+Con respecto a la consistencia se usa un master page para asegurar la consistencia del diseño en todas las páginas del portal.
+Para alcanzar el refuerzo de mensajes se implementaron alertas y modales para indicarle a los usuarios los mensajes de éxito o error, en el momento de realizar las transacciones con el portal.
 
 ###Funciones del Producto
 ====
