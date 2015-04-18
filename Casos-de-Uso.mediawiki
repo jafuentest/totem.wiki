@@ -24,23 +24,23 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 *Administrador
 |-
 !Disparador 
-|El usuario ingresa al sistema TOTEM
+|El usuario o administrador ingresa al sistema TOTEM
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario ingresa al sistema TOTEM.
+# El usuario o administrador ingresa al sistema TOTEM.
 # El sistema despliega la pantalla de Inicio de Sesión.
-# El Usuario ingresa los datos de Nombre de Usuario y Contraseña. 
+# El usuario o administrador ingresa los datos de Nombre de Usuario y Contraseña. 
 # El sistema verifica la existencia del usuario en el sistema y permite el ingreso del usuario al sistema.
 # El sistema despliega la pantalla principal del sistema TOTEM. El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:4-A. El usuario que se ingresó no está registrado en la base de datos.
+:4-A. El usuario o administrador que se ingresó no está registrado en la base de datos.
 ::A1. El sistema notificará al usuario que debe ingresar un Nombre de Usuario que esté registrado en la base de datos.
-::A2. Caso de uso Registrar Usuario. 
+::A2. CU_7_1_1_1 Registro de Usuario 
 ::A3. El caso de Uso Termina. 
 :4-B. La clave que el usuario introdujo no concuerda con la almacenada en la base de datos.
 ::B1. Volver al paso 1.
@@ -73,25 +73,35 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |colspan="2"|
 # El usuario o administrador selecciona la opción de ¿Olvidó su contraseña?. 
 # El sistema despliega la pantalla Ingresar Correo.
-# El usuario o administrador ingresa su correo con el que se registró al sistema.
+# El usuario o administrador ingresa su correo con el que se registró al sistema y presiona 
+  el botón de Continuar.
 # El sistema valida el correo ingresado y envía un mensaje a dicho correo.
 # El usuario o administrador selecciona el enlace enviado a su correo.
 # El sistema despliega la pantalla con la pregunta de seguridad.
-# El usuario o administrador ingresa la respuesta de la pregunta formulada.
+# El usuario o administrador ingresa la respuesta de la pregunta formulada y presiona el botón de Continuar.
 # El sistema valida la respuesta ingresada y despliega la pantalla de Cambio de Clave. 
-# El usuario o administrador ingresa la Nueva Clave y la Confirmación de la misma. 
+# El usuario o administrador ingresa la Nueva Clave y la Confirmación de la misma y presiona el botón de Continuar. 
 # El sistema valida que ambas claves ingresadas en el punto anterior sean iguales. 
 # El sistema registra en la Base de Datos la nueva clave asociada al usuario. El Caso de Uso termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+:3-A. El usuario o administrador presiona el botón de Cancelar
+::A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
+::A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina. 
 :4-A. El correo ingresado no está registrado. 
 ::A1. Se despliega el siguiente mensaje de error :"El correo ingresado es inválido o no está registrado". 
-::A2. Volver al paso 3. 
+::A2. Volver al paso 3.
+:7-A. El usuario o administrador presiona el botón de Cancelar
+::A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
+::A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
 :8-A. La respuesta es inválida
 ::A1. Se despliega el siguiente mensaje de error: "La respuesta es inválida, consulte a su administrador".
-::A2. Volver al paso 7. 
+::A2. Volver al paso 7.
+:9-A El usuario o administrador presiona el botón de Cancelar
+::A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
+::A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
 :10-A. Las claves no son iguales
 ::A1. Se despliega el siguiente mensaje de error:"Las claves no coinciden."
 ::A2. Volver al paso 9. 
@@ -105,13 +115,13 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_CU_1_3_3 Cerrar Sesión 
 |-
 !Precondición
-|El usuario debió haber iniciado la sesión.
+|El usuario o administradir debió haber iniciado la sesión.
 |-
 !Condición Final de Éxito
-|El usuario cerró la sesión éxitosamente. 
+|El usuario o administrador cerró la sesión éxitosamente. 
 |-
 !Condición Final de Fallo
-|El usuario no pudo cerrar la sesión del sistema.
+|El usuario o administrador no pudo cerrar la sesión del sistema.
 |-
 !Actor Primario
 |*Usuario
