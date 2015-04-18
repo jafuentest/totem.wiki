@@ -44,8 +44,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |TOT_RNF_1_5
 |-
 !Requerimiento No Funcional
-| El sistema debe tener una interfaz de uso intuitiva y sencilla.
-Para la cual se usaran estándares de diseño siguiendo la norma ISO 14915 garantizando congruencia temática, carga de información manipulable, consistencia y refuerzos de mensajes. Con un diseño en Bootstrap que causa una compatibilidad con el entendimiento del usuario.
+| El sistema deberá tener una interfaz intuitiva que garantice la comprensión total de los usuarios que harán uso del sistema.
 |-
 !Prioridad del Requerimiento
 |Alta
