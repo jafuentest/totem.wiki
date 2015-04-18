@@ -11,13 +11,13 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |TOT_CU_1_1_1 Iniciar Sesión 
 |-
 !Precondición
-|El usuario debe estar registrado en el sistema TOTEM
+|El usuario o administrador debe estar registrado en el sistema TOTEM
 |-
 !Condición Final de Éxito
-|El usuario inicio la sesión éxitosamente. 
+|El usuario o administrador inició la sesión éxitosamente. 
 |-
 !Condición Final de Fallo
-|El usuario no pueda iniciar sesión. El usuario no está registrado en el sistema TOTEM.
+|El usuario o administrador no pudo iniciar sesión. El usuario o administrador no está registrado en el sistema TOTEM.
 |-
 !Actor Primario
 |*Usuario
@@ -38,12 +38,12 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:4-A. El usuario o administrador que se ingresó no está registrado en la base de datos.
-::A1. El sistema notificará al usuario que debe ingresar un Nombre de Usuario que esté registrado en la base de datos.
-::A2. CU_7_1_1_1 Registro de Usuario 
-::A3. El caso de Uso Termina. 
-:4-B. La clave que el usuario introdujo no concuerda con la almacenada en la base de datos.
-::B1. Volver al paso 1.
+4-A. El usuario o administrador que se ingresó no está registrado en la base de datos.
+:A1. El sistema notificará al usuario que debe ingresar un Nombre de Usuario que esté registrado en la base de datos.
+:A2. CU_7_1_1_1 Registro de Usuario 
+:A3. El caso de Uso Termina. 
+4-B. La clave que el usuario o administrador introdujo no concuerda con la almacenada en la base de datos.
+:B1. Volver al paso 1.
 |-
 |}
 
@@ -92,7 +92,7 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 4-A. El correo ingresado no está registrado. 
 :A1. Se despliega el siguiente mensaje de error :"El correo ingresado es inválido o no está registrado". 
 :A2. Volver al paso 3.
-:7-A. El usuario o administrador presiona el botón de Cancelar
+7-A. El usuario o administrador presiona el botón de Cancelar
 :A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
 :A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
 8-A. La respuesta es inválida
@@ -132,8 +132,8 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-:1. El usuario selecciona el botón de cerrar sesión. 
-:2. El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
+# El usuario o administrador selecciona el botón de cerrar sesión. 
+# El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
 |-
 !colspan="2"|Extensiones
 |-
