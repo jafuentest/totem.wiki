@@ -73,14 +73,13 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 |colspan="2"|
 # El usuario o administrador selecciona la opción de ¿Olvidó su contraseña?. 
 # El sistema despliega la pantalla Ingresar Correo.
-# El usuario o administrador ingresa su correo con el que se registró al sistema y presiona 
-  el botón de Continuar.
+# El usuario o administrador ingresa su correo con el que se registró al sistema y presiona el botón de Continuar.
 # El sistema valida el correo ingresado y envía un mensaje a dicho correo.
 # El usuario o administrador selecciona el enlace enviado a su correo.
 # El sistema despliega la pantalla con la pregunta de seguridad.
 # El usuario o administrador ingresa la respuesta de la pregunta formulada y presiona el botón de Continuar.
 # El sistema valida la respuesta ingresada y despliega la pantalla de Cambio de Clave. 
-# El usuario o administrador ingresa la Nueva Clave y la Confirmación de la misma y presiona el botón de Continuar. 
+# El usuario o administrador ingresa la Nueva Clave y su confirmación  y presiona el botón de Continuar. 
 # El sistema valida que ambas claves ingresadas en el punto anterior sean iguales. 
 # El sistema registra en la Base de Datos la nueva clave asociada al usuario. El Caso de Uso termina. 
 |-
