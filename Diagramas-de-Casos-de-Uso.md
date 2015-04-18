@@ -18,8 +18,9 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 ###Gestión de Proyectos
 [![Diagrama de Caso de Uso Modulo 4](http://i.imgur.com/7aU6wsl.jpg =300x)](http://i.imgur.com/7aU6wsl.jpg)
 
-##Modulo 5
-###Inicio de Sesion
+##Módulo 5
+###Gestión de Requerimientos
+[![Diagrama de Casos de Uso Modulo 5](http://i.imgur.com/ixXy4cD.jpg?1 =300x)] (http://i.imgur.com/ixXy4cD.jpg?1 =300x)
 
 ##Modulo 6
 ###Gestión de Usuarios y Roles
