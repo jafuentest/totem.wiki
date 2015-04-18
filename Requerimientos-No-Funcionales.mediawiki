@@ -16,7 +16,6 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |-
 !Requerimiento No Funcional
 |El Sistema garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema TI.
-DECIR QUE ES CONCURRENCIA
 |-
 !Prioridad del Requerimiento
 |Alta
