@@ -30,7 +30,13 @@
 |TOT_RF_2_2
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador la modificación.
+|El sistema deberá permitir al administrador la modificación de los siguientes datos:
+* Razón Social.
+* País.
+* Estado.
+* Dirección.
+* Código Postal.
+* Teléfono.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -108,25 +114,36 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de agregar Empresa. 
+|El actor le da click al botón de agregar Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 # El actor selecciona en el menú, agregar un empresa.
 # El sistema muestra el formulario de agregar una empresa.
-# El actor llena los datos del formulario, luego le da clic al botón agregar empresa. 
+# El actor llena los datos del formulario, luego le da click al botón agregar empresa. 
 # El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
-# El actor termina, y abandona el sistema.
+# El sistema despliega la ventana de listar empresas.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-:4.2. El actor corrige errores y reenvía el formulario.
-:5.1  El actor puede seguir navegando en el sistema.
+:3-A: El administrador no ha ingresado ningún RIF.
+:A1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF.
+:A2: Volver al paso 3.
+:3-B: RIF se encuentra en uso por otra persona.
+:B1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no se encuentre en uso.
+:B2: Volver al paso 3.
+:3-C: El administrador no ha ingresado ninguna razón social.
+:C1: El sistema notificará al administrador que debe ingresar obligatoriamente una razón social.
+:C2: Volver al paso 3.
+:3-D: El administrador no ha ingresado ninguna dirección.
+:D1: El sistema notificará al administrador que debe ingresar obligatoriamente una dirección.
+:D2: Volver al paso 3.
+:3-E: El administrador no ha ingresado ningún teléfono.
+:E1: El sistema notificará al administrador que debe ingresar obligatoriamente un teléfono.
+:E2: Volver al paso 3.
 
 |-
 |}
@@ -149,7 +166,7 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de modificar empresa. 
+|El actor le da click al botón de modificar empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -160,13 +177,13 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 :4. El sistema muestra los datos de la empresa.
 :5. El actor actualiza  el formulario, y lo envía.
 :6. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
-:7. El actor termina, y abandona el sistema.
+:7. El sistema despliega la ventana de listar clientes.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:3.1. El actor le da click al botón de cancelar y regresa a la vista anterior. 
 :6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique errores y lo envíe nuevamente.   
 :6.2  El actor corrige errores y reenvía el formulario.
 :7.1  El actor puede seguir navegando en el sistema.      
@@ -231,14 +248,14 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de agregar contacto de Empresa. 
+|El actor le da click al botón de agregar contacto de Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 :1. El actor selecciona en el menú, agregar un contacto de empresa.
 :2. El sistema muestra el formulario de agregar un contacto empresa.
-:3. El actor llena los datos del formulario, luego le da clic al botón agregar contacto de empresa. 
+:3. El actor llena los datos del formulario, luego le da click al botón agregar contacto de empresa. 
 :4. El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
 :5. El actor termina, y abandona el sistema.
 
@@ -246,7 +263,7 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:3.1. El actor le da click al botón de cancelar y regresa a la vista anterior. 
 :4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
 :4.2. El actor corrige errores y reenvía el formulario.
 :5.1  El actor puede seguir navegando en el sistema.
@@ -271,7 +288,7 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de modificar contacto empresa. 
+|El actor le da click al botón de modificar contacto empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -288,7 +305,7 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
+:3.1. El actor le da click al botón de cancelar y regresa a la vista anterior. 
 :6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique errores y lo envíe nuevamente.   
 :6.3. El actor corrige errores y reenvía el formulario.
 :7.2. El actor puede seguir navegando en el sistema. 
