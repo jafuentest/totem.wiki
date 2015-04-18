@@ -86,27 +86,27 @@ Este módulo se encarga del inicio de sesión de usuarios y recuperación de cla
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3-A. El usuario o administrador presiona el botón de Cancelar
-::A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
-::A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina. 
-:4-A. El correo ingresado no está registrado. 
-::A1. Se despliega el siguiente mensaje de error :"El correo ingresado es inválido o no está registrado". 
-::A2. Volver al paso 3.
+3-A. El usuario o administrador presiona el botón de Cancelar
+:A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
+:A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina. 
+4-A. El correo ingresado no está registrado. 
+:A1. Se despliega el siguiente mensaje de error :"El correo ingresado es inválido o no está registrado". 
+:A2. Volver al paso 3.
 :7-A. El usuario o administrador presiona el botón de Cancelar
-::A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
-::A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
-:8-A. La respuesta es inválida
-::A1. Se despliega el siguiente mensaje de error: "La respuesta es inválida, consulte a su administrador".
-::A2. Volver al paso 7.
-:9-A El usuario o administrador presiona el botón de Cancelar
-::A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
-::A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
-:10-A. Las claves no son iguales
-::A1. Se despliega el siguiente mensaje de error:"Las claves no coinciden."
-::A2. Volver al paso 9. 
-:11-A. El sistema no pudo registrar el cambio de clave en la Base de Datos.
-::A1. Se despliega el siguiente mensaje de error:"Error en la conexión. Intente más tarde."
-::A2. CU_1_1_1 Iniciar Sesion
+:A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
+:A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
+8-A. La respuesta es inválida
+:A1. Se despliega el siguiente mensaje de error: "La respuesta es inválida, consulte a su administrador".
+:A2. Volver al paso 7.
+9-A El usuario o administrador presiona el botón de Cancelar
+:A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
+:A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
+10-A. Las claves no son iguales
+:A1. Se despliega el siguiente mensaje de error:"Las claves no coinciden."
+:A2. Volver al paso 9. 
+11-A. El sistema no pudo registrar el cambio de clave en la Base de Datos.
+:A1. Se despliega el siguiente mensaje de error:"Error en la conexión. Intente más tarde."
+:A2. CU_1_1_1 Iniciar Sesion
 |-
 |}
 {|
