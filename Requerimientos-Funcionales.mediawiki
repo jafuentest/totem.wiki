@@ -524,7 +524,6 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 ===Gestión de Minutas y reportes===
 El presente módulo se encarga de gestionar las minutas, que se levantan en cada una de las reuniones asociadas a un Proyecto.
 
-=Requerimientos=
 {|
 !ID Requerimiento
 |TOT_RF_8_1
