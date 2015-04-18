@@ -1744,7 +1744,6 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 ===Gestión de Minutas y reportes.===
 Este módulo se encarga se encarga de gestionar las minutas, que se levantan en cada una de las reuniones asociadas a un Proyecto.
 
-=Casos de Uso=
 {|
 !Caso de Uso
 |TOT_CU_8_1_1 Crear minuta
@@ -1774,9 +1773,9 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 #El actor selecciona la opción “Gestión de Documentos” → “Gestión de minutas”, luego seleccionar la opción "Crear Minuta".
 #El sistema muestra el formulario para crear la minuta.
 #El usuario introduce los datos necesarios para crear la minuta.
-#El usuario selecciona la opción "Crear Minuta".
+#El usuario selecciona la opción "Agregar".
 #El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado y la guarda en la BD.
-#El sistema muestra al usuario la minuta creada.
+#El sistema muestra un mensaje de éxito al usuario.
 |-
 !colspan="2"|Extensiones
 |-
@@ -1818,7 +1817,7 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 #El actor selecciona la minuta a editar y selecciona la opción editar (debe estar vinculada a un proyecto con estado activo)
 #El sistema muestra el formulario de modificar minutas con los datos cargados de la minuta a editar.
 #El actor modifica los datos que desea modificar de la minuta.
-#El actor selecciona la opción "Modificar minuta".
+#El actor selecciona la opción "Modificar".
 #El sistema preguntará "¿Está seguro que desea editar minuta?".
 ##El usuario selecciona "Aceptar".
 ###El sistema guarda la información de la minuta en la BD.
