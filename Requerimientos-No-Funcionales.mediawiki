@@ -15,10 +15,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |TOT_RNF_1_2
 |-
 !Requerimiento No Funcional
-|Garantizar la confiabilidad, la seguridad y el desempeño del sistema
-informático a los diferentes usuarios. En este sentido la información
-almacenada o registros realizados podrán ser consultados y actualizados
-permanente y simultáneamente, sin que se afecte el tiempo de respuesta.
+|El Sistema garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema TI.
 DECIR QUE ES CONCURRENCIA
 |-
 !Prioridad del Requerimiento
