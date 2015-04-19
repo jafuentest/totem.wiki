@@ -274,8 +274,8 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 |Modificación de usuario fallida.
 |-
 !Actor Primario
-|*Usuario
-*Administrador
+|*Administrador 
+*Usuario.
 |-
 !Disparador
 |El usuario selecciona la opción “Editar perfil”
@@ -341,7 +341,8 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 |Modificación de clave fallida.
 |-
 !Actor Primario
-|Administrador o usuario.
+|*Administrador 
+*Usuario.
 |-
 !Disparador
 |El usuario o administrador selecciona la opción “Cambiar contraseña”
