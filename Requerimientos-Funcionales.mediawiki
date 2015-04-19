@@ -310,7 +310,7 @@ El sistema deberá permitir al administrador generar una factura asociada a un p
 
 =Módulo 5=
 ==Gestión de requerimientos y reportes==
-Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.
+Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.
 
 {|
 !ID Requerimiento
