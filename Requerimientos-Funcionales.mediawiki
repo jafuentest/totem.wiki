@@ -307,9 +307,121 @@ El sistema deberá permitir al administrador generar una factura asociada a un p
 |Alta
 |}
 
-==Modulo 5==
-===Ingreso y Recuperación de Clave===
-Este módulo se encarga del inicio de sesión de usuarios y recuperación de claves.
+=Módulo 5=
+==Gestión de requerimientos y reportes==
+===Éste módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyectos.===
+
+=Requerimientos=
+{|
+!ID Requerimiento
+|TOT_RF_5_1
+|-
+!Requerimiento
+|El sistema deberá permitir agregar, modificar y eliminar requerimientos, solo cuando valide que el proyecto se encuentra activo.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_2
+|-
+!Requerimiento
+|El sistema deberá permitir agregar los requerimientos funcionales y no funcionales a un proyecto previamente existente. Los datos a introducir son: '''ID del requerimiento:''' ''<nowiki> <Código del proyecto>_<RF (funcional) o RNF (no funcional)>_<identificador numérico en secuencia> (Este identificador del requerimiento se genera de manera automática tomando el código del proyecto al que se asocia, la opción del tipo de requerimiento que se selecciona y la secuencia de los requerimientos agregados)</nowiki>'', '''Tipo de requerimiento: '''  ''<nowiki><”Funcional” o “No Funcional”></nowiki>'', '''Descripción del requerimiento''', siguiendo el formato: ''<nowiki>“El sistema deberá…” + <función del requerimiento></nowiki>'', '''Prioridad:''' ''<nowiki><Alta, media o baja></nowiki>'', '''Status:''' ''<nowiki><”Finalizado” o “No Finalizado”></nowiki>'' (Por defecto se registra como “No Finalizado” cada requerimiento).
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_3
+|-
+!Requerimiento
+| El sistema deberá permitir la modificación de los campos de descripción y prioridad de los requerimientos funcionales y no funcionales previamente asociados a un proyecto dado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_4
+|-
+!Requerimiento
+| El sistema deberá permitir eliminar los requerimientos funcionales y no funcionales de un proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_5
+|-
+!Requerimiento
+| El sistema deberá permitir la búsqueda de requerimientos funcionales y no funcionales, que se encuentran asociados a un proyecto en específico.
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_6
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por ID.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_7
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos funcionales, asociados a un proyecto en específico, organizada por su prioridad.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_8
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por ID.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|TOT_RF_5_9
+|-
+!Requerimiento
+| El sistema deberá permitir consultar la lista de requerimientos no funcionales, asociados a un proyecto en específico, organizada por su prioridad.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RF_5_10
+|-
+!Requerimiento
+| El sistema deberá permitir la actualización del status de “No Finalizado” a “Finalizado” de un requerimiento funcional o no funcional, asociado a un proyecto en específico. 
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
 
 ==Módulo 6==
 ===Gestión de Casos de Uso y Reportes===
