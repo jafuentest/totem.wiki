@@ -314,11 +314,11 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 :E1. El sistema notificara al usuario o administrador que debe colocar otro correo electrónico.
 :E2. Volver al paso 4.
 
-4-F. El usuario elimina su pregunta de seguridad actual y no ingresa una nueva en el formulario.
+4-F. El usuario  elimina su pregunta de seguridad actual y no ingresa una nueva en el formulario.
 :F1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente su pregunta de seguridad .
 :F2. Volver al paso 4.
 
-4-G. El usuario elimina su correo respuesta de seguridad actual y no ingresa una nueva en el formulario.
+4-G. El usuario o administrador elimina su respuesta de seguridad actual y no ingresa una nueva en el formulario.
 :G1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente su respuesta de seguridad .
 :G2. Volver al paso 4.
 
@@ -364,7 +364,7 @@ Gerente, desarrollador, diseñador,arquitecto de solución, arquitecto de base d
 :A1. El sistema notifica al usuario o administrador que debe la clave correctamente.
 :A2. Volver al paso 3.
 
-2-B. La clave que el usuario o administrador ha ingresado no cumple con los requisitos
+3-B. La clave que el usuario o administrador ha ingresado no cumple con los requisitos
 :B1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
 :B2. Volver al paso 3.
 
