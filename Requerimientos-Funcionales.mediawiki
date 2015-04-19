@@ -4,11 +4,11 @@ __NOTOC__
 En el sistema Totem se definió un estándar para el ID de los requerimientos y los Casos de uso que es el siguiente : 
 
 Requerimientos:
-<Siglas del Proyecto>_<RF>_<Número de Módulo>_<Número de Requerimiento>
+Siglas del Proyecto_RF_Número de Módulo_Número de Requerimiento
 Requerimientos no funcionales:
-<Siglas del Proyecto>_<RNF>_<Número de Requerimiento>
+Siglas del Proyecto_RNF_Número de Requerimiento
 Casos de Uso:
-<Siglas del Proyecto>_<CU>_<Número de Módulo>_<Número de Requerimiento Asociado>_<Número Caso de Uso>
+Siglas del Proyecto_CU_Número de Módulo_Número de Requerimiento Asociado_Número Caso de Uso
 
 
 =Requerimientos Funcionales=
