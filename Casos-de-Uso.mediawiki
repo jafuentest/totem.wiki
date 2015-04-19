@@ -170,25 +170,44 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de agregar Empresa. 
+|El actor le da click al botón de agregar Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 # El actor selecciona en el menú, agregar un empresa.
 # El sistema muestra el formulario de agregar una empresa.
-# El actor llena los datos del formulario, luego le da clic al botón agregar empresa. 
+# El actor llena los datos del formulario, luego le da click al botón agregar empresa. 
 # El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
-# El actor termina, y abandona el sistema.
+# El sistema despliega la ventana de listar empresas.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-:4.2. El actor corrige errores y reenvía el formulario.
-:5.1  El actor puede seguir navegando en el sistema.
+:3-A: El administrador no ha ingresado ningún RIF.
+:A1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF.
+:A2: Volver al paso 3.
+
+:3-B: El administrador ingresa un RIF ya existente.
+:B1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no exista actualmente en el sistema.
+:B2: Volver al paso 3.
+
+:3-C: RIF se encuentra en uso por otra persona.
+:C1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no se encuentre en uso.
+:C2: Volver al paso 3.
+
+:3-D: El administrador no ha ingresado ninguna razón social.
+:D1: El sistema notificará al administrador que debe ingresar obligatoriamente una razón social.
+:D2: Volver al paso 3.
+
+:3-E: El administrador no ha ingresado ninguna dirección.
+:E1: El sistema notificará al administrador que debe ingresar obligatoriamente una dirección.
+:E2: Volver al paso 3.
+
+:3-F: El administrador no ha ingresado ningún teléfono.
+:F1: El sistema notificará al administrador que debe ingresar obligatoriamente un teléfono.
+:F2: Volver al paso 3.
 
 |-
 |}
@@ -211,7 +230,7 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de modificar empresa. 
+|El actor le da click al botón de modificar empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -222,17 +241,32 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 :4. El sistema muestra los datos de la empresa.
 :5. El actor actualiza  el formulario, y lo envía.
 :6. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
-:7. El actor termina, y abandona el sistema.
+:7. El sistema despliega la ventana de listar clientes.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique errores y lo envíe nuevamente.   
-:6.2  El actor corrige errores y reenvía el formulario.
-:7.1  El actor puede seguir navegando en el sistema.      
+:5-A: El administrador modifica y no ingresa ningún RIF. 
+:A1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF.
+:A2: Volver al paso 5.
 
+:5-B: El RIF se encuentra en uso por otra persona. 
+:B1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no se encuentre en uso.
+:B2: Volver al paso 5.
+
+:5-C: El administrador modifica y no ingresa ninguna razón social. 
+:C1: El sistema notificará al administrador que debe ingresar obligatoriamente una razón social.
+:C2: Volver al paso 5.
+
+:5-D: El administrador modifca y no ingresa ninguna dirección. 
+:D1: El sistema notificará al administrador que debe ingresar obligatoriamente una dirección.
+:D2: Volver al paso 5.
+
+:5-E: El administrador modifica y no ingresa ningún teléfono. 
+:E1: El sistema notificará al administrador que debe ingresar obligatoriamente un teléfono.
+:E2: Volver al paso 5.   
+     
 |-
 |}
 <br>
@@ -264,14 +298,13 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 :2. El sistema muestra todas las Empresas cliente en el sistema, clasificado por su status (activa e inactiva).
 :3. El actor selecciona una Empresa cliente para ver su información detallada. 
 :4. El sistema muestra detalles de la empresa.
-:5. El actor termina de consultar, y abandona el sistema.
+:5. El actor termina de consultar.
+:6. El sistema despliega la ventana de consultar Empresa.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor sale del sistema. 
-:5.1. El actor puede seguir navegando en el sistema
 |-
 |}
 <br>
@@ -293,25 +326,44 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de agregar contacto de Empresa. 
+|El actor le da click al botón de agregar contacto de Empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 :1. El actor selecciona en el menú, agregar un contacto de empresa.
 :2. El sistema muestra el formulario de agregar un contacto empresa.
-:3. El actor llena los datos del formulario, luego le da clic al botón agregar contacto de empresa. 
-:4. El sistema verifica que los datos sean correctos y envía un mensaje de éxito al actor. 
-:5. El actor termina, y abandona el sistema.
+:3. El actor llena los datos del formulario, luego le da click al botón agregar contacto de empresa. 
+:4. El sistema despliega la ventana de consultar cliente.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-:4.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique error y lo envíe nuevamente.
-:4.2. El actor corrige errores y reenvía el formulario.
-:5.1  El actor puede seguir navegando en el sistema.
+:3-A El administrador no ingresa ningún nombre.
+:A1: El sistema notificará al administrador que debe colocar obligatoriamente un nombre para el contacto. 
+:A2: Volver al paso 3.
+
+:3-B El administrador no ingresa ningún apellido.
+:B1: El sistema notificará al administrador que debe colocar obligatoriamente un apellido para el contacto. 
+:B2: Volver al paso 3.
+
+:3-C El administrador no ingresa ninguna CI.
+:C1: El sistema notificará al administrador que debe colocar obligatoriamente una cédula de identidad para el contacto. 
+:C2: Volver al paso 3.
+
+:3-D El administrador no ingresa ningún cargo empresarial.
+:D1: El sistema notificará al administrador que debe colocar obligatoriamente un cargo empresarial para el contacto. 
+:D2: Volver al paso 3.
+
+:3-E El administrador no ingresa ningún correo electrónico.
+:E1: El sistema notificará al administrador que debe colocar obligatoriamente un correo electrónico para el contacto. 
+:D2: Volver al paso 3.
+
+:3-F El administrador no ingresa ningún número telefónico.
+:F1: El sistema notificará al administrador que debe colocar obligatoriamente un número telefónico para el contacto. 
+:F2: Volver al paso 3.
+
 |-
 |}
 <br>
@@ -333,29 +385,46 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 *Administrador.
 |-
 !Disparador
-|El actor le da clic al botón de modificar contacto empresa. 
+|El actor le da click al botón de modificar contacto empresa. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 :1. El actor selecciona en el menú, modificar el contacto de una empresa.
 :2. El sistema muestra los contactos  de empresas creados.
-:3. El actor selecciona, el contacto de empresa a modificar, y presiona la opción modificar.
+:3. El actor selecciona el contacto de empresa a modificar, y presiona la opción modificar.
 :4. El sistema muestra los datos del contacto de la empresa.
 :5. El actor actualiza  el formulario, y lo envía.
-:6. El sistema verifica si los datos están correctos y envía un mensaje de éxito al actor.
-:7. El actor termina, y abandona el sistema.
+:6. El sistema despliega la ventana de consultar empresa.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor le da clic al botón de cancelar y regresa a la vista anterior. 
-:6.1. El sistema verifica los datos y encuentra errores, envía un mensaje al actor para que modifique errores y lo envíe nuevamente.   
-:6.3. El actor corrige errores y reenvía el formulario.
-:7.2. El actor puede seguir navegando en el sistema. 
 
+:3-A: El administrador modifica y no ingresa ningún nombre. 
+:A1: El sistema notificará al administrador que debe colocar obligatoriamente un nombre para el contacto.
+:A2: Volver al paso 3.
 
+:3-B: El administrador modifica y no ingresa ningún apellido. 
+:B1: El sistema notificará al administrador que debe colocar obligatoriamente un apellido para el contacto.
+:B2: Volver al paso 3.
+
+:3-C: El administrador modifica y no ingresa ninguna CI. 
+:C1: El sistema notificará al administrador que debe colocar obligatoriamente una cédula de identidad para el contacto.
+:C2: Volver al paso 3.
+
+:3-D: El administrador modifica y no ingresa ningun cargo empresarial. 
+:D1: El sistema notificará al administrador que debe colocar obligatoriamente un cargo empresarial para el contacto.
+:D2: Volver al paso 3.
+
+:3-E: El administrador modifica y no ingresa ningun correo electrónico. 
+:E1: El sistema notificará al administrador que debe colocar obligatoriamente un correo electrónico para el contacto.
+:E2: Volver al paso 3.
+
+:3-F: El administrador modifica y no ingresa ningun número telefónico. 
+:F1: El sistema notificará al administrador que debe colocar obligatoriamente una número telefónico para el contacto.
+:F2: Volver al paso 3.
 |-
 |}
 <br>
@@ -387,14 +456,12 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 # El actor selecciona una Empresa cliente para ver sus contactos. 
 # El actor selecciona un contacto de la empresa Empresa cliente seleccionada.
 # El sistema muestra detalles del contacto de la empresa.
-# El actor termina de consultar, y abandona el sistema.
+# El sistema despliega la ventana de consultar clientes.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:3.1. El actor sale del sistema. 
-:5.1. El actor puede seguir navegando en el sistema
 |-
 |}
 
