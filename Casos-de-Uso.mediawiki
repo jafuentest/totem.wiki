@@ -707,7 +707,6 @@ Este módulo se encarga de la gestión de los involucrados en los proyectos, tan
 ===Gestión de proyectos===
 Este módulo se encarga de la gestión de todo lo relacionado con los proyectos.
 
-
 {|
 !Caso de Uso
 |TOT_CU_4_1_1 Crear Proyecto
@@ -734,17 +733,33 @@ Administrador.
 #El Administrador selecciona la opción Gestión de Proyectos → Proyectos → Crear Proyecto
 #El sistema despliega la interfaz de creación de proyectos
 #El Administrador ingresa los datos para crear el proyecto (Nombre del proyecto, status del proyecto, costo del proyecto y una breve Descripción del mismo).
-#El sistema valida que todos los campos del formulario están llenos, genera el código del proyecto el cual el administrador podrá editarlo, se registra el proyecto en la base de datos y lo guarda en el listado de proyectos del usuario. El caso de uso termina.
+#El administrador presiona el botón enviar, el sistema valida que todos los campos del formulario están llenos, genera el código del proyecto el cual el administrador podrá editarlo, se registra el proyecto en la base de datos y lo guarda en el listado de proyectos del usuario. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A El administrador envía el formulario de creación de proyectos con un campo vacio
+3-A El administrador envía el formulario de creación de proyectos con el campo de nombre de proyecto vacío
 :A1 Se despliega un mensaje de error.
-:A2 Vuelve al paso 2. El caso de uso termina
+:A2 Vuelve al paso 2. 
+
+3-B El administrador envía el formulario de creación de proyectos con el campo de costo del proyecto vacío
+:B1 Se despliega un mensaje de error.
+:B2 Vuelve al paso 2. El caso de uso termina
+
+3-C El administrador envía el formulario de creación de proyectos con el campo descripción vacío
+:C1 Se despliega un mensaje de error.
+:C2 Vuelve al paso 2. 
+
+3-D El proyecto ya existe
+:D1 Se despliega un mensaje de error.
+:D2 Vuelve al paso 2.
+
+4-A El administrador presiona el botón cancelar
+:A1 Vuelta al paso 2. El caso de uso termina.
 |-
 |}
 <br>
+
 
 {|
 !Caso de Uso
@@ -811,20 +826,35 @@ Administrador
 #El sistema despliega una interfaz en donde se muestra el proyecto seleccionado.
 #El administrador selecciona la opción de Modificar.
 #El administrador  modifica toda la información que se necesite cambiar sobre el proyecto.
-#El administrador selecciona la opción Modificar.
+#El administrador selecciona la opción Guardar.
 #El administrador guarda las modificaciones del proyecto y actualiza la información en la base de datos. El caso de uso termina
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-5-A El administrador guarda los cambios del proyecto con un campo vacío
+5-A El administrador envía el formulario de modificar proyectos con el campo de nombre de proyecto vacío
 :A1 Se despliega un mensaje de error.
-:A2 Vuelve al paso 2. El caso de uso termina
+:A2 Vuelve al paso 2. 
 
+5-B El administrador envía el formulario de modificar proyectos con el campo de costo del proyecto vacío
+:B1 Se despliega un mensaje de error.
+:B2 Vuelve al paso 2. El caso de uso termina
+
+5-C El administrador envía el formulario de modificar proyectos con el campo descripción vacío
+:C1 Se despliega un mensaje de error.
+:C2 Vuelve al paso 2. 
+
+5-D El administrador guarda los cambios del proyecto con un campo vacío
+:D1 Se despliega un mensaje de error.
+:D2 Vuelve al paso 2. 
+
+5-F El administrador presiona el botón cancelar
+:F1 Vuelta al paso 2. El caso de uso termina.
 |-
 |}
 <br>
+
 
 {|
 !Caso de Uso
@@ -984,9 +1014,6 @@ Administrador
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4-A El sistema no genero la factura.
-:A-1 Se despliega un mensaje error.
-:A-2 Vuelta al paso 2. El caso de uso Termina.
 
 |-
 |}
@@ -1029,9 +1056,6 @@ Administrador, Usuario
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4-A El sistema no genero el ERS.
-:A-1 Se despliega un mensaje error.
-:A-2 Vuelta al paso 2. El caso de uso Termina.
 
 |-
 |}
@@ -1069,8 +1093,7 @@ Administrador, Usuario
 |-
 |colspan="2"|
 2-A El sistema no muestra la lista de Proyectos.
-:A-1 Se despliega un mensaje error.
-:A-2 Vuelta al paso 1. El caso de uso Termina.
+
 
 
 |-
