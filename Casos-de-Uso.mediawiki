@@ -1390,7 +1390,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
 
-4-B. El usuario o administrador no introdujo el nombre.
+4-B. El usuario o administrador no introdujo el nombre del actor.
 :B1. Desplegar mensaje de error.
 :B2. Volver al paso 2.
 |-
@@ -1434,7 +1434,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
 
-4-B. El usuario o administrador no introdujo el nombre
+4-B. El usuario o administrador no introdujo el nombre del actor.
 :B1. Desplegar mensaje de error.
 :B2. Volver al paso 2.
 |-
