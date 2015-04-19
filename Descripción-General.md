@@ -23,7 +23,7 @@ Las funcionalidades del software se listan a continuación:
 * Generar la factura del proyecto acorde al avance del mismo
 * Gestionar los requerimientos funcionales y no funcionales relacionados a un proyecto
 * Gestionar los casos de uso con la plantilla definida
-* Gestionar los usuarios que utilizan el sistema 
+* Gestionar los usuarios que utilizan el sistema y los roles de seguridad.
 * Gestionar las minutas relacionadas a las reuniones y proyectos
 
 ### Características del Usuario
@@ -34,25 +34,12 @@ El sistema será desarrollado para profesionales en el área de la tecnología, 
 ###Restricciones
 =====
 
-This subsection of the SRS should provide a general description of any other items that will limit the devel- oper’s options. These include
-a) Regulatory policies;
-b) Hardware limitations (e.g., signal timing requirements);
-c) Interfaces to other applications;
-d) Parallel operation;
-e) Audit functions;
-f) Control functions;
-g) Higher-order language requirements;
-h) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);
-i) Reliability requirements;
-j) Criticality of the application;
-k) Safety and security considerations.
+El sistema debe funcionar en un entorno web.
 
 ###Asunciones y Dependencias
 ===
 
-This subsection of the SRS should list each of the factors that affect the requirements stated in the SRS. These factors are not design constraints on the software but are, rather, any changes to them that can affect the requirements in the SRS. For example, an assumption may be that a specific operating system will be available on the hardware designated for the software product. If, in fact, the operating system is not avail- able, the SRS would then have to change accordingly.
-
-Que tenga un windows con  manejador, iis y esa paja
-Funcionalidades dependen de activado java script
+Se asume que para que el sistema funcione correctamente, debe existir disponible un servidor con el sistema operativo windows server más actualizado, con el manejador de base de datos SQL Server 2012.
+Además para el correcto funcionamiento de este software, se asume que los usuarios deben tener activado javascript en sus navegadores, pues de lo contrario la aplicación no funcionará correctamente.
 
 
