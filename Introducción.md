@@ -66,6 +66,7 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 
 **BD (Base de Datos):** Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
 
+**Gestión o Gestionar:** En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
 ###Referencias
 ===
