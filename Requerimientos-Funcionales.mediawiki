@@ -99,7 +99,13 @@ Este módulo se encarga de gestionar a las Empresas y a sus respectivos Clientes
 |TOT_RF_2_2
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador la modificación.
+|El sistema deberá permitir al administrador la modificación de los siguientes datos:
+* Razón Social.
+* País.
+* Estado.
+* Dirección.
+* Código Postal.
+* Teléfono.
 |-
 !Prioridad del Requerimiento
 |Alta
