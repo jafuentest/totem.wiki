@@ -1,13 +1,14 @@
 __NOTOC__
 =Especificación de Estándares=
-This subsection should specify the requirements derived from existing standards or regulations. They may include the following:
-a) Report format;
-b) Data naming;
-c) Accounting procedures;
-d) Audit tracing.
-For example, this could specify the requirement for software to trace processing activity. Such traces are needed for some applications to meet minimum regulatory or financial standards. An audit trace requirement may, for example, state that all changes to a payroll database must be recorded in a trace file with before and after values.
 
-Los id son autogenerados y tienen un formato especifico que no se cual es
+En el sistema Totem se definió un estándar para el ID de los requerimientos y los Casos de uso que es el siguiente : 
+
+Requerimientos:
+<Siglas del Proyecto>_<RF>_<Número de Módulo>_<Número de Requerimiento>
+Requerimientos no funcionales:
+<Siglas del Proyecto>_<RNF>_<Número de Requerimiento>
+Casos de Uso:
+<Siglas del Proyecto>_<CU>_<Número de Módulo>_<Número de Requerimiento Asociado>_<Número Caso de Uso>
 
 
 =Requerimientos Funcionales=
@@ -582,4 +583,3 @@ El presente módulo se encarga de gestionar las minutas, que se levantan en cada
 !Prioridad del Requerimiento
 |Alta
 |}
-
