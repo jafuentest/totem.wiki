@@ -507,3 +507,4 @@
 :A2. El actor es redireccionado a la pantalla de información básica del proyecto y su lista de requerimientos. El CU termina.
 |-
 |}
+<br>
