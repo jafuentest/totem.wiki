@@ -1483,6 +1483,7 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
+#El administrador selecciona la opción “Agregar usuario”
 #El sistema despliega un formulario con los siguientes campos: username, clave, confirmación de clave, nombre del usuario,  apellido del usuario, correo electrónico, rol dentro de la empresa, cargo dentro de la empresa, pregunta y respuesta de seguridad.
 #El administrador ingresa la información correspondiente a cada campo desplegado en el formulario.
 #El administrador selecciona “Registrar”
@@ -1493,55 +1494,55 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El username que el usuario desea usar ya se encuentra registrado.
+3-A. El username que el usuario desea usar ya se encuentra registrado.
 :A1. El sistema notifica al administrador que debe colocar otro username en el formulario.
-:A2. Volver al paso 2.
+:A2. Volver al paso 3.
 
-2-B. El administrador no ingresa ningún username en el formulario
+3-B. El administrador no ingresa ningún username en el formulario
 :B1. El sistema notificara al administrador que debe colocar obligatoriamente un username en el formulario.
-:B2. Volver al paso 2.
+:B2. Volver al paso 3.
 
-2-C. La clave que el administrador ha ingresado no cumple con los requisitos
+3-C. La clave que el administrador ha ingresado no cumple con los requisitos
 :C1. El sistema notificara al administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
-:C2. Volver al paso 2.
+:C2. Volver al paso 3.
 
-2-C. Los campos de clave y confirmación no concuerdan
+3-C. Los campos de clave y confirmación no concuerdan
 :C1. El sistema notificara al administrador que la clave y su confirmación no concuerdan.
-:C2. Volver al paso 2.
+:C2. Volver al paso 3.
 
-2-D. El administrador no ingresa clave alguna en el formulario
+3-D. El administrador no ingresa clave alguna en el formulario
 :D1. El sistema notificara al administrador que debe colocar obligatoriamente una clave en el formulario.
-:D2. Volver al paso 2.
+:D2. Volver al paso 3.
 
-2-E. El administrador no ingresa ningún nombre en el formulario
+3-E. El administrador no ingresa ningún nombre en el formulario
 :E1. El sistema notificara al administrador que debe colocar obligatoriamente el nombre del usuario en el formulario.
-:E2. Volver al paso 2.
+:E2. Volver al paso 3.
 
-2-F. El administrador no ingresa ningún apellido en el formulario
+3-F. El administrador no ingresa ningún apellido en el formulario
 :F1. El sistema notificara al administrador que debe colocar obligatoriamente el apellido del usuario en el formulario.
-:F2. Volver al paso 2.
+:F2. Volver al paso 3.
 
-2-G.  El correo electrónico que el usuario desea usar no cumple con la estructura
+3-G.  El correo electrónico que el usuario desea usar no cumple con la estructura
 :G1. El sistema notificara al administrador que el correo electrónico es invalido.
-:G2. Volver al paso 2.
+:G2. Volver al paso 3.
 
-2-H. El administrador no ingresa ningún correo electrónico en el formulario
+3-H. El administrador no ingresa ningún correo electrónico en el formulario
 :H1. El sistema notificara al administrador que debe colocar obligatoriamente el correo electrónico del usuario en el formulario.
-:H2. Volver al paso 2.
+:H2. Volver al paso 3.
 
-2-I. El correo electrónico ingresado ya esta en uso por otro usuario
+3-I. El correo electrónico ingresado ya esta en uso por otro usuario
 :I1. El sistema notificara al administrador que debe colocar otro correo electrónico en el formulario.
-:I2. Volver al paso 2.
+:I2. Volver al paso 3.
 
-2-J. El administrador no ingresa pregunta de seguridad alguna en el formulario
+3-J. El administrador no ingresa pregunta de seguridad alguna en el formulario
 :J1. El sistema notificara al administrador que debe colocar obligatoriamente la pregunta de seguridad del usuario en el formulario.
-:J2. Volver al paso 2.
+:J2. Volver al paso 3.
 
-2-K. El administrador no ingresa respuesta de seguridad alguna en el formulario
+3-K. El administrador no ingresa respuesta de seguridad alguna en el formulario
 :K1. El sistema notificara al administrador que debe colocar obligatoriamente la respuesta de seguridad del usuario en el formulario.
-:K2. Volver al paso 2.
+:K2. Volver al paso 3.
 
-3-A. El administrador decide cancelar registro
+4-A. El administrador decide cancelar registro
 :A1. Fin de CU.
 |-
 |}
@@ -1568,6 +1569,7 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
+#El administrador selecciona la opción “Modificar usuario”
 #El sistema despliega una lista con todos los usuarios del sistema
 #El administrador elige un usuario a modificar
 #El sistema despliega un formulario con los siguientes campos: Nombre del usuario, clave del usuario, confirmación de clave, apellido del usuario, correo electrónico, rol dentro de la empresa, cargo dentro de la empresa, pregunta y respuesta de seguridad.
@@ -1581,47 +1583,47 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-5-A. El administrador ingresa un username que ya se encuentra en uso por otro usuario
+6-A. El administrador ingresa un username que ya se encuentra en uso por otro usuario
 :A1. El sistema notifica al administrador que debe colocar otro username en el formulario.
-:A2. Volver al paso 5.
+:A2. Volver al paso 6.
 
-5-B. El administrador elimina el nombre actual y no ingresa uno nuevo en el formulario.
+6-B. El administrador elimina el nombre actual y no ingresa uno nuevo en el formulario.
 :B1. El sistema notificara al administrador que debe colocar obligatoriamente el nombre del usuario.
-:B2. Volver al paso 5.
+:B2. Volver al paso 6.
 
-5-D. El administrador elimina el apellido actual y no ingresa uno nuevo en el formulario.
+6-D. El administrador elimina el apellido actual y no ingresa uno nuevo en el formulario.
 :D1. El sistema notificara al administrador que debe colocar obligatoriamente el apellido del usuario.
-:D2. Volver al paso 5.
+:D2. Volver al paso 6.
 
-5-E.  El correo electrónico que el administrador ingreso no cumple con la estructura
+6-E.  El correo electrónico que el administrador ingreso no cumple con la estructura
 :E1. El sistema notificara al administrador que el correo electrónico es invalido.
-:E2. Volver al paso 5.
+:E2. Volver al paso 6.
 
-5-F. El administrador elimina el correo electronico actual y no ingresa uno nuevo en el formulario.
+6-F. El administrador elimina el correo electronico actual y no ingresa uno nuevo en el formulario.
 :F1. El sistema notificara al administrador que debe colocar obligatoriamente el correo electrónico del usuario.
-:F2. Volver al paso 5.
+:F2. Volver al paso 6.
 
-5-G. El correo electrónico ingresado ya esta en uso por otro usuario
+6-G. El correo electrónico ingresado ya esta en uso por otro usuario
 :G1. El sistema notificara al administrador que debe colocar otro correo electrónico.
-:G2. Volver al paso 5.
+:G2. Volver al paso 6.
 
-5-H. El administrador elimina la pregunta de seguridad actual y no ingresa una nuevo en el formulario.
+6-H. El administrador elimina la pregunta de seguridad actual y no ingresa una nuevo en el formulario.
 :H1. El sistema notificara al administrador que debe colocar obligatoriamente la pregunta de seguridad del usuario.
-:H2. Volver al paso 5.
+:H2. Volver al paso 6.
 
-5-I. El administrador elimina la respuesta de seguridad actual y no ingresa una nuevo en el formulario.
+6-I. El administrador elimina la respuesta de seguridad actual y no ingresa una nuevo en el formulario.
 :I1. El sistema notificara al administrador que debe colocar obligatoriamente la respuesta de seguridad del usuario.
-:I2. Volver al paso 5.
+:I2. Volver al paso 6.
 
-5-J. El administrador elimina la clave actual y no ingresa una nueva.
+6-J. El administrador elimina la clave actual y no ingresa una nueva.
 :J1. El sistema notificara al administrador que debe colocar obligatoriamente una clave al usuario.
-:J2. Volver al paso 5.
+:J2. Volver al paso 6.
 
-5-K. Los campos de clave y confirmación no concuerdan.
+6-K. Los campos de clave y confirmación no concuerdan.
 :K1. El sistema notificara al administrador que la clave del usuario y su confirmación no concuerdan.
-:K2. Volver al paso 5.
+:K2. Volver al paso 6.
 
-6-A. El administrador decide cancelar registro
+7-A. El administrador decide cancelar la modificacion
 :A1. Fin de CU.
 |-
 |}
@@ -1640,7 +1642,8 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 |Modificación de usuario fallida.
 |-
 !Actor Primario
-|Usuario.
+|*Administrador 
+*Usuario.
 |-
 !Disparador
 |El usuario selecciona la opción “Editar perfil”
@@ -1648,9 +1651,10 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="3"|Escenario Principal de Éxito
 |-
 |colspan="3"|
+#El usuario selecciona la opción “Editar perfil”
 #El sistema despliega un formulario con los siguientes campos: Nombre del usuario,  apellido del usuario, correo electrónico, pregunta y respuesta de seguridad.
 #El sistema llena los campos del formulario con los datos actuales del usuario.
-#El usuario ingresa la información correspondiente a cada campo que desee modificar dentro del formulario.
+#El usuario o administrador ingresa la información correspondiente a cada campo que desee modificar dentro del formulario.
 #El usuario selecciona “Editar”
 #El sistema almacena los cambios en los datos del usuario.
 #El sistema despliega la ventana de inicio, CU termina.
@@ -1658,35 +1662,35 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="3"|Extensiones
 |-
 |colspan="3"|
-3-A. El usuario elimina su nombre actual y no ingresa uno nueva en el formulario.
-:A1. El sistema notificara al usuario que debe colocar obligatoriamente su nombre.
-:A2. Volver al paso 3.
+4-A. El usuario o administrador elimina su nombre actual y no ingresa uno nueva en el formulario.
+:A1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente su nombre.
+:A2. Volver al paso 4.
 
-3-B. El usuario elimina su apellido actual y no ingresa uno nueva en el formulario.
-:B1. El sistema notificara al usuario que debe colocar obligatoriamente su apellido.
-:B2. Volver al paso 3.
+4-B. El usuario o administrador elimina su apellido actual y no ingresa uno nueva en el formulario.
+:B1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente su apellido.
+:B2. Volver al paso 4.
 
-3-C.  El correo electrónico que el usuario desea usar no cumple con la estructura
-:C1. El sistema notificara al usuario que el correo electrónico es invalido.
-:C2. Volver al paso 3.
+4-C. El correo electrónico que el usuario o administrador desea usar no cumple con la estructura
+:C1. El sistema notificara al usuario o administrador que el correo electrónico es invalido.
+:C2. Volver al paso 4.
 
-3-D. El usuario elimina su correo electrónico actual y no ingresa uno nueva en el formulario.
-:D1. El sistema notificara al usuario que debe colocar obligatoriamente el correo electrónico .
-:D2. Volver al paso 3.
+4-D. El usuario o administrador elimina su correo electrónico actual y no ingresa uno nueva en el formulario.
+:D1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente el correo electrónico .
+:D2. Volver al paso 4.
 
-3-E. El correo electrónico ingresado ya esta en uso por otro usuario
-:E1. El sistema notificara al usuario que debe colocar otro correo electrónico.
-:E2. Volver al paso 3.
+4-E. El correo electrónico ingresado ya esta en uso por otro usuario
+:E1. El sistema notificara al usuario o administrador que debe colocar otro correo electrónico.
+:E2. Volver al paso 4.
 
-3-F. El usuario elimina su pregunta de seguridad actual y no ingresa una nueva en el formulario.
-:F1. El sistema notificara al usuario que debe colocar obligatoriamente su pregunta de seguridad .
-:F2. Volver al paso 3.
+4-F. El usuario  elimina su pregunta de seguridad actual y no ingresa una nueva en el formulario.
+:F1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente su pregunta de seguridad .
+:F2. Volver al paso 4.
 
-3-G. El usuario elimina su correo respuesta de seguridad actual y no ingresa una nueva en el formulario.
-:G1. El sistema notificara al usuario que debe colocar obligatoriamente su respuesta de seguridad .
-:G2. Volver al paso 3.
+4-G. El usuario o administrador elimina su respuesta de seguridad actual y no ingresa una nueva en el formulario.
+:G1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente su respuesta de seguridad .
+:G2. Volver al paso 4.
 
-4-A. El usuario decide cancelar registro
+5-A. El usuario o administrador decide cancelar registro
 :A1. Fin de CU.
 |-
 |}
@@ -1705,7 +1709,8 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 |Modificación de clave fallida.
 |-
 !Actor Primario
-|Administrador o usuario.
+|*Administrador 
+*Usuario.
 |-
 !Disparador
 |El usuario o administrador selecciona la opción “Cambiar contraseña”
@@ -1713,6 +1718,7 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
+#El usuario o administrador selecciona la opción “Cambiar contraseña”
 #El sistema despliega un modal con un formulario con los siguientes campos: clave actual, clave nueva y confirmación de clave.
 #El usuario o administrador ingresa su clave actual, nueva clave y la confirmación de la misma.
 #El usuario o administrador selecciona “Confirmar”.
@@ -1723,19 +1729,19 @@ Este módulo se encarga de la gestión de los usuarios y el manejo de los roles 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. La clave que el usuario o administrador introdujo no concuerda con la clave asociada a su cuenta.
+3-A. La clave que el usuario o administrador introdujo no concuerda con la clave asociada a su cuenta.
 :A1. El sistema notifica al usuario o administrador que debe la clave correctamente.
-:A2. Volver al paso 2.
+:A2. Volver al paso 3.
 
-2-B. La clave que el usuario o administrador ha ingresado no cumple con los requisitos
+3-B. La clave que el usuario o administrador ha ingresado no cumple con los requisitos
 :B1. El sistema notificara al usuario o administrador que debe colocar obligatoriamente una clave que cumpla con los requisitos.
-:B2. Volver al paso 2.
+:B2. Volver al paso 3.
 
-2-C. Los campos de clave y confirmación no concuerdan
+3-C. Los campos de clave y confirmación no concuerdan
 :C1. El sistema notificara al usuario o administrador que la clave y su confirmación no concuerdan.
-:C2. Volver al paso 2.
+:C2. Volver al paso 3.
 
-3-A. El usuario o administrador decide cancelar registro
+4-A. El usuario o administrador decide cancelar registro
 :A1. Fin de CU.
 |-
 |}
