@@ -17,6 +17,7 @@ Siglas del Proyecto_CU_Número de Módulo_Número de Requerimiento Asociado_Núm
 
 También se definió el estándar de los reportes y son los siguientes:
 
+[https://drive.google.com/open?id=0B0kYZAcQlnUtMmYybXZmRVNOdlU&authuser=0 Reporte Requerimientos Funcionales]
 
 =Requerimientos Funcionales=
 
