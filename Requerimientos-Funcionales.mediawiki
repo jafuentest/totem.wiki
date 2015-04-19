@@ -1,7 +1,7 @@
 __NOTOC__
 =Especificación de Estándares=
 
-En el sistema Totem se definió un estándar para el ID de los requerimientos y los Casos de uso que es el siguiente : 
+En el sistema Totem se ha definido un estándar para el ID de los requerimientos y los Casos de uso que es el siguiente : 
 
 '''Requerimientos: '''
 
@@ -14,6 +14,8 @@ Siglas del Proyecto_RNF_Número de Requerimiento
 '''Casos de Uso:'''
 
 Siglas del Proyecto_CU_Número de Módulo_Número de Requerimiento Asociado_Número Caso de Uso
+
+También se definió el estándar de los reportes y son los siguientes:
 
 
 =Requerimientos Funcionales=
