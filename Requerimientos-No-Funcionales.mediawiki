@@ -12,7 +12,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_2
+|TOT_RNF_1
 |-
 !Requerimiento No Funcional
 |El Sistema garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema.
@@ -26,7 +26,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_4
+|TOT_RNF_2
 |-
 !Requerimiento No Funcional
 | El Sistema garantizará la seguridad de los datos para todos los usuarios.
@@ -41,7 +41,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_1_5
+|TOT_RNF_3
 |-
 !Requerimiento No Funcional
 | El sistema deberá tener una interfaz intuitiva que garantice la comprensión total de los usuarios que harán uso del sistema.
@@ -53,7 +53,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_6_1
+|TOT_RNF_4
 |-
 !Requerimiento
 |El tiempo de respuesta para consultas en la base de datos debe ser no mayor a 2 segundos.
@@ -65,7 +65,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_7_2
+|TOT_RNF_5
 |-
 !Requerimiento No Funcional
 |El sistema deberá ser seguro por medio de la implementación de la seguridad nivel, asignando únicamente roles de usuario y administrador a las cuentas registradas.
@@ -76,7 +76,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_7_3
+|TOT_RNF_6
 |-
 !Requerimiento No Funcional
 |El sistema deberá presentar mensajes de error que permitan al usuario identificar el error ocurrido y mensajes de éxito que permitan identificar que la operación se hizo correctamente.
@@ -88,7 +88,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_7_4
+|TOT_RNF_7
 |-
 !Requerimiento No Funcional
 |El sistema deberá estar protegido contra ataques de inyección de código y cualquier uso indebido por parte del usuario utilizando las validaciones correspondientes.
@@ -99,7 +99,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_8_1
+|TOT_RNF_8
 |-
 !Requerimiento No Funcional
 |El sistema generará los reportes en un archivo .pdf, utilizando el sistema TeX.
@@ -110,7 +110,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_5_1
+|TOT_RNF_9
 |-
 !Requerimiento
 |El sistema deberá ser capaz de adaptarse a cualquier browser en el que se ejecute, tomando en cuenta su naturaleza de aplicación web.
@@ -121,7 +121,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_5_1
+|TOT_RNF_10
 |-
 !Requerimiento
 |El sistema estará alojado en un servidor con Sistema operativo Windows.
@@ -133,7 +133,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_5_1
+|TOT_RNF_11
 |-
 !Requerimiento
 |Los datos de este sistema serán alojados en una base de datos en el mismo servidor utilizando el manejador SQL Server 2012.
@@ -144,7 +144,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_5_1
+|TOT_RNF_12
 |-
 !Requerimiento
 |Se usará el framework de Microsoft .NET en su version 4.5 para el desarrollo del sistema, usando como lenguajes principales asp.net y c#.
@@ -156,7 +156,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 
 {|
 !ID Requerimiento
-|TOT_RNF_5_1
+|TOT_RNF_13
 |-
 !Requerimiento
 |El sistema tendrá una disponibilidad de 24 horas 7 días a la semana.
