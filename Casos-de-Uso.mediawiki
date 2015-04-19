@@ -1101,7 +1101,7 @@ Administrador, Usuario
 <br>
 
 ==Modulo 5==
-===Ingreso y Recuperación de Clave===
+===Gestión de requerimientos y reportes===
 Este módulo se encarga de gestionar los requerimientos funcionales y no funcionales asociados a los proyecto.
 
 {|
