@@ -15,7 +15,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |TOT_RNF_1_2
 |-
 !Requerimiento No Funcional
-|El Sistema garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema TI.
+|El Sistema garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -91,7 +91,7 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |TOT_RNF_7_4
 |-
 !Requerimiento No Funcional
-|El sistema deberá evitar SQL Injection
+|El sistema deberá estar protegido contra ataques de inyección de código y cualquier uso indebido por parte del usuario utilizando las validaciones correspondientes.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -102,7 +102,64 @@ A continuación se describen los Requerimientos No Funcionales del Proyecto Tote
 |TOT_RNF_8_1
 |-
 !Requerimiento No Funcional
-|El sistema generará los reportes en un archivo .tex, luego de su posterior compilación, se generará un archivo en formato PDF el cual será el que estará a la disposición del usuario.
+|El sistema generará los reportes en un archivo .pdf, utilizando el sistema TeX.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_5_1
+|-
+!Requerimiento
+|El sistema deberá ser capaz de adaptarse a cualquier browser en el que se ejecute, tomando en cuenta su naturaleza de aplicación web.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_5_1
+|-
+!Requerimiento
+|El sistema estará alojado en un servidor con Sistema operativo Windows.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RNF_5_1
+|-
+!Requerimiento
+|Los datos de este sistema serán alojados en una base de datos en el mismo servidor utilizando el manejador SQL Server 2012.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TOT_RNF_5_1
+|-
+!Requerimiento
+|Se usará el framework de Microsoft .NET en su version 4.5 para el desarrollo del sistema, usando como lenguajes principales asp.net y c#.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TOT_RNF_5_1
+|-
+!Requerimiento
+|El sistema tendrá una disponibilidad de 24 horas 7 días a la semana.
 |-
 !Prioridad del Requerimiento
 |Alta
