@@ -132,18 +132,26 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 :3-A: El administrador no ha ingresado ningún RIF.
 :A1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF.
 :A2: Volver al paso 3.
-:3-B: RIF se encuentra en uso por otra persona.
-:B1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no se encuentre en uso.
+
+:3-B: El administrador ingresa un RIF ya existente.
+:B1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no exista actualmente en el sistema.
 :B2: Volver al paso 3.
-:3-C: El administrador no ha ingresado ninguna razón social.
-:C1: El sistema notificará al administrador que debe ingresar obligatoriamente una razón social.
+
+:3-C: RIF se encuentra en uso por otra persona.
+:C1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no se encuentre en uso.
 :C2: Volver al paso 3.
-:3-D: El administrador no ha ingresado ninguna dirección.
-:D1: El sistema notificará al administrador que debe ingresar obligatoriamente una dirección.
+
+:3-D: El administrador no ha ingresado ninguna razón social.
+:D1: El sistema notificará al administrador que debe ingresar obligatoriamente una razón social.
 :D2: Volver al paso 3.
-:3-E: El administrador no ha ingresado ningún teléfono.
-:E1: El sistema notificará al administrador que debe ingresar obligatoriamente un teléfono.
+
+:3-E: El administrador no ha ingresado ninguna dirección.
+:E1: El sistema notificará al administrador que debe ingresar obligatoriamente una dirección.
 :E2: Volver al paso 3.
+
+:3-F: El administrador no ha ingresado ningún teléfono.
+:F1: El sistema notificará al administrador que debe ingresar obligatoriamente un teléfono.
+:F2: Volver al paso 3.
 
 |-
 |}
@@ -183,7 +191,7 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:5-A: El administrador elimina y no ingresa ningún RIF. 
+:5-A: El administrador modifica y no ingresa ningún RIF. 
 :A1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF.
 :A2: Volver al paso 5.
 
@@ -191,15 +199,15 @@ Los datos de los contactos de empresas a registrar son los siguientes:
 :B1: El sistema notificará al administrador que debe ingresar obligatoriamente un RIF que no se encuentre en uso.
 :B2: Volver al paso 5.
 
-:5-C: El administrador elimina y no ingresa ninguna razón social. 
+:5-C: El administrador modifica y no ingresa ninguna razón social. 
 :C1: El sistema notificará al administrador que debe ingresar obligatoriamente una razón social.
 :C2: Volver al paso 5.
 
-:5-D: El administrador elimina y no ingresa ninguna dirección. 
+:5-D: El administrador modifca y no ingresa ninguna dirección. 
 :D1: El sistema notificará al administrador que debe ingresar obligatoriamente una dirección.
 :D2: Volver al paso 5.
 
-:5-E: El administrador elimina y no ingresa ningún teléfono. 
+:5-E: El administrador modifica y no ingresa ningún teléfono. 
 :E1: El sistema notificará al administrador que debe ingresar obligatoriamente un teléfono.
 :E2: Volver al paso 5.   
      
