@@ -19,6 +19,18 @@ También se definió el estándar de los reportes y son los siguientes:
 
 [https://drive.google.com/open?id=0B0kYZAcQlnUtMmYybXZmRVNOdlU&authuser=0 Reporte Requerimientos Funcionales]
 
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtTDIzVEZUSENGNmM&authuser=0 Reporte Requerimientos No Funcionales]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtOE9Kdm8wYWEyZlU&authuser=0 Reporte Documento ERS]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtMXU5dl9zZ002Z28&authuser=0 Reporte Casos de Uso]
+
+
+[https://drive.google.com/open?id=0B0kYZAcQlnUtTVFCQ3ctUDRIdlE&authuser=0 Reporte Factura]
+
 =Requerimientos Funcionales=
 
 A continuación se describen los requerimientos Funcionales asociados al proyecto Totem, divididos por Módulos de funcionalidades.
