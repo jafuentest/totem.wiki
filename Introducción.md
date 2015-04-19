@@ -74,7 +74,7 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 | Título        | Fuente   | Fecha Publicación  | Organización
 | ------------- |:-------------:| :-----:|:-----:|
 |    **IEEE Recommended Practice for Software Requirements Specifications**  | 	[IEEE-SA](https://www.google.com) |  25-Junio-1998| IEEE |
-|       TOTEM PROYECTO DE DESARROLLO DE SOFTWARE 1415B    |   25-Marzo-2015    |       |  CARLO MAGURNO, Trascend  |
+|      ** TOTEM PROYECTO DE DESARROLLO DE SOFTWARE 1415B **   |      |   25-Marzo-2015     |  CARLO MAGURNO, Trascend  |
 
 
 
