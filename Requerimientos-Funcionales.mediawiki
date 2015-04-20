@@ -667,7 +667,16 @@ El presente módulo se encarga de gestionar las minutas, que se levantan en cada
 |TOT_RF_8_1
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la siguiente información: Proyecto al cual está asociada la minuta, Fecha, hora, motivo de la reunión, participantes (asistentes, ausentes, correo y compañía), puntos tratados, desarrollo de puntos tratados, observaciones, acuerdos y compromisos, responsables de los acuerdos y compromisos más fecha de dicho compromiso.
+|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la
+siguiente información:
+*Proyecto al cual la minuta esta asociada.
+*Fecha y hora de la minuta.
+*Motivo de la reunión.
+*Participante (Se almacenara si asistieron o no, correo electrónico y compañía).
+*Puntos tratados y el nivel de desarrollo de los mismos.
+*Observaciones.
+*Acuerdos y sus responsables.
+*Compromisos y fecha de cumplimiento de los mismos.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -702,7 +711,8 @@ El presente módulo se encarga de gestionar las minutas, que se levantan en cada
 |TOT_RF_8_4
 |-
 !Requerimiento
-|El sistema deberá mostrar en detalle (Todos los campos pertenecientes a la minuta) la minuta una vez creada o modificada.
+|El sistema deberá mostrar en detalle toda la información relacionada a una minuta en particular una vez la
+misma sea creada o modificada.
 
 |-
 !Prioridad del Requerimiento
