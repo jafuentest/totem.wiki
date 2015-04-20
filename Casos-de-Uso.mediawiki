@@ -1848,16 +1848,37 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Gestión de Documentos” → “Gestión de minutas”, luego seleccionar la opción "Crear Minuta".
+#El usuario o administrador selecciona la opción “Gestión de Documentos” → “Gestión de minutas”, luego seleccionar la opción "Crear Minuta".
 #El sistema muestra el formulario para crear la minuta.
-#El usuario introduce los datos necesarios para crear la minuta.
-#El usuario selecciona la opción "Agregar".
+#El usuario o administrador introduce los datos necesarios para crear la minuta.
+#El usuario o administrador selecciona la opción "Agregar".
 #El sistema genera el ID de la minuta vinculándolo con el proyecto seleccionado y la guarda en la BD.
 #El sistema muestra un mensaje de éxito al usuario.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+4-A. El usuario o administrador no asigna ninguna fecha a la minuta. 
+:A1. El sistema notificara al usuario o administrador que debe ingresar una fecha a la minuta.
+:A2. Volver al paso 3.
+4-B. El usuario o administrador no asigna ninguna hora a la minuta. 
+:B1. El sistema notificara al usuario o administrador que debe ingresar una hora a la minuta.
+:B2. Volver al paso 3.
+4-C. El usuario o administrador no asigna ningún motivo de la reunión a la minuta. 
+:C1. El sistema notificara al usuario o administrador que debe ingresar un motivo de la reunión a la minuta.
+:C2. Volver al paso 3.
+4-D. El usuario o administrador no ingresa ningún participante a la minuta. 
+:D1. El sistema notificara al usuario o administrador que debe al menos un participante a la minuta.
+:D2. Volver al paso 3.
+4-E. El usuario o administrador no asigna ningún desarrollo a los puntos tratados en la minuta.
+:E1. El sistema notificara al usuario o administrador que debe asignar un nivel de desarrollo a los puntos tratados.
+:E2. Volver al paso 3.
+4-F. El usuario o administrador no asigna ningún responsable a los acuerdos realizados.
+:F1. El sistema notificara al usuario o administrador que debe asignar un responsable a los acuerdos realizados.
+:F2. Volver al paso 3.
+4-G. El usuario o administrador decide cancelar la creación de la minuta.
+:G1. El sistema despliega la ventana "La ventana que venga antes de la creación de minutas".
+:G2. Cu termina.
 5-A. Error al guardar la minuta en la BD.
 :A1. Mensaje de error, CU termina.
 :A2. volver al paso 4.
@@ -1892,14 +1913,14 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 |colspan="2"|
 #El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
 #El sistema carga y muestra todas las minutas.
-#El actor selecciona la minuta a editar y selecciona la opción editar (debe estar vinculada a un proyecto con estado activo)
+#El usuario o administrador selecciona la minuta a editar y selecciona la opción editar (debe estar vinculada a un proyecto con estado activo)
 #El sistema muestra el formulario de modificar minutas con los datos cargados de la minuta a editar.
-#El actor modifica los datos que desea modificar de la minuta.
-#El actor selecciona la opción "Modificar".
+#El usuario o administrador modifica los datos que desea modificar de la minuta.
+#El usuario o administrador selecciona la opción "Modificar".
 #El sistema preguntará "¿Está seguro que desea editar minuta?".
-##El usuario selecciona "Aceptar".
+##El usuario o administrador selecciona "Aceptar".
 ###El sistema guarda la información de la minuta en la BD.
-##El usuario selecciona "Cancelar".
+##El usuario o administrador selecciona "Cancelar".
 ###El sistema regresa al paso 2.
 |-
 !colspan="2"|Extensiones
@@ -1908,6 +1929,24 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 2-A. Error al cargar y mostrar todas las minutas.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 1.
+6-A. El usuario o administrador elimina y no asigna ninguna fecha a la minuta.
+:A1. El sistema notificara al usuario o administrador que debe ingresar una fecha a la minuta.
+:A2. Volver al paso 5.
+6-B. El usuario o administrador elimina y no asigna ninguna hora a la minuta. 
+:B1. El sistema notificara al usuario o administrador que debe ingresar una hora a la minuta.
+:B2. Volver al paso 5.
+6-C. El usuario o administrador elimina y no asigna ningún motivo de la reunión a la minuta. 
+:C1. El sistema notificara al usuario o administrador que debe ingresar un motivo de la reunión a la minuta.
+:C2. Volver al paso 5.
+6-D. El usuario o administrador elimina y no ingresa ningún participante a la minuta. 
+:D1. El sistema notificara al usuario o administrador que debe al menos un participante a la minuta.
+:D2. Volver al paso 5.
+6-E. El usuario o administrador elimina y no asigna ningún responsable a los acuerdos realizados.
+:E1. El sistema notificara al usuario o administrador que debe asignar un responsable a los acuerdos realizados.
+:E2. Volver al paso 5.
+6-F. El usuario o administrador decide cancelar la modificación de la minuta.
+:F1. El sistema despliega la ventana "La ventana que venga antes de la modificación de minutas".
+:F2. Cu termina.
 7.i.a-A. Error al modificar la minuta y guardarla en la BD.
 :A1. Mensaje de Error. El CU termina.
 :A2. Volver al paso 5.
@@ -1937,13 +1976,13 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
+#El usuario o administrador selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
 #El sistema carga y muestra toda las minutas con los ID de la minuta, fecha, nombre del proyecto y motivo de la reunión, con las opciones de modificar y ver detalle.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. Error al cargar y mostrar las minutas.
+2-A. Error al sistema cargar y mostrar las minutas.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 1.
 |-
@@ -1972,18 +2011,18 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
+#El usuario o administrador selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
 #El sistema carga y muestra todas las minutas.
-#El usuario selecciona la minuta que desea ver y selecciona la opción "Detalle".
+#El usuario o administrador selecciona la minuta que desea ver y selecciona la opción "Detalle".
 #El sistema carga y muestra toda la información de la minuta en detalle. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. Error al cargar y mostrar las minutas.
+2-A. Error al sistema cargar y mostrar las minutas.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 1.
-4-A. Error al mostrar información de la minuta.
+4-A. Error al sistema mostrar información de la minuta.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 3.
 |-
@@ -2012,18 +2051,18 @@ Este módulo se encarga se encarga de gestionar las minutas, que se levantan en 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
+#El usuario o administrador selecciona la opción "Gestión de Documentos" → "Gestión de minutas".
 #El sistema carga y muestra todas las minutas.
-#El usuario selecciona la minuta que desea imprimir y selecciona la opción "Imprimir".
+#El usuario o administrador selecciona la minuta que desea imprimir y selecciona la opción "Imprimir".
 #El sistema Imprime la minuta. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. Error al cargar y mostrar las minutas.
+2-A. Error al  sistema cargar y mostrar las minutas.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 1.
-4-A. Error al imprimir  la minuta.
+4-A. Error al sistema imprimir la minuta.
 :A1. Mensaje de error. El CU termina.
 :A2. Volver al paso 3.
 |-
