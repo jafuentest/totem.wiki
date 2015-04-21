@@ -1201,11 +1201,11 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Agregar caso de uso" del menú.
+#El usuario o admininistrador selecciona la opción "Gestión de Casos de uso" → "Agregar caso de uso" del menú.
 #El sistema despliega la pantalla de obtener los datos del caso de uso.
-#El usuario o admin ingresa los números de los requerimientos asociados.
+#El usuario o administrador ingresa los números de los requerimientos asociados.
 #El sistema verifica la existencia de esos requerimientos.
-#El usuario o admin introduce los datos del caso de uso.
+#El usuario o admininistrador introduce los datos del caso de uso.
 #El sistema registra el caso de uso. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -1215,27 +1215,27 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
 
-6-A. El usuario o admin no introdujo el título.
+6-A. El usuario o admininistrador no introdujo el título.
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
 
-6-B El usuario o admin no introdujo la condición final de éxito.
+6-B El usuario o administrador no introdujo la condición final de éxito.
 :B1. Desplegar mensaje de error.
 :B2. Volver al paso 2.
 
-6-C El usuario o admin no introdujo la condición final de fallo.
+6-C El usuario o administrador no introdujo la condición final de fallo.
 :C1. Desplegar mensaje de error.
 :C2. Volver al paso 2.
 
-6-D El usuario o admin no introdujo el actor primario.
+6-D El usuario o administrador no introdujo el actor primario.
 :D1. Desplegar mensaje de error.
 :D2. Volver al paso 2.
 
-6-E El usuario o admin no introdujo el disparador.
+6-E El usuario o administrador no introdujo el disparador.
 :E1. Desplegar mensaje de error.
 :E.2. Volver al paso 2.
 
-6-F El usuaio o admin no introdujo el escenario principal de éxito.
+6-F El usuaio o administrador no introdujo el escenario principal de éxito.
 :F1. Desplegar mensaje de error.
 :F2. Volver al paso 2.
 |-
@@ -1268,15 +1268,15 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Casos de Uso por Actor" del menú.
+#El usuario o administrador selecciona la opción de "Gestión de Casos de uso" → "Casos de Uso por Actor" del menú.
 #El sistema despliega la pantalla de Reporte Actores.
-#El usuario o admin selecciona el caso de uso que desea.
+#El usuario o administrador selecciona el caso de uso que desea.
 #El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El usuario selecciona la opción "Listar Casos de Uso".
+1-A. El usuario o administrador selecciona la opción "Listar Casos de Uso".
 :A.1. Caso de uso TOT_CU_6_6_3.
 :A.2. El caso de uso termina.
 |-
@@ -1309,15 +1309,15 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Listar Casos de Uso" del menú.
+#El usuario o administrador selecciona la opción de "Gestión de Casos de uso" → "Listar Casos de Uso" del menú.
 #El sistema despliega la pantalla de listar.
-#El usuario o admin selecciona el caso de uso que desea.
+#El usuario o administrador selecciona el caso de uso que desea.
 #El sistema despliega la pantalla información del caso de uso con la información correspondiente. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El usuario selecciona la opción "Listar por actor".
+1-A. El usuario o administrador selecciona la opción "Listar por actor".
 :A.1. Caso de uso TOT_CU_6_5_2.
 :A.2. El caso de uso termina.
 |-
@@ -1349,7 +1349,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción de "Gestión de Casos de uso" → "Listar Actores" del menú.
+#El usuario o administrador selecciona la opción de "Gestión de Casos de uso" → "Listar Actores" del menú.
 #El sistema despliega la pantalla de listar actores con sus datos. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -1386,41 +1386,41 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción "Gestión de Casos de uso" → Boton "Modificar caso de uso" del menú.
+#El usuario o administrador selecciona la opción "Gestión de Casos de uso" → Boton "Modificar caso de uso" del menú.
 #El sistema despliega una pantalla listar.
-#El usuario o admin selecciona de la lista el caso de uso que desea modificar.
+#El usuario o administrador selecciona de la lista el caso de uso que desea modificar.
 #El sistema despliega la pantalla con los datos del caso de uso.
-#El usuario o admin modifica los datos del caso de uso.
+#El usuario o administrador modifica los datos del caso de uso.
 #El sistema guarda los cambios realizados. Vuelve al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-6-A. El usuario o admin deja al caso de uso sin el título.
+6-A. El usuario o administrador deja al caso de uso sin el título.
 :A1. Desplegar mensaje de error.
 :A2. Volver al paso 2.
 
-6-B El usuario o admin deja al caso de uso sin la condición final de éxito.
+6-B El usuario o administrador deja al caso de uso sin la condición final de éxito.
 :B1. Desplegar mensaje de error.
 :B2. Volver al paso 2.
 
-6-C El usuario o admin deja al caso de uso sin la condición final de fallo.
+6-C El usuario o administrador deja al caso de uso sin la condición final de fallo.
 :C1. Desplegar mensaje de error.
 :C2. Volver al paso 2.
 
-6-D El usuario o admin deja al caso de uso sin el actor primario.
+6-D El usuario o administrador deja al caso de uso sin el actor primario.
 :D1. Desplegar mensaje de error.
 :D2. Volver al paso 2.
 
-6-E El usuario o admin deja al caso de uso sin el disparador.
+6-E El usuario o administrador deja al caso de uso sin el disparador.
 :E1. Desplegar mensaje de error.
 :E.2. Volver al paso 2.
 
-6-F El usuaio o admin deja al caso de uso sin el escenario principal de éxito.
+6-F El usuaio o administrador deja al caso de uso sin el escenario principal de éxito.
 :F1. Desplegar mensaje de error.
 :F2. Volver al paso 2.
 
-6-G. El usuario deja al caso de uso sin requerimientos asociados.
+6-G. El usuario o administrador deja al caso de uso sin requerimientos asociados.
 :G1. Se despliega mensaje de error.
 :G.2. Vuelve al paso 2.
 |-
@@ -1453,18 +1453,18 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción "Gestión de Casos de uso" → "Listar Casos de Uso" del menú.
+#El usuario o administrador selecciona la opción "Gestión de Casos de uso" → "Listar Casos de Uso" del menú.
 #El sistema despliega la pantalla listar.
-#El usuario selecciona el botón "Eliminar caso de uso" del caso de uso que desee eliminar.
+#El usuario o administrador selecciona el botón "Eliminar caso de uso" del caso de uso que desee eliminar.
 #El sistema despliega una alerta para asegurar la eliminación del caso de uso.
-#El usuario selecciona la opción eliminar.
+#El usuario  o administrador selecciona la opción eliminar.
 #El sistema elimina el caso de uso. Volver al paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 
-5-A. El usuario selecciona cancelar.
+5-A. El usuario o administrador selecciona cancelar.
 :A1. Volver al paso 2.
 |-
 |}
@@ -1494,9 +1494,9 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Agregar actor" del menú.
+#El usuario o administrador selecciona la opción "Gestión de Casos de uso" → "Agregar actor" del menú.
 #El sistema despliega la pantalla de obtener los datos del actor.
-#El usuario o admin introduce los datos del actor.
+#El usuario o administrador introduce los datos del actor.
 #El sistema registra el actor. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -1542,9 +1542,9 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario o admin selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Boton "Modificar actor" del menú.
+#El usuario o administrador selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Boton "Modificar actor" del menú.
 #El sistema despliega la pantalla de obtener los datos del actor.
-#El usuario o admin introduce los datos del actor.
+#El usuario o administrador introduce los datos del actor.
 #El sistema registra los datos modificados. Volver paso 2. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -1590,17 +1590,17 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Botón "Eliminar actor" del menú.
+#El usuario o administrador selecciona la opción "Gestión de Casos de uso" → "Listar actores" → Botón "Eliminar actor" del menú.
 #El sistema despliega la pantalla con la lista de los actores.
-#El usuario selecciona el botón "Eliminar actor" del actor que desee eliminar.
+#El usuario o administrador selecciona el botón "Eliminar actor" del actor que desee eliminar.
 #El sistema despliega una alerta para asegurar la eliminación del actor.
-#El usuario selecciona eliminar.
+#El usuario o administrador selecciona eliminar.
 #El sistema elimina el actor. Volver al paso 1. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-5-A. El usuario selecciona cancelar.
+5-A. El usuario o administrador selecciona cancelar.
 :A1. Volver al paso 2.
 |-
 |}
@@ -1632,9 +1632,9 @@ Este módulo se encarga de la gestión de todo lo relacionado con los casos de u
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción "Gestión de Casos de uso" → "Listar Casos de Uso" del menú
+#El usuario o administrador selecciona la opción "Gestión de Casos de uso" → "Listar Casos de Uso" del menú
 #El sistema despliega la pantalla con la lista de los caso de uso.
-#El usuario selecciona el botón "Generar documento" del caso de uso que desee.
+#El usuario o administrador selecciona el botón "Generar documento" del caso de uso que desee.
 #El sistema genera una plantilla con la información completa del caso de uso. El CU termina.
 |-
 !colspan="2"|Extensiones
