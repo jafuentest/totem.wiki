@@ -2,7 +2,7 @@
 
 Versión|Fecha|Descripción|Autor
 -------|------|--------|--------
-4-Abril-2015|1.0| Versión inicial | Samuel Villegas
+4-Abril-2015|1.0| Versión inicial | 
 
 
 ## Índice
