@@ -13,7 +13,7 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 ###Personal Involucrado
 ====
 
-
+#### Entrega 1
 | Nombre        | Responsabilidad           | Modulo  |
 | ------------- |:-------------:| -----:|
 |Álvaro Garrido | Inicio de Sesión y Recuperación de Clave |  1| 
@@ -38,6 +38,35 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 |     Samuel Villegas|  Gestión de Usuarios y Roles |    7|
 |César Contreras |    Gestión de Minutas y Reportes |     8|
 |María Vargas |  Gestión de Minutas y Reportes  |  8|
+
+
+#### Entrega 2:
+| Nombre        | Responsabilidad           | Modulo  |
+| ------------- |:-------------:| -----:|
+|Álvaro Garrido |  |  | 
+|Minerva Verdugo|    |    | 
+| Sandra Villamizar|    |     |
+| Wolfgang Dielingen  |  |  |
+|  Boris Treccani  |   |    |
+| Eduardo Pacheco|     |     |
+|Alberto Da Silva  |  |  |
+|Argenis Rodríguez  |  |    |
+|Scheryl Palencia|      |     |
+| Miguel Graterol   | |  |
+| Manuel Pacheco |   |    |
+| Johan Plasencia|    |     |
+|Robert Galeano| |  |
+|Alejandro García |    |    |
+|Carlos Unda |     |     |
+|Juan Fuentes |  |  |
+|Teddy Sears |   |    |
+|  Santiago Bernal |   Inicio de Sesión y Recuperación de Clave   |     1|
+|    Carlos Lozano   | Inicio de Sesión y Recuperación de Clave |  1|
+|     Samuel Villegas|  Inicio de Sesión y Recuperación de Clave |    1|
+|César Contreras |     |     |
+|María Vargas |    |  |
+
+
 
 ###Definiciones, Acrónimos y Abreviaciones
 =====
