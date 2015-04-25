@@ -3,6 +3,7 @@
 Versión|Fecha|Descripción|Autor
 -------|------|--------|--------
 4-Abril-2015|1.0| Versión inicial | 
+25-Abril-2015|1.2| Cambios de Asignacion en Modulos | Samuel Villegas 
 
 
 ## Índice
