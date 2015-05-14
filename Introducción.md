@@ -63,8 +63,8 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 |  Santiago Bernal |   Inicio de Sesión y Recuperación de Clave   |     1|
 |    Carlos Lozano   | Inicio de Sesión y Recuperación de Clave |  1|
 |     Samuel Villegas|  Inicio de Sesión y Recuperación de Clave |    1|
-|César Contreras |     |     |
-|María Vargas |    |  |
+|César Contreras |   Gestión de Minutas y Reportes   |   8  |
+|María Vargas |   Gestión de Minutas y Reportes  | 8 |
 
 
 
