@@ -88,11 +88,11 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 |Carlos Unda |     |     |
 |Juan Fuentes |  |  |
 |Teddy Sears |   |    |
-|  Santiago Bernal |   Inicio de Sesión y Recuperación de Clave   |     5|
-|    Carlos Lozano   | Inicio de Sesión y Recuperación de Clave |  5|
-|     Samuel Villegas|  Inicio de Sesión y Recuperación de Clave |    5|
-|César Contreras |   Gestión de Minutas y Reportes   |     |
-|María Vargas |   Gestión de Minutas y Reportes  |  |
+|  Santiago Bernal |   Gestión de Requerimientos y Reportes   |     5|
+|    Carlos Lozano   | Gestión de Requerimientos y Reportes |  5|
+|     Samuel Villegas| Gestión de Requerimientos y Reportes |    5|
+|César Contreras |    |     |
+|María Vargas |   |  |
 
 
 ###Definiciones, Acrónimos y Abreviaciones
