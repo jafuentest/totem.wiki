@@ -68,6 +68,33 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 
 
 
+#### Entrega 3:
+| Nombre        | Responsabilidad           | Modulo  |
+| ------------- |:-------------:| -----:|
+|Álvaro Garrido |  |  | 
+|Minerva Verdugo|    |    | 
+| Sandra Villamizar|    |     |
+| Wolfgang Dielingen  |  |  |
+|  Boris Treccani  |   |    |
+| Eduardo Pacheco|     |     |
+|Alberto Da Silva  |  |  |
+|Argenis Rodríguez  |  |    |
+|Scheryl Palencia|      |     |
+| Miguel Graterol   | |  |
+| Manuel Pacheco |   |    |
+| Johan Plasencia|    |     |
+|Robert Galeano| |  |
+|Alejandro García |    |    |
+|Carlos Unda |     |     |
+|Juan Fuentes |  |  |
+|Teddy Sears |   |    |
+|  Santiago Bernal |   Inicio de Sesión y Recuperación de Clave   |     5|
+|    Carlos Lozano   | Inicio de Sesión y Recuperación de Clave |  5|
+|     Samuel Villegas|  Inicio de Sesión y Recuperación de Clave |    5|
+|César Contreras |   Gestión de Minutas y Reportes   |     |
+|María Vargas |   Gestión de Minutas y Reportes  |  |
+
+
 ###Definiciones, Acrónimos y Abreviaciones
 =====
 
