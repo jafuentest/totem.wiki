@@ -1,12 +1,12 @@
 #Pasos para instalar el sistema Totem:
 
-[##1.- Instalación ] : [instalacion]
+[1.- Instalación ] : [instalacion]
 
-[##2.- Configuración] : [configuracion]
+[2.- Configuración] : [configuracion]
 
-[##3.- Publicación] : [publicacion]
+[3.- Publicación] : [publicacion]
 
-[##4.- Librerías Adicionales] : [librerias]
+[4.- Librerías Adicionales] : [librerias]
 
 [instalacion]: https://github.com/jafuentest/totem/blob/master/manual%201_3.pdf
 
