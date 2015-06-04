@@ -42,6 +42,8 @@
    + [MODULO 6][diagramasusomodulo6]
    + [MODULO 7][diagramasusomodulo7]
    + [MODULO 8][diagramasusomodulo8]
+* [Manual de Instalación Entrega 2][manual2]
+
 
 
 [home]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n
@@ -93,3 +95,5 @@
 [diagramasusomodulo6]: https://github.com/jafuentest/totem/wiki/Diagramas-de-Casos-de-Uso#modulo-6
 [diagramasusomodulo7]: https://github.com/jafuentest/totem/wiki/Diagramas-de-Casos-de-Uso#modulo-7
 [diagramasusomodulo8]: https://github.com/jafuentest/totem/wiki/Diagramas-de-Casos-de-Uso#modulo-8
+
+[manual2]: https://github.com/jafuentest/totem/wiki/Manual-de-Instalaci%C3%B3n-Entrega-2
