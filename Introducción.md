@@ -52,9 +52,9 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 |Alberto Da Silva  |  |  |
 |Argenis Rodríguez  |  |    |
 |Scheryl Palencia|      |     |
-| Miguel Graterol   | |  |
-| Manuel Pacheco |   |    |
-| Johan Plasencia|    |     |
+| Miguel Graterol   |Gestión de Proyectos |  4|
+| Manuel Pacheco | Gestión de Proyectos  |    4|
+| Johan Plasencia| Gestión de Proyectos   |     4|
 |Robert Galeano| |  |
 |Alejandro García |    |    |
 |Carlos Unda |     |     |
