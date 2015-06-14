@@ -46,7 +46,7 @@
 |Alejandro García |    |    |
 |Carlos Unda |     |     |
 |Juan Fuentes |  |  |
-|Teddy Sears |   |    |
+|Teddy Sears | Gestión de Casos de Uso y Reportes  | 6 |
 |  Santiago Bernal |   Inicio de Sesión y Recuperación de Clave   |     1|
 |    Carlos Lozano   | Inicio de Sesión y Recuperación de Clave |  1|
 |     Samuel Villegas|  Inicio de Sesión y Recuperación de Clave |    1|
@@ -74,7 +74,7 @@
 |Alejandro García |    |    |
 |Carlos Unda |     |     |
 |Juan Fuentes |  |  |
-|Teddy Sears |   |    |
+|Teddy Sears | Gestion de Roles y Usuarios  | 7 |
 |  Santiago Bernal |   Gestión de Requerimientos y Reportes   |     5|
 |    Carlos Lozano   | Gestión de Requerimientos y Reportes |  5|
 |     Samuel Villegas| Gestión de Requerimientos y Reportes |    5|
