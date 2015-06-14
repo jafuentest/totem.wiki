@@ -85,6 +85,9 @@
 ### Documento ERS 
 
  [Documento ERS][ers]
+### Manual Instalación Segunda entrega
+
+ [Manual de Instalación Entrega 2][manual2]
 
 ### Documento DAS (Segunda Entrega) 
 
@@ -100,3 +103,4 @@
 [das1]: https://github.com/jafuentest/totem/blob/master/DAS-TOTEM%20(M1).pdf
 [das4]: https://github.com/jafuentest/totem/blob/master/DAS-M4.pdf
 [dasentrega3]: https://github.com/jafuentest/totem/wiki/
+[manual2]: https://github.com/jafuentest/totem/wiki/Manual-de-Instalaci%C3%B3n-Entrega-2
