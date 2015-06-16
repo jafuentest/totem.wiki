@@ -45,7 +45,7 @@
 |Robert Galeano| |  |
 |Alejandro García |    |    |
 |Carlos Unda |     |     |
-|Juan Fuentes |  |  |
+|Juan Fuentes | Gestión de Casos de Uso y Reportes  | 6 |
 |Teddy Sears | Gestión de Casos de Uso y Reportes  | 6 |
 |  Santiago Bernal |   Inicio de Sesión y Recuperación de Clave   |     1|
 |    Carlos Lozano   | Inicio de Sesión y Recuperación de Clave |  1|
@@ -73,7 +73,7 @@
 |Robert Galeano| |  |
 |Alejandro García |    |    |
 |Carlos Unda |     |     |
-|Juan Fuentes |  |  |
+|Juan Fuentes | Gestion de Roles y Usuarios  | 7 |
 |Teddy Sears | Gestion de Roles y Usuarios  | 7 |
 |  Santiago Bernal |   Gestión de Requerimientos y Reportes   |     5|
 |    Carlos Lozano   | Gestión de Requerimientos y Reportes |  5|
