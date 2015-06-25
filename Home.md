@@ -78,8 +78,8 @@
 |  Santiago Bernal |   Gestión de Requerimientos y Reportes   |     5|
 |    Carlos Lozano   | Gestión de Requerimientos y Reportes |  5|
 |     Samuel Villegas| Gestión de Requerimientos y Reportes |    5|
-|César Contreras |    |     |
-|María Vargas |   |  |
+|César Contreras |  Inicio de Sesión y Recuperación de Clave  |  1   |
+|María Vargas |  Inicio de Sesión y Recuperación de Clave | 1 |
 
 
 ### Documento ERS 
