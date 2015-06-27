@@ -202,3 +202,9 @@ ELIMINAR CASO DE USO
 CONSULTAR ACTORES
 
 <a href="http://s284.photobucket.com/user/MinervaInformatica/media/ConsultarActoresR_zpsxloenshw.jpg.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/ConsultarActoresR_zpsxloenshw.jpg" border="0" alt=" photo ConsultarActoresR_zpsxloenshw.jpg"/></a>
+
+
+
+MODIFICAR ACTOR
+
+<a href="http://s284.photobucket.com/user/MinervaInformatica/media/Diagramas%20de%20Secuencia%20Modificar%20Actor_zpswctpozhx.jpg.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/Diagramas%20de%20Secuencia%20Modificar%20Actor_zpswctpozhx.jpg" border="0" alt=" photo Diagramas de Secuencia Modificar Actor_zpswctpozhx.jpg"/></a>
