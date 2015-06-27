@@ -58,9 +58,9 @@
 #### Entrega 3:
 | Nombre        | Responsabilidad           | Modulo  |
 | ------------- |:-------------:| -----:|
-|Álvaro Garrido |  |  | 
-|Minerva Verdugo|    |    | 
-| Sandra Villamizar|    |     |
+|Álvaro Garrido | Gestión de Actores y Casos de uso | 6 | 
+|Minerva Verdugo|  Gestión de Actores y Casos de uso  |  6  | 
+| Sandra Villamizar|  Gestión de Actores y Casos de uso  |   6  |
 | Wolfgang Dielingen  |  |  |
 |  Boris Treccani  |   |    |
 | Eduardo Pacheco|     |     |
